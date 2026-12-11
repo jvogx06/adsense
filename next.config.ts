@@ -29,7 +29,11 @@ const csp = [
 
 // Environment detection mirrors src/config/site.ts (kept inline so next.config
 // needs no alias resolution). Any non-production deployment is noindex site-wide.
-const productionUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "").replace(/\/+$/, "");
+// Same default as DEFAULT_PRODUCTION_URL in src/config/site.ts. Without it, a
+// production deploy with no NEXT_PUBLIC_SITE_URL set sent "X-Robots-Tag: noindex"
+// on every page while the HTML said "index" (fixed 11/12/2026).
+const DEFAULT_PRODUCTION_URL = "https://www.homecostaustralia.com";
+const productionUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? DEFAULT_PRODUCTION_URL).replace(/\/+$/, "");
 const domainConfigured = productionUrl.length > 0 && !productionUrl.includes("example.com");
 const explicitEnv = process.env.NEXT_PUBLIC_SITE_ENV;
 const isProduction =

@@ -55,3 +55,10 @@ would be thin, don't index it.
 - Sources & figures: `src/data/sources`, `src/data/costs`, `src/data/programs`.
 - Calculator formulas: `src/lib/calculators`; UIs: `src/components/calculator`.
 - Templates: `src/components/templates`; content blocks: `src/components/content`.
+
+## Fábrica web automática (11/12/2026)
+
+A scheduled cloud task runs the content factory daily. It follows
+`fabrica-web/FABRICA-WEB.md` (in Spanish, for the owner): **one** new page or
+one substantial improvement per run, every rule in this file still applies, and
+nothing is pushed unless the full quality gate passes.

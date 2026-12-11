@@ -1,0 +1,185 @@
+{
+  "_nota": "Cola de la fábrica web. estados: pendiente → en_curso → publicado | sin_fuentes | error. prioridad 1-10 (10 = primero). tipo: guia | calculadora | mejora. La fábrica añade temas nuevos desde Search Console.",
+  "temas": [
+    {
+      "slug": "actualizar-programa-baterias",
+      "tema": "Actualizar los datos del programa federal Cheaper Home Batteries (caducados: revisados por última vez el 20/09/2026)",
+      "tipo": "mejora",
+      "hub": "/solar-batteries/federal-battery-program",
+      "prioridad": 10,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "hot-water-system-replacement-cost",
+      "tema": "Hot water system replacement cost (gas, electric, heat pump, solar)",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 9,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "heat-pump-hot-water-running-cost",
+      "tema": "Heat pump vs electric vs gas hot water running cost calculator",
+      "tipo": "calculadora",
+      "hub": "/calculators",
+      "prioridad": 9,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "ceiling-insulation-cost",
+      "tema": "Ceiling insulation cost in Australia (por m², tipo y R-value)",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "double-glazing-cost",
+      "tema": "Double glazing windows cost (cambiar ventanas vs retrofit)",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "gas-vs-electric-cooking-cost",
+      "tema": "Gas vs induction cooktop running cost calculator",
+      "tipo": "calculadora",
+      "hub": "/calculators",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "house-painting-cost",
+      "tema": "House painting cost (interior y exterior, por m² y por habitación)",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "fence-installation-cost",
+      "tema": "Colorbond y timber fence cost per metre",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "ev-charger-installation-cost",
+      "tema": "Home EV charger installation cost (Level 2, cableado, cuadro eléctrico)",
+      "tipo": "guia",
+      "hub": "/trades",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "electric-heater-running-cost",
+      "tema": "Electric heater running cost calculator (panel, oil, fan, reverse cycle)",
+      "tipo": "calculadora",
+      "hub": "/calculators",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "clothes-dryer-running-cost",
+      "tema": "Clothes dryer running cost calculator (vented, condenser, heat pump)",
+      "tipo": "calculadora",
+      "hub": "/calculators",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "flooring-installation-cost",
+      "tema": "Flooring cost per m² (hybrid, laminate, carpet, timber, tiles)",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "gutter-replacement-cost",
+      "tema": "Gutter replacement and guard cost",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "decking-cost",
+      "tema": "Deck building cost per m² (timber vs composite)",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "concrete-driveway-cost",
+      "tema": "Concrete driveway cost per m²",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "termite-inspection-treatment-cost",
+      "tema": "Termite inspection and treatment cost",
+      "tipo": "guia",
+      "hub": "/trades",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "tiler-cost",
+      "tema": "Tiler cost per m² and hourly rates",
+      "tipo": "guia",
+      "hub": "/trades",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "going-all-electric-cost",
+      "tema": "Cost to go all-electric (gas disconnection, hot water, cooking, heating)",
+      "tipo": "guia",
+      "hub": "/solar-batteries",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "fridge-running-cost",
+      "tema": "Fridge and freezer running cost calculator",
+      "tipo": "calculadora",
+      "hub": "/calculators",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "ducted-gas-heating-running-cost",
+      "tema": "Ducted gas heating vs reverse cycle running cost",
+      "tipo": "guia",
+      "hub": "/air-conditioning",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026"
+    }
+  ]
+}

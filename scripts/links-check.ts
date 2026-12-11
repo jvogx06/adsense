@@ -5,6 +5,7 @@
  * 2. Every internal `href` literal in source must resolve to a known route.
  * Exits non-zero on any broken link or missing route.
  */
+import { programmaticHrefs } from "../src/content/programmatic/generated";
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, extname } from "node:path";
 import { content } from "@/lib/content/registry";
@@ -34,6 +35,12 @@ for (const e of content) {
     if (!existsSync(join(APP_DIR, "states", "[state]", "page.tsx"))) {
       errors.push(`Missing dynamic state route for ${e.slug}`);
     }
+    continue;
+  }
+  if (programmaticHrefs.includes(e.slug)) {
+    const parts = e.slug.split("/").filter(Boolean);
+    const dyn = join(APP_DIR, ...parts.slice(0, -1), "[slug]", "page.tsx");
+    if (!existsSync(dyn)) errors.push(`Missing dynamic route for programmatic page ${e.slug}`);
     continue;
   }
   const file = join(APP_DIR, ...e.slug.split("/").filter(Boolean), "page.tsx");

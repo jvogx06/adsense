@@ -17,6 +17,8 @@
   },
   "scripts": {
     "dev": "next dev",
+    "gen": "tsx scripts/gen-programmatic.ts",
+    "prebuild": "tsx scripts/gen-programmatic.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
@@ -27,7 +29,8 @@
     "data:audit": "tsx scripts/data-audit.ts",
     "links:check": "tsx scripts/links-check.ts",
     "seo:check": "tsx scripts/seo-audit.ts",
-    "prelaunch:check": "tsx scripts/prelaunch-check.ts"
+    "prelaunch:check": "tsx scripts/prelaunch-check.ts",
+    "gen:check": "tsx scripts/gen-programmatic.ts --check"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

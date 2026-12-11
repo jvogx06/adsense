@@ -25,6 +25,13 @@ export default function CalculatorsHub() {
         </section>
       ))}
 
+      <section className="mb-10">
+        <SectionHeading title="Appliance running costs" intro="One page per appliance, each with its own calculator and sourced power figures." />
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <LinkCard href="/running-costs" title="Appliance running costs" description="What heaters, dryers, fridges and other appliances cost to run, at your own electricity rate." />
+        </div>
+      </section>
+
       <section className="mb-4">
         <SectionHeading title="Trades" intro="A quote comparison worksheet is built into the trade cost guides." />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

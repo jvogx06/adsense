@@ -3,6 +3,7 @@ import {
   sourceRecordSchema,
   type SourceRecord,
 } from "@/lib/validation/schemas";
+import { programmaticPages } from "@/content/programmatic/generated";
 
 /**
  * Source registry — every numeric or regulatory fact traces to one entry here.
@@ -251,6 +252,11 @@ const records: SourceRecord[] = [
     referenceOnly: true,
   },
 ];
+
+// Sources introduced by programmatic (JSON) pages — see src/content/programmatic.
+for (const page of programmaticPages) {
+  for (const src of page.sources) records.push(src);
+}
 
 // Validate every record and guard against duplicate ids at module load.
 const seen = new Set<string>();

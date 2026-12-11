@@ -4,6 +4,8 @@ import {
   contentIntentEnum,
   isoDate,
 } from "@/lib/validation/schemas";
+import { programmaticPages } from "@/content/programmatic/generated";
+import { FAMILIES, pageHref } from "@/content/programmatic/schema";
 
 /**
  * Content registry — the single index of every page's metadata (its
@@ -251,6 +253,36 @@ function stateEntry(slug: string, name: string, keyword: string): ContentEntry {
         "Awaiting verified, differentiated state-specific data (§33); currently links to national tools.",
     },
   );
+}
+
+// -- Programmatic pages (JSON + template, see src/content/programmatic) --
+entries.push(
+  entry(
+    "/running-costs",
+    "Appliance Running Costs",
+    "Appliance Running Cost Calculators Australia",
+    "What common household appliances cost to run in Australia, each with a calculator, measured or rated power draw and the source it comes from.",
+    "energy",
+    "informational",
+    "appliance running cost Australia",
+    { parentHub: null },
+  ),
+);
+for (const p of programmaticPages) {
+  const hub = FAMILIES[p.family].hub;
+  entries.push({
+    ...entry(pageHref(p), p.title, p.metaTitle, p.description, "energy", "tool", p.primaryKeyword, {
+      status: p.status,
+      noindexReason: p.noindexReason,
+      sourceIds: p.sourceIds,
+      parentHub: hub,
+      relatedSlugs: p.related.map((r) => r.href),
+      aliases: p.aliases,
+      headings: p.sections.map((x) => x.heading),
+    }),
+    publishedAt: p.publishedAt,
+    updatedAt: p.updatedAt,
+  });
 }
 
 // Validate + guard unique slugs, meta titles and descriptions at load.

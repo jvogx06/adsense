@@ -1,5 +1,5 @@
 {
-  "_nota": "Cola de la fábrica web. estados: pendiente → en_curso → publicado | sin_fuentes | error. prioridad 1-10 (10 = primero). tipo: guia | calculadora | mejora. La fábrica añade temas nuevos desde Search Console.",
+  "_nota": "Cola de la fábrica web. estados: pendiente → en_curso → publicado | sin_fuentes | error. prioridad 1-10 (10 = primero). tipo: running-costs (familia JSON) | guia | calculadora | mejora | familia-nueva. La fábrica añade temas nuevos desde Search Console y búsquedas.",
   "temas": [
     {
       "slug": "actualizar-programa-baterias",
@@ -85,7 +85,7 @@
     {
       "slug": "electric-heater-running-cost",
       "tema": "Electric heater running cost calculator (panel, oil, fan, reverse cycle)",
-      "tipo": "calculadora",
+      "tipo": "running-costs",
       "hub": "/calculators",
       "prioridad": 7,
       "estado": "pendiente",
@@ -94,7 +94,7 @@
     {
       "slug": "clothes-dryer-running-cost",
       "tema": "Clothes dryer running cost calculator (vented, condenser, heat pump)",
-      "tipo": "calculadora",
+      "tipo": "running-costs",
       "hub": "/calculators",
       "prioridad": 7,
       "estado": "pendiente",
@@ -166,7 +166,7 @@
     {
       "slug": "fridge-running-cost",
       "tema": "Fridge and freezer running cost calculator",
-      "tipo": "calculadora",
+      "tipo": "running-costs",
       "hub": "/calculators",
       "prioridad": 5,
       "estado": "pendiente",
@@ -180,6 +180,430 @@
       "prioridad": 5,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026"
+    },
+    {
+      "slug": "rc-electric-heater",
+      "tema": "How much does it cost to run a Electric heater in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/electric-heater.json",
+      "hub": "/running-costs",
+      "prioridad": 10,
+      "estado": "publicado",
+      "origen": "semilla 11/12/2026",
+      "url": "https://www.homecostaustralia.com/running-costs/electric-heater"
+    },
+    {
+      "slug": "rc-clothes-dryer",
+      "tema": "How much does it cost to run a Clothes dryer (vented, condenser, heat pump) in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/clothes-dryer.json",
+      "hub": "/running-costs",
+      "prioridad": 9,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-fridge",
+      "tema": "How much does it cost to run a Fridge in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/fridge.json",
+      "hub": "/running-costs",
+      "prioridad": 9,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-freezer",
+      "tema": "How much does it cost to run a Chest and upright freezer in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/freezer.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-dishwasher",
+      "tema": "How much does it cost to run a Dishwasher in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/dishwasher.json",
+      "hub": "/running-costs",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-washing-machine",
+      "tema": "How much does it cost to run a Washing machine (front vs top loader) in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/washing-machine.json",
+      "hub": "/running-costs",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-electric-blanket",
+      "tema": "How much does it cost to run a Electric blanket in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/electric-blanket.json",
+      "hub": "/running-costs",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-oven",
+      "tema": "How much does it cost to run a Electric oven in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/oven.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-induction-cooktop",
+      "tema": "How much does it cost to run a Induction cooktop in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/induction-cooktop.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-air-fryer",
+      "tema": "How much does it cost to run a Air fryer in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/air-fryer.json",
+      "hub": "/running-costs",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-kettle",
+      "tema": "How much does it cost to run a Electric kettle in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/kettle.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-microwave",
+      "tema": "How much does it cost to run a Microwave in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/microwave.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-pool-pump",
+      "tema": "How much does it cost to run a Pool pump in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/pool-pump.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-spa",
+      "tema": "How much does it cost to run a Spa / hot tub in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/spa.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-dehumidifier",
+      "tema": "How much does it cost to run a Dehumidifier in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/dehumidifier.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-fan",
+      "tema": "How much does it cost to run a Ceiling and pedestal fan in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/fan.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-evaporative-cooler",
+      "tema": "How much does it cost to run a Evaporative cooler in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/evaporative-cooler.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-portable-air-conditioner",
+      "tema": "How much does it cost to run a Portable air conditioner in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/portable-air-conditioner.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-heated-towel-rail",
+      "tema": "How much does it cost to run a Heated towel rail in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/heated-towel-rail.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-electric-hot-water-system",
+      "tema": "How much does it cost to run a Electric hot water system in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/electric-hot-water-system.json",
+      "hub": "/running-costs",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-heat-pump-hot-water",
+      "tema": "How much does it cost to run a Heat pump hot water system in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/heat-pump-hot-water.json",
+      "hub": "/running-costs",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-tv",
+      "tema": "How much does it cost to run a TV in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/tv.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-gaming-pc",
+      "tema": "How much does it cost to run a Gaming PC and console in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/gaming-pc.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-desktop-computer",
+      "tema": "How much does it cost to run a Desktop computer and monitor in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/desktop-computer.json",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-electric-car-charger",
+      "tema": "How much does it cost to run a EV charging at home (Level 2 charger) in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/electric-car-charger.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-slow-cooker",
+      "tema": "How much does it cost to run a Slow cooker in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/slow-cooker.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-rice-cooker",
+      "tema": "How much does it cost to run a Rice cooker in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/rice-cooker.json",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-coffee-machine",
+      "tema": "How much does it cost to run a Coffee machine in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/coffee-machine.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-hair-dryer",
+      "tema": "How much does it cost to run a Hair dryer in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/hair-dryer.json",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-aquarium",
+      "tema": "How much does it cost to run a Aquarium heater and filter in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/aquarium.json",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-bar-fridge",
+      "tema": "How much does it cost to run a Bar fridge in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/bar-fridge.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-underfloor-heating",
+      "tema": "How much does it cost to run a Electric underfloor heating in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/underfloor-heating.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-wine-fridge",
+      "tema": "How much does it cost to run a Wine fridge in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/wine-fridge.json",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-robot-vacuum",
+      "tema": "How much does it cost to run a Robot vacuum in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/robot-vacuum.json",
+      "hub": "/running-costs",
+      "prioridad": 4,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-ducted-air-conditioner",
+      "tema": "How much does it cost to run a Ducted air conditioner (whole home) in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/ducted-air-conditioner.json",
+      "hub": "/running-costs",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "rc-split-system",
+      "tema": "How much does it cost to run a Split system air conditioner in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/split-system.json",
+      "hub": "/running-costs",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "semilla 11/12/2026",
+      "url": null
+    },
+    {
+      "slug": "familia-precios-luz-estados",
+      "tema": "Nueva familia: precios oficiales de la luz por estado y zona (DMO de la AER y VDO de Victoria), con calculadora de factura",
+      "tipo": "familia-nueva",
+      "hub": "/electricity-prices",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "plan 11/12/2026"
+    },
+    {
+      "slug": "familia-ayudas-estados",
+      "tema": "Nueva familia: ayudas y subvenciones del hogar de cada estado (solar, baterías, eficiencia), con fuente oficial",
+      "tipo": "familia-nueva",
+      "hub": "/rebates",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "plan 11/12/2026"
+    },
+    {
+      "slug": "familia-oficios",
+      "tema": "Nueva familia: coste por oficio (tiler, plasterer, roofer, painter, carpenter…) con tarifas publicadas y salarios mínimos de Fair Work",
+      "tipo": "familia-nueva",
+      "hub": "/trades",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "plan 11/12/2026"
     }
-  ]
+  ],
+  "lote_por_ejecucion": 5
 }

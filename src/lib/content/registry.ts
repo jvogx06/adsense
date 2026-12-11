@@ -268,6 +268,7 @@ entries.push(
     { parentHub: null },
   ),
 );
+entries[entries.length - 1] = { ...entries[entries.length - 1]!, publishedAt: "2026-12-11", updatedAt: "2026-12-11" };
 for (const p of programmaticPages) {
   const hub = FAMILIES[p.family].hub;
   entries.push({

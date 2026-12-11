@@ -65,4 +65,4 @@ Qué página se ha creado o mejorado (con la URL), qué dicen los datos de Googl
 - Revisa que los programas de ayudas (p. ej. el federal de baterías) siguen vigentes con los mismos importes.
 
 ## Aprendizajes
-- (vacío)
+- 11/12/2026: la web estuvo meses sin indexar por una cabecera `X-Robots-Tag: noindex` (no se ve en el HTML). Tras cada cambio en `next.config.ts` o en la configuración, comprueba con `VERCEL_ENV=production pnpm build` que `.next/routes-manifest.json` no lleva `X-Robots-Tag`.

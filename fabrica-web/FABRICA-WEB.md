@@ -6,6 +6,15 @@ Manual que siguen las tareas programadas «Fábrica web» varias veces al día, 
 
 **Lee en este orden y nada más de entrada** (ahorra uso): este archivo → `fabrica-web/cola.json` → las últimas 20 líneas de `fabrica-web/registro.md`. `AGENTS.md` solo la primera vez que dudes de una regla. El resto con `grep`, nunca archivos enteros.
 
+## Panel en directo (obligatorio, barato)
+Javier mira el **Panel web** (https://claude.ai/artifact/5Qt46NAmCFFukXSaPztwvV). Lee tres hojas del libro de Claude Sheets «Fábrica de reels · en directo» con el conector **Claude Docs**. Si no escribes, el panel parece parado. Un fallo del panel nunca para la fábrica.
+- S = `ref: {"object":"node","id":"c7f4f6c5-db02"}`, `container: {"kind":"project","id":"985c6420-764f-474c-9c6a-73c415ef66ff"}`, `engine: "workbook"`. Antes de la primera llamada: `guide(items=["topic.sheets"])` del conector Claude Docs.
+- Fechas como texto con apóstrofo y hora de Madrid: `"'2026-12-12 13:20"`.
+- **Al empezar cada paso** del ciclo: `read(S, {"kind":"readSheets"})` → revisión R, y `update(S, {"kind":"applyEdits","base":R,"edits":[ {"kind":"writeCells","sheet":"Web Ahora","topLeft":"B2","rows":[["Fábrica web"],["<paso>"],["<lote, p. ej. 3/5 · fridge>"],["'<hora inicio>"],[<0-100>],["<siguiente>"]]}, {"kind":"insertRows","sheet":"Web Actividad","besideRow":2,"side":"above","count":1}, {"kind":"writeCells","sheet":"Web Actividad","topLeft":"A2","rows":[["'<hora>","Fábrica web","<paso>","<ruta de página o —>","<detalle corto>","En marcha|Hecho|Error"]]} ]})`.
+- Nombres de paso (el panel los reconoce): **Mirar Google** 10 · **Buscar temas** 20 · **Investigar** 40 · **Crear** 60 · **Revisar** 80 · **Publicar** 95. Al acabar: Tarea «En espera», Paso «—», Progreso 0, Siguiente la próxima hora.
+- **Al publicar**: por cada página nueva, `insertRows` encima de la fila 2 de `Web Publicadas` y `writeCells` A2 `[["'AAAA-MM-DD","https://www.homecostaustralia.com/<ruta>","<título>","<familia>","Nueva (fábrica)","Sí|No"]]` (Sí si es `published-index`). Si una página pasa a noindex en la poda, cambia su columna F a «No».
+- Si el `update` falla por `baseIsNotTheRevision`, vuelve a leer y reintenta UNA vez.
+
 ## Reglas que nunca se rompen
 1. **Nada inventado.** Cada número sale de una fuente con URL y fecha (en `sources` del JSON de la página o ya en `src/data/sources/registry.ts`). Si no hay fuente fiable, la página no se publica: el tema pasa a `sin_fuentes`.
 2. **Cada página responde a una búsqueda distinta de verdad.** Como en el vídeo (la misma calculadora para cada país porque cada país tiene datos distintos): aquí cada electrodoméstico, cada estado con su tarifa o ayuda propia, cada oficio. **Prohibido** clonar una página cambiando una palabra (p. ej. «heater cost Sydney» y «heater cost Melbourne» con los mismos datos). Google castiga el «abuso de contenido a escala» y puede hundir toda la web.

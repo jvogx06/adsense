@@ -1,0 +1,107 @@
+{
+  "family": "running-costs",
+  "slug": "electric-blanket",
+  "appliance": "Electric blanket",
+  "title": "How Much Does It Cost to Run an Electric Blanket in Australia?",
+  "metaTitle": "Electric Blanket Running Cost Calculator Australia",
+  "description": "Work out what an electric blanket costs per night and per winter, from pre-heating only to longer use, at your own electricity rate.",
+  "primaryKeyword": "electric blanket running cost Australia",
+  "aliases": [
+    "cost to run an electric blanket",
+    "electric blanket cost per night",
+    "electric blanket vs heater cost",
+    "how many watts is an electric blanket"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "An electric blanket is one of the cheapest ways to stay warm at night because it draws only around 100–150 watts, according to CHOICE. Pre-heating the bed for about 30 minutes, as Red Energy suggests, uses 0.05–0.075 kWh, so a few cents a night at typical rates. CHOICE says even a single-bed blanket used to pre-heat and run overnight every night for three months should cost no more than $48 a season.",
+  "presets": [
+    {
+      "label": "100 W blanket, 30 min pre-heat",
+      "watts": 100,
+      "hoursPerDay": 0.5,
+      "daysPerWeek": 7,
+      "sourceId": "choice-electric-blankets-buying-guide-2025",
+      "note": "Lower end of CHOICE's typical 100–150 W range; 30-minute pre-heat from Red Energy's guide."
+    },
+    {
+      "label": "150 W blanket, 30 min pre-heat",
+      "watts": 150,
+      "hoursPerDay": 0.5,
+      "daysPerWeek": 7,
+      "sourceId": "choice-electric-blankets-buying-guide-2025",
+      "note": "Upper end of CHOICE's typical 100–150 W range; 30-minute pre-heat from Red Energy's guide."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What changes the cost of an electric blanket",
+      "paragraphs": [
+        "The cost depends on the blanket's wattage, the heat setting and how long it stays on. Most blankets use their full power only on the highest setting; lower settings cycle the element and use less. Bed size matters too, since a queen or king blanket has more heating wire than a single.",
+        "If you leave the blanket on after getting into bed, add those hours in the calculator. CHOICE advises against all-night use even when a blanket has an all-night mode, so for most people pre-heating is the main cost."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Electric blanket or heater at night?",
+      "paragraphs": [
+        "Portable electric heaters used about 1.6–2.0 kWh per hour in CHOICE's 2026 heater tests, more than ten times a 150 W blanket, and it has to warm the whole room. Warming only the bed is far cheaper per hour, and Red Energy notes a blanket can be more economical than heating the whole room."
+      ],
+      "bullets": [
+        "Pre-heat the bed, then switch the blanket off or down once you are in.",
+        "Use a timer or auto-off model so it cannot run all night by mistake.",
+        "Check the blanket regularly for worn cords or hot spots and replace it if damaged."
+      ]
+    }
+  ],
+  "tips": [
+    "Read the wattage on the controller or label and enter it for an exact figure.",
+    "Lower settings use less power than the maximum.",
+    "Store the blanket rolled, not folded tightly, to protect the heating wires.",
+    "Follow the manufacturer's safety instructions and stop using a blanket that is damaged."
+  ],
+  "related": [
+    {
+      "label": "Electric heater running cost",
+      "href": "/running-costs/electric-heater"
+    },
+    {
+      "label": "Reverse-cycle air conditioner running cost",
+      "href": "/air-conditioning/reverse-cycle-running-cost"
+    },
+    {
+      "label": "All appliance running costs",
+      "href": "/running-costs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "choice-electric-blankets-buying-guide-2025",
+      "title": "How to buy the best electric blanket",
+      "organisation": "CHOICE",
+      "url": "https://www.choice.com.au/home-and-living/bedroom/electric-blankets/buying-guides/electric-blankets",
+      "sourceType": "publisher",
+      "publishedAt": "2025-12-09",
+      "updatedAt": "2025-12-10",
+      "checkedAt": "2026-12-11",
+      "notes": "Consumer organisation buying guide: most electric blankets are around 100–150 W; a single-bed blanket should cost no more than $48 a season including pre-heating and overnight use every night for three months; CHOICE advises against all-night use."
+    },
+    {
+      "id": "red-energy-electric-blankets-2024",
+      "title": "The low-down on electric blankets",
+      "organisation": "Red Energy",
+      "url": "https://www.redenergy.com.au/living-energy/energy-saving/the-low-down-on-electric-blankets",
+      "sourceType": "publisher",
+      "publishedAt": "2024-11-05",
+      "checkedAt": "2026-12-11",
+      "notes": "Energy retailer guide: electric blankets typically draw 100–150 W, take about 30 minutes to preheat a bed and can often be switched off once in bed."
+    }
+  ],
+  "sourceIds": [
+    "choice-electric-blankets-buying-guide-2025",
+    "red-energy-electric-blankets-2024",
+    "choice-electric-heater-types-2026"
+  ]
+}

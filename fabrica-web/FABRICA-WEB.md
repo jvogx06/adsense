@@ -87,3 +87,6 @@ Cada ejecución gasta uso del plan de Claude de Javier, el mismo que la fábrica
 ## Aprendizajes
 - 11/12/2026: la web estuvo meses sin indexar por una cabecera `X-Robots-Tag: noindex` (no se ve en el HTML). Tras cada cambio en `next.config.ts` o en la configuración, comprueba con `VERCEL_ENV=production pnpm build` que `.next/routes-manifest.json` no lleva `X-Robots-Tag`.
 - 11/12/2026: motor de páginas por datos creado (familia `running-costs`). Una página = un JSON; `pnpm gen` y listo. No crear páginas `.tsx` a mano salvo hubs y plantillas.
+- 11/12/2026: Sustainability Victoria («Reduce fridge and freezer costs at home», «clothes-dryers») tiene tablas oficiales de kWh/año o coste/año por tamaño y estrellas: buena fuente gubernamental. Aparatos que funcionan 24 h (nevera, congelador) → vatios medios = kWh/año ÷ 8,76, con hoursPerDay 24 y la conversión explicada en `note`.
+- 11/12/2026: las páginas de CHOICE dan las tablas por modelo solo a socios; el texto libre trae cifras sueltas y metodología (tarifa 40c/kWh). Leer con WebFetch pidiendo «quote exact sentences».
+- 11/12/2026: secadora, lavadora y lavavajillas se miden POR CICLO; no publicarlas con vatios inventados. Primero añadir un preset `kWhPerCycle` al esquema.

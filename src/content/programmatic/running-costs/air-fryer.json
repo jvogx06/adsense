@@ -1,0 +1,111 @@
+{
+  "family": "running-costs",
+  "slug": "air-fryer",
+  "appliance": "Air fryer",
+  "title": "How Much Does It Cost to Run an Air Fryer in Australia?",
+  "metaTitle": "Air Fryer Running Cost Calculator: Air Fryer vs Oven",
+  "description": "Work out what an air fryer costs per meal, week and year, and how it compares with an electric oven, using CHOICE's side-by-side cooking test.",
+  "primaryKeyword": "air fryer running cost Australia",
+  "aliases": [
+    "air fryer vs oven cost",
+    "is an air fryer cheaper than an oven",
+    "air fryer electricity use",
+    "cost to use an air fryer"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "An air fryer usually costs only a few cents per meal because it uses less power than an oven and cooks faster. In CHOICE's test at 170°C, sausages and roast vegetables cost 9 cents in an air fryer (20 minutes) against 31 cents in an electric oven (36 minutes) at 32c/kWh, and an apple pie cost 15 cents against 43 cents. Enter your own cooking time and electricity rate below to see the cost per meal and per year.",
+  "presets": [
+    {
+      "label": "Air fryer: sausages and roast veg (20 min)",
+      "watts": 844,
+      "hoursPerDay": 0.333,
+      "daysPerWeek": 7,
+      "sourceId": "choice-air-fryer-vs-oven-2023",
+      "note": "Derived from CHOICE's test: 9c at 32c/kWh ≈ 0.28 kWh over 20 minutes at 170°C."
+    },
+    {
+      "label": "Air fryer: apple pie (35 min)",
+      "watts": 804,
+      "hoursPerDay": 0.583,
+      "daysPerWeek": 7,
+      "sourceId": "choice-air-fryer-vs-oven-2023",
+      "note": "Derived from CHOICE's test: 15c at 32c/kWh ≈ 0.47 kWh over 35 minutes at 170°C."
+    },
+    {
+      "label": "Electric oven: sausages and roast veg (36 min)",
+      "watts": 1615,
+      "hoursPerDay": 0.6,
+      "daysPerWeek": 7,
+      "sourceId": "choice-air-fryer-vs-oven-2023",
+      "note": "Derived from CHOICE's test: 31c at 32c/kWh ≈ 0.97 kWh over 36 minutes at 170°C."
+    },
+    {
+      "label": "Electric oven: apple pie incl. preheat (50 min)",
+      "watts": 1612,
+      "hoursPerDay": 0.833,
+      "daysPerWeek": 7,
+      "sourceId": "choice-air-fryer-vs-oven-2023",
+      "note": "Derived from CHOICE's test: 43c at 32c/kWh ≈ 1.34 kWh over 50 minutes, including 15 minutes of preheating."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Air fryer vs oven: where the saving comes from",
+      "paragraphs": [
+        "Two things make the air fryer cheaper in CHOICE's test: it drew around half the power of the oven at the same temperature, and it finished each meal sooner because there is less space to heat and no long preheat. Combined, the air fryer meals cost roughly a quarter to a third of the oven meals.",
+        "The average power figures in the table are worked back from CHOICE's published costs and times, so treat them as approximate. Your own air fryer's rated wattage on the base or in the manual is the maximum it can draw; thermostat cycling means the average is usually lower."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "When the oven still makes sense",
+      "paragraphs": [
+        "An air fryer basket holds a limited amount. For a large family meal you may need to cook in batches, and two or three air fryer runs can erase much of the saving over one oven load. The oven is also the better tool for large roasts and trays of baking."
+      ],
+      "bullets": [
+        "Small portions, reheating and frozen snacks: air fryer.",
+        "Large roasts or several trays at once: oven, filled as fully as possible.",
+        "Skip preheating where the recipe allows; in CHOICE's test the oven pie included 15 minutes of preheat."
+      ]
+    }
+  ],
+  "tips": [
+    "Cook in one batch where possible instead of several short runs.",
+    "Do not overfill the basket; food cooks unevenly and takes longer.",
+    "Check your bill's rate, as cooking at peak times costs more on time-of-use tariffs.",
+    "Clean the basket and element regularly so heat transfers efficiently."
+  ],
+  "related": [
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    },
+    {
+      "label": "Electric heater running cost",
+      "href": "/running-costs/electric-heater"
+    },
+    {
+      "label": "All appliance running costs",
+      "href": "/running-costs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "choice-air-fryer-vs-oven-2023",
+      "title": "Air fryer vs oven: Which cooks cheapest and fastest?",
+      "organisation": "CHOICE",
+      "url": "https://choice.com.au/home-and-living/kitchen/benchtop-cooking/articles/air-fryer-energy-costs-vs-oven",
+      "sourceType": "publisher",
+      "publishedAt": "2023-10-26",
+      "updatedAt": "2023-10-27",
+      "checkedAt": "2026-12-11",
+      "notes": "CHOICE side-by-side test cooking three meals at 170°C in an air fryer and an electric oven, with cooking time and cost at 32c/kWh. We convert each cost back to kWh (cost ÷ 32c) and divide by the cooking time to get an approximate average power draw."
+    }
+  ],
+  "sourceIds": [
+    "choice-air-fryer-vs-oven-2023"
+  ]
+}

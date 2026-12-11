@@ -1,0 +1,114 @@
+{
+  "family": "running-costs",
+  "slug": "freezer",
+  "appliance": "Freezer",
+  "title": "How Much Does It Cost to Run a Chest or Upright Freezer?",
+  "metaTitle": "Freezer Running Cost Calculator Australia",
+  "description": "Compare what chest and upright freezers cost to run each day and year by size and star rating, using government kWh figures and your own rate.",
+  "primaryKeyword": "freezer running cost Australia",
+  "aliases": [
+    "chest freezer running cost",
+    "upright freezer running cost",
+    "how much power does a chest freezer use",
+    "chest vs upright freezer energy"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A standalone freezer's running cost is its annual energy use multiplied by your electricity rate. Sustainability Victoria lists a 150-litre 3.5-star chest freezer at 185 kWh a year and a 350-litre 1.5-star upright freezer at 471 kWh a year, or $59 and $150 a year on a 31.9c/kWh tariff. At the same 350-litre size and 3.5-star rating, chest and upright models are listed at the same 279 kWh, so the star rating moves the cost more than the style.",
+  "presets": [
+    {
+      "label": "Chest 150 L, 3.5 stars",
+      "watts": 21.1,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 185 kWh/year for a 150 L chest freezer; shown as average draw over 24 h."
+    },
+    {
+      "label": "Chest 350 L, 3.5 stars",
+      "watts": 31.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 279 kWh/year for a 350 L chest freezer; shown as average draw over 24 h."
+    },
+    {
+      "label": "Chest 350 L, 2 stars",
+      "watts": 47.1,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 413 kWh/year for a 350 L chest freezer with a 2-star rating."
+    },
+    {
+      "label": "Upright 250 L, 4 stars",
+      "watts": 23.5,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 206 kWh/year for a 250 L upright freezer; shown as average draw over 24 h."
+    },
+    {
+      "label": "Upright 350 L, 3.5 stars",
+      "watts": 31.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 279 kWh/year for a 350 L upright freezer; shown as average draw over 24 h."
+    },
+    {
+      "label": "Upright 350 L, 1.5 stars",
+      "watts": 53.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 471 kWh/year for a 350 L upright freezer with a 1.5-star rating."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Chest or upright: which costs less to run?",
+      "paragraphs": [
+        "In Sustainability Victoria's figures, a 350-litre chest freezer and a 350-litre upright freezer with the same 3.5-star rating are both listed at 279 kWh a year. The bigger differences come from the rating: a 2-star 350-litre chest freezer uses 413 kWh and a 1.5-star upright of the same size 471 kWh, roughly half as much again or more than the 3.5-star models."
+      ],
+      "bullets": [
+        "Chest freezers: lid opens from the top, so cold air stays in when you open it, but items are harder to find.",
+        "Upright freezers: shelves and drawers make food easy to see, which can mean shorter door openings."
+      ]
+    },
+    {
+      "heading": "Is a spare freezer worth running?",
+      "paragraphs": [
+        "A half-empty freezer in the garage still runs all year. Work out its yearly cost with the calculator and compare it with what you actually save by buying in bulk or storing produce. If it is only needed at certain times of year, emptying and switching it off between uses avoids the whole cost for those months.",
+        "If you are choosing between a separate freezer and a larger fridge-freezer, compare the label kWh of both setups: Sustainability Victoria notes one large fridge-freezer is more efficient than two small appliances."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Set the freezer to around −18°C; colder than needed adds to the cost.",
+    "Defrost manual-defrost freezers when ice builds up, as thick ice makes them work harder.",
+    "Keep it out of direct sun and away from ovens or hot water systems.",
+    "Check the kWh/year on the label of your own freezer and enter it for an exact estimate."
+  ],
+  "related": [
+    {
+      "label": "Fridge running cost",
+      "href": "/running-costs/fridge"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    },
+    {
+      "label": "All appliance running costs",
+      "href": "/running-costs"
+    }
+  ],
+  "sources": [],
+  "sourceIds": [
+    "sv-fridge-freezer-running-costs"
+  ]
+}

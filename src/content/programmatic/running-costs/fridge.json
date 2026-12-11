@@ -1,0 +1,144 @@
+{
+  "family": "running-costs",
+  "slug": "fridge",
+  "appliance": "Fridge",
+  "title": "How Much Does It Cost to Run a Fridge in Australia?",
+  "metaTitle": "Fridge Running Cost Calculator Australia",
+  "description": "See what a fridge costs to run per day and year by size and star rating, using Sustainability Victoria's kWh figures and your own electricity rate.",
+  "primaryKeyword": "fridge running cost Australia",
+  "aliases": [
+    "how much electricity does a fridge use",
+    "cost to run a fridge per year",
+    "second fridge running cost",
+    "side by side fridge running cost"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A fridge runs around the clock, so its yearly cost is its annual energy use in kWh multiplied by your electricity rate. Sustainability Victoria lists a 350-litre two-door frost-free fridge at 250 kWh a year with 4 stars and 422 kWh a year with 2 stars, which it costs at $80 and $135 a year on a 31.9c/kWh tariff. Pick the closest size and rating below, or enter the kWh from your own fridge's energy label, and use the rate on your bill.",
+  "presets": [
+    {
+      "label": "200 L two-door, 3.5 stars",
+      "watts": 24.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 217 kWh/year for a 200 L two-door frost-free fridge; shown as average draw over 24 h."
+    },
+    {
+      "label": "350 L two-door, 4 stars",
+      "watts": 28.5,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 250 kWh/year for a 350 L two-door frost-free fridge; shown as average draw over 24 h."
+    },
+    {
+      "label": "350 L two-door, 2 stars",
+      "watts": 48.2,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 422 kWh/year for a 350 L two-door frost-free fridge with a 2-star rating."
+    },
+    {
+      "label": "500 L two-door, 4 stars",
+      "watts": 34.5,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 302 kWh/year for a 500 L two-door frost-free fridge; shown as average draw over 24 h."
+    },
+    {
+      "label": "600 L side-by-side, 3.5 stars",
+      "watts": 44.6,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 391 kWh/year for a 600 L side-by-side fridge; shown as average draw over 24 h."
+    },
+    {
+      "label": "700 L side-by-side, 2 stars",
+      "watts": 72.0,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-fridge-freezer-running-costs",
+      "note": "Sustainability Victoria: 631 kWh/year for a 700 L side-by-side fridge with a 2-star rating."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why the energy label matters more than the wattage",
+      "paragraphs": [
+        "A fridge's compressor switches on and off all day, so the wattage on the compliance plate says little about what it actually uses. The figure to look for is the kWh per year on the Energy Rating Label, which is what the presets above are based on. The power column shows that annual figure spread evenly over every hour of the year.",
+        "Sustainability Victoria's table shows how much the star rating changes the result: at 350 litres, the 2-star fridge uses about 70% more energy than the 4-star one, and at 500 litres the 2-star model uses 510 kWh a year against 302 kWh for 4 stars."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Bigger, side-by-side and second fridges",
+      "paragraphs": [
+        "Size and layout add up quickly. A 700-litre 2-star side-by-side fridge is listed at 631 kWh a year, nearly three times a 200-litre 3.5-star two-door model. Sustainability Victoria also notes it is more efficient to run one large fridge-freezer than two small ones, and suggests switching off an occasionally used second fridge until you need it."
+      ],
+      "bullets": [
+        "Compare the kWh/year on the label of models of the size you actually need.",
+        "A second fridge in the garage is often an older, low-star model: check its label or switch it off when empty.",
+        "Opening the door added 5–14% to running costs in CHOICE's tests, a smaller effect than the gap between star ratings."
+      ]
+    },
+    {
+      "heading": "Is it worth replacing an old fridge?",
+      "paragraphs": [
+        "Divide the difference in annual kWh between your current fridge and a new one by the price difference to see how many years the saving takes to pay back. Over ten years, Sustainability Victoria puts fridge running costs anywhere between $600 and $2,000, so a low-star fridge that will be kept a long time is where a higher rating pays off most."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Keep the fresh food section at 0–4°C and the freezer at −18°C; colder settings use more energy.",
+    "Leave space around the back and sides for air to circulate.",
+    "Check door seals: a gap lets cold air escape and the compressor runs longer.",
+    "Use your bill's rate (including any time-of-use rates) for the most accurate result."
+  ],
+  "related": [
+    {
+      "label": "Freezer running cost",
+      "href": "/running-costs/freezer"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    },
+    {
+      "label": "All appliance running costs",
+      "href": "/running-costs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sv-fridge-freezer-running-costs",
+      "title": "Reduce fridge and freezer costs at home",
+      "organisation": "Sustainability Victoria",
+      "url": "https://www.sustainability.vic.gov.au/energy-efficiency-and-reducing-emissions/save-energy-in-the-home/reduce-fridge-and-freezer-costs-at-home",
+      "sourceType": "government",
+      "checkedAt": "2026-12-11",
+      "notes": "Victorian Government agency table of annual energy use (kWh/year) and running cost for fridges and freezers by size and star rating, assuming 31.9c/kWh (typical Melbourne tariff). We convert kWh/year to an average power draw (kWh ÷ 8,760 h) so the calculator can apply the user's own rate."
+    },
+    {
+      "id": "choice-fridge-energy-efficiency-2024",
+      "title": "How to find an energy-efficient fridge",
+      "organisation": "CHOICE",
+      "url": "https://www.choice.com.au/home-and-living/kitchen/fridges/articles/energy-efficiency",
+      "sourceType": "publisher",
+      "publishedAt": "2024-03-11",
+      "updatedAt": "2024-03-11",
+      "checkedAt": "2026-12-11",
+      "notes": "Consumer organisation guidance: door opening increased running costs by 5–14% in CHOICE testing; recommended 0–4°C fresh food and −18°C freezer temperatures."
+    }
+  ],
+  "sourceIds": [
+    "sv-fridge-freezer-running-costs",
+    "choice-fridge-energy-efficiency-2024"
+  ]
+}

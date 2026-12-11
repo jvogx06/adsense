@@ -4,6 +4,224 @@ import type { ProgrammaticPage } from "./schema";
 
 export const programmaticPages: ProgrammaticPage[] = [
   {
+    "slug": "air-fryer",
+    "title": "How Much Does It Cost to Run an Air Fryer in Australia?",
+    "metaTitle": "Air Fryer Running Cost Calculator: Air Fryer vs Oven",
+    "description": "Work out what an air fryer costs per meal, week and year, and how it compares with an electric oven, using CHOICE's side-by-side cooking test.",
+    "primaryKeyword": "air fryer running cost Australia",
+    "aliases": [
+      "air fryer vs oven cost",
+      "is an air fryer cheaper than an oven",
+      "air fryer electricity use",
+      "cost to use an air fryer"
+    ],
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "An air fryer usually costs only a few cents per meal because it uses less power than an oven and cooks faster. In CHOICE's test at 170°C, sausages and roast vegetables cost 9 cents in an air fryer (20 minutes) against 31 cents in an electric oven (36 minutes) at 32c/kWh, and an apple pie cost 15 cents against 43 cents. Enter your own cooking time and electricity rate below to see the cost per meal and per year.",
+    "sections": [
+      {
+        "heading": "Air fryer vs oven: where the saving comes from",
+        "paragraphs": [
+          "Two things make the air fryer cheaper in CHOICE's test: it drew around half the power of the oven at the same temperature, and it finished each meal sooner because there is less space to heat and no long preheat. Combined, the air fryer meals cost roughly a quarter to a third of the oven meals.",
+          "The average power figures in the table are worked back from CHOICE's published costs and times, so treat them as approximate. Your own air fryer's rated wattage on the base or in the manual is the maximum it can draw; thermostat cycling means the average is usually lower."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "When the oven still makes sense",
+        "paragraphs": [
+          "An air fryer basket holds a limited amount. For a large family meal you may need to cook in batches, and two or three air fryer runs can erase much of the saving over one oven load. The oven is also the better tool for large roasts and trays of baking."
+        ],
+        "bullets": [
+          "Small portions, reheating and frozen snacks: air fryer.",
+          "Large roasts or several trays at once: oven, filled as fully as possible.",
+          "Skip preheating where the recipe allows; in CHOICE's test the oven pie included 15 minutes of preheat."
+        ]
+      }
+    ],
+    "tips": [
+      "Cook in one batch where possible instead of several short runs.",
+      "Do not overfill the basket; food cooks unevenly and takes longer.",
+      "Check your bill's rate, as cooking at peak times costs more on time-of-use tariffs.",
+      "Clean the basket and element regularly so heat transfers efficiently."
+    ],
+    "related": [
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      },
+      {
+        "label": "Electric heater running cost",
+        "href": "/running-costs/electric-heater"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [
+      {
+        "id": "choice-air-fryer-vs-oven-2023",
+        "title": "Air fryer vs oven: Which cooks cheapest and fastest?",
+        "organisation": "CHOICE",
+        "url": "https://choice.com.au/home-and-living/kitchen/benchtop-cooking/articles/air-fryer-energy-costs-vs-oven",
+        "sourceType": "publisher",
+        "publishedAt": "2023-10-26",
+        "updatedAt": "2023-10-27",
+        "checkedAt": "2026-12-11",
+        "notes": "CHOICE side-by-side test cooking three meals at 170°C in an air fryer and an electric oven, with cooking time and cost at 32c/kWh. We convert each cost back to kWh (cost ÷ 32c) and divide by the cooking time to get an approximate average power draw."
+      }
+    ],
+    "sourceIds": [
+      "choice-air-fryer-vs-oven-2023"
+    ],
+    "family": "running-costs",
+    "appliance": "Air fryer",
+    "presets": [
+      {
+        "label": "Air fryer: sausages and roast veg (20 min)",
+        "watts": 844,
+        "hoursPerDay": 0.333,
+        "daysPerWeek": 7,
+        "sourceId": "choice-air-fryer-vs-oven-2023",
+        "note": "Derived from CHOICE's test: 9c at 32c/kWh ≈ 0.28 kWh over 20 minutes at 170°C."
+      },
+      {
+        "label": "Air fryer: apple pie (35 min)",
+        "watts": 804,
+        "hoursPerDay": 0.583,
+        "daysPerWeek": 7,
+        "sourceId": "choice-air-fryer-vs-oven-2023",
+        "note": "Derived from CHOICE's test: 15c at 32c/kWh ≈ 0.47 kWh over 35 minutes at 170°C."
+      },
+      {
+        "label": "Electric oven: sausages and roast veg (36 min)",
+        "watts": 1615,
+        "hoursPerDay": 0.6,
+        "daysPerWeek": 7,
+        "sourceId": "choice-air-fryer-vs-oven-2023",
+        "note": "Derived from CHOICE's test: 31c at 32c/kWh ≈ 0.97 kWh over 36 minutes at 170°C."
+      },
+      {
+        "label": "Electric oven: apple pie incl. preheat (50 min)",
+        "watts": 1612,
+        "hoursPerDay": 0.833,
+        "daysPerWeek": 7,
+        "sourceId": "choice-air-fryer-vs-oven-2023",
+        "note": "Derived from CHOICE's test: 43c at 32c/kWh ≈ 1.34 kWh over 50 minutes, including 15 minutes of preheating."
+      }
+    ]
+  },
+  {
+    "slug": "electric-blanket",
+    "title": "How Much Does It Cost to Run an Electric Blanket in Australia?",
+    "metaTitle": "Electric Blanket Running Cost Calculator Australia",
+    "description": "Work out what an electric blanket costs per night and per winter, from pre-heating only to longer use, at your own electricity rate.",
+    "primaryKeyword": "electric blanket running cost Australia",
+    "aliases": [
+      "cost to run an electric blanket",
+      "electric blanket cost per night",
+      "electric blanket vs heater cost",
+      "how many watts is an electric blanket"
+    ],
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "An electric blanket is one of the cheapest ways to stay warm at night because it draws only around 100–150 watts, according to CHOICE. Pre-heating the bed for about 30 minutes, as Red Energy suggests, uses 0.05–0.075 kWh, so a few cents a night at typical rates. CHOICE says even a single-bed blanket used to pre-heat and run overnight every night for three months should cost no more than $48 a season.",
+    "sections": [
+      {
+        "heading": "What changes the cost of an electric blanket",
+        "paragraphs": [
+          "The cost depends on the blanket's wattage, the heat setting and how long it stays on. Most blankets use their full power only on the highest setting; lower settings cycle the element and use less. Bed size matters too, since a queen or king blanket has more heating wire than a single.",
+          "If you leave the blanket on after getting into bed, add those hours in the calculator. CHOICE advises against all-night use even when a blanket has an all-night mode, so for most people pre-heating is the main cost."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Electric blanket or heater at night?",
+        "paragraphs": [
+          "Portable electric heaters used about 1.6–2.0 kWh per hour in CHOICE's 2026 heater tests, more than ten times a 150 W blanket, and it has to warm the whole room. Warming only the bed is far cheaper per hour, and Red Energy notes a blanket can be more economical than heating the whole room."
+        ],
+        "bullets": [
+          "Pre-heat the bed, then switch the blanket off or down once you are in.",
+          "Use a timer or auto-off model so it cannot run all night by mistake.",
+          "Check the blanket regularly for worn cords or hot spots and replace it if damaged."
+        ]
+      }
+    ],
+    "tips": [
+      "Read the wattage on the controller or label and enter it for an exact figure.",
+      "Lower settings use less power than the maximum.",
+      "Store the blanket rolled, not folded tightly, to protect the heating wires.",
+      "Follow the manufacturer's safety instructions and stop using a blanket that is damaged."
+    ],
+    "related": [
+      {
+        "label": "Electric heater running cost",
+        "href": "/running-costs/electric-heater"
+      },
+      {
+        "label": "Reverse-cycle air conditioner running cost",
+        "href": "/air-conditioning/reverse-cycle-running-cost"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [
+      {
+        "id": "choice-electric-blankets-buying-guide-2025",
+        "title": "How to buy the best electric blanket",
+        "organisation": "CHOICE",
+        "url": "https://www.choice.com.au/home-and-living/bedroom/electric-blankets/buying-guides/electric-blankets",
+        "sourceType": "publisher",
+        "publishedAt": "2025-12-09",
+        "updatedAt": "2025-12-10",
+        "checkedAt": "2026-12-11",
+        "notes": "Consumer organisation buying guide: most electric blankets are around 100–150 W; a single-bed blanket should cost no more than $48 a season including pre-heating and overnight use every night for three months; CHOICE advises against all-night use."
+      },
+      {
+        "id": "red-energy-electric-blankets-2024",
+        "title": "The low-down on electric blankets",
+        "organisation": "Red Energy",
+        "url": "https://www.redenergy.com.au/living-energy/energy-saving/the-low-down-on-electric-blankets",
+        "sourceType": "publisher",
+        "publishedAt": "2024-11-05",
+        "checkedAt": "2026-12-11",
+        "notes": "Energy retailer guide: electric blankets typically draw 100–150 W, take about 30 minutes to preheat a bed and can often be switched off once in bed."
+      }
+    ],
+    "sourceIds": [
+      "choice-electric-blankets-buying-guide-2025",
+      "red-energy-electric-blankets-2024",
+      "choice-electric-heater-types-2026"
+    ],
+    "family": "running-costs",
+    "appliance": "Electric blanket",
+    "presets": [
+      {
+        "label": "100 W blanket, 30 min pre-heat",
+        "watts": 100,
+        "hoursPerDay": 0.5,
+        "daysPerWeek": 7,
+        "sourceId": "choice-electric-blankets-buying-guide-2025",
+        "note": "Lower end of CHOICE's typical 100–150 W range; 30-minute pre-heat from Red Energy's guide."
+      },
+      {
+        "label": "150 W blanket, 30 min pre-heat",
+        "watts": 150,
+        "hoursPerDay": 0.5,
+        "daysPerWeek": 7,
+        "sourceId": "choice-electric-blankets-buying-guide-2025",
+        "note": "Upper end of CHOICE's typical 100–150 W range; 30-minute pre-heat from Red Energy's guide."
+      }
+    ]
+  },
+  {
     "slug": "electric-heater",
     "title": "How Much Does It Cost to Run an Electric Heater in Australia?",
     "metaTitle": "Electric Heater Running Cost Calculator Australia",
@@ -112,9 +330,271 @@ export const programmaticPages: ProgrammaticPage[] = [
         "note": "Measured energy use of 1.62 kWh per hour (2400 W maximum heat output) in CHOICE testing."
       }
     ]
+  },
+  {
+    "slug": "freezer",
+    "title": "How Much Does It Cost to Run a Chest or Upright Freezer?",
+    "metaTitle": "Freezer Running Cost Calculator Australia",
+    "description": "Compare what chest and upright freezers cost to run each day and year by size and star rating, using government kWh figures and your own rate.",
+    "primaryKeyword": "freezer running cost Australia",
+    "aliases": [
+      "chest freezer running cost",
+      "upright freezer running cost",
+      "how much power does a chest freezer use",
+      "chest vs upright freezer energy"
+    ],
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A standalone freezer's running cost is its annual energy use multiplied by your electricity rate. Sustainability Victoria lists a 150-litre 3.5-star chest freezer at 185 kWh a year and a 350-litre 1.5-star upright freezer at 471 kWh a year, or $59 and $150 a year on a 31.9c/kWh tariff. At the same 350-litre size and 3.5-star rating, chest and upright models are listed at the same 279 kWh, so the star rating moves the cost more than the style.",
+    "sections": [
+      {
+        "heading": "Chest or upright: which costs less to run?",
+        "paragraphs": [
+          "In Sustainability Victoria's figures, a 350-litre chest freezer and a 350-litre upright freezer with the same 3.5-star rating are both listed at 279 kWh a year. The bigger differences come from the rating: a 2-star 350-litre chest freezer uses 413 kWh and a 1.5-star upright of the same size 471 kWh, roughly half as much again or more than the 3.5-star models."
+        ],
+        "bullets": [
+          "Chest freezers: lid opens from the top, so cold air stays in when you open it, but items are harder to find.",
+          "Upright freezers: shelves and drawers make food easy to see, which can mean shorter door openings."
+        ]
+      },
+      {
+        "heading": "Is a spare freezer worth running?",
+        "paragraphs": [
+          "A half-empty freezer in the garage still runs all year. Work out its yearly cost with the calculator and compare it with what you actually save by buying in bulk or storing produce. If it is only needed at certain times of year, emptying and switching it off between uses avoids the whole cost for those months.",
+          "If you are choosing between a separate freezer and a larger fridge-freezer, compare the label kWh of both setups: Sustainability Victoria notes one large fridge-freezer is more efficient than two small appliances."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Set the freezer to around −18°C; colder than needed adds to the cost.",
+      "Defrost manual-defrost freezers when ice builds up, as thick ice makes them work harder.",
+      "Keep it out of direct sun and away from ovens or hot water systems.",
+      "Check the kWh/year on the label of your own freezer and enter it for an exact estimate."
+    ],
+    "related": [
+      {
+        "label": "Fridge running cost",
+        "href": "/running-costs/fridge"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [],
+    "sourceIds": [
+      "sv-fridge-freezer-running-costs"
+    ],
+    "family": "running-costs",
+    "appliance": "Freezer",
+    "presets": [
+      {
+        "label": "Chest 150 L, 3.5 stars",
+        "watts": 21.1,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 185 kWh/year for a 150 L chest freezer; shown as average draw over 24 h."
+      },
+      {
+        "label": "Chest 350 L, 3.5 stars",
+        "watts": 31.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 279 kWh/year for a 350 L chest freezer; shown as average draw over 24 h."
+      },
+      {
+        "label": "Chest 350 L, 2 stars",
+        "watts": 47.1,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 413 kWh/year for a 350 L chest freezer with a 2-star rating."
+      },
+      {
+        "label": "Upright 250 L, 4 stars",
+        "watts": 23.5,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 206 kWh/year for a 250 L upright freezer; shown as average draw over 24 h."
+      },
+      {
+        "label": "Upright 350 L, 3.5 stars",
+        "watts": 31.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 279 kWh/year for a 350 L upright freezer; shown as average draw over 24 h."
+      },
+      {
+        "label": "Upright 350 L, 1.5 stars",
+        "watts": 53.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 471 kWh/year for a 350 L upright freezer with a 1.5-star rating."
+      }
+    ]
+  },
+  {
+    "slug": "fridge",
+    "title": "How Much Does It Cost to Run a Fridge in Australia?",
+    "metaTitle": "Fridge Running Cost Calculator Australia",
+    "description": "See what a fridge costs to run per day and year by size and star rating, using Sustainability Victoria's kWh figures and your own electricity rate.",
+    "primaryKeyword": "fridge running cost Australia",
+    "aliases": [
+      "how much electricity does a fridge use",
+      "cost to run a fridge per year",
+      "second fridge running cost",
+      "side by side fridge running cost"
+    ],
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A fridge runs around the clock, so its yearly cost is its annual energy use in kWh multiplied by your electricity rate. Sustainability Victoria lists a 350-litre two-door frost-free fridge at 250 kWh a year with 4 stars and 422 kWh a year with 2 stars, which it costs at $80 and $135 a year on a 31.9c/kWh tariff. Pick the closest size and rating below, or enter the kWh from your own fridge's energy label, and use the rate on your bill.",
+    "sections": [
+      {
+        "heading": "Why the energy label matters more than the wattage",
+        "paragraphs": [
+          "A fridge's compressor switches on and off all day, so the wattage on the compliance plate says little about what it actually uses. The figure to look for is the kWh per year on the Energy Rating Label, which is what the presets above are based on. The power column shows that annual figure spread evenly over every hour of the year.",
+          "Sustainability Victoria's table shows how much the star rating changes the result: at 350 litres, the 2-star fridge uses about 70% more energy than the 4-star one, and at 500 litres the 2-star model uses 510 kWh a year against 302 kWh for 4 stars."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Bigger, side-by-side and second fridges",
+        "paragraphs": [
+          "Size and layout add up quickly. A 700-litre 2-star side-by-side fridge is listed at 631 kWh a year, nearly three times a 200-litre 3.5-star two-door model. Sustainability Victoria also notes it is more efficient to run one large fridge-freezer than two small ones, and suggests switching off an occasionally used second fridge until you need it."
+        ],
+        "bullets": [
+          "Compare the kWh/year on the label of models of the size you actually need.",
+          "A second fridge in the garage is often an older, low-star model: check its label or switch it off when empty.",
+          "Opening the door added 5–14% to running costs in CHOICE's tests, a smaller effect than the gap between star ratings."
+        ]
+      },
+      {
+        "heading": "Is it worth replacing an old fridge?",
+        "paragraphs": [
+          "Divide the difference in annual kWh between your current fridge and a new one by the price difference to see how many years the saving takes to pay back. Over ten years, Sustainability Victoria puts fridge running costs anywhere between $600 and $2,000, so a low-star fridge that will be kept a long time is where a higher rating pays off most."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Keep the fresh food section at 0–4°C and the freezer at −18°C; colder settings use more energy.",
+      "Leave space around the back and sides for air to circulate.",
+      "Check door seals: a gap lets cold air escape and the compressor runs longer.",
+      "Use your bill's rate (including any time-of-use rates) for the most accurate result."
+    ],
+    "related": [
+      {
+        "label": "Freezer running cost",
+        "href": "/running-costs/freezer"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-fridge-freezer-running-costs",
+        "title": "Reduce fridge and freezer costs at home",
+        "organisation": "Sustainability Victoria",
+        "url": "https://www.sustainability.vic.gov.au/energy-efficiency-and-reducing-emissions/save-energy-in-the-home/reduce-fridge-and-freezer-costs-at-home",
+        "sourceType": "government",
+        "checkedAt": "2026-12-11",
+        "notes": "Victorian Government agency table of annual energy use (kWh/year) and running cost for fridges and freezers by size and star rating, assuming 31.9c/kWh (typical Melbourne tariff). We convert kWh/year to an average power draw (kWh ÷ 8,760 h) so the calculator can apply the user's own rate."
+      },
+      {
+        "id": "choice-fridge-energy-efficiency-2024",
+        "title": "How to find an energy-efficient fridge",
+        "organisation": "CHOICE",
+        "url": "https://www.choice.com.au/home-and-living/kitchen/fridges/articles/energy-efficiency",
+        "sourceType": "publisher",
+        "publishedAt": "2024-03-11",
+        "updatedAt": "2024-03-11",
+        "checkedAt": "2026-12-11",
+        "notes": "Consumer organisation guidance: door opening increased running costs by 5–14% in CHOICE testing; recommended 0–4°C fresh food and −18°C freezer temperatures."
+      }
+    ],
+    "sourceIds": [
+      "sv-fridge-freezer-running-costs",
+      "choice-fridge-energy-efficiency-2024"
+    ],
+    "family": "running-costs",
+    "appliance": "Fridge",
+    "presets": [
+      {
+        "label": "200 L two-door, 3.5 stars",
+        "watts": 24.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 217 kWh/year for a 200 L two-door frost-free fridge; shown as average draw over 24 h."
+      },
+      {
+        "label": "350 L two-door, 4 stars",
+        "watts": 28.5,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 250 kWh/year for a 350 L two-door frost-free fridge; shown as average draw over 24 h."
+      },
+      {
+        "label": "350 L two-door, 2 stars",
+        "watts": 48.2,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 422 kWh/year for a 350 L two-door frost-free fridge with a 2-star rating."
+      },
+      {
+        "label": "500 L two-door, 4 stars",
+        "watts": 34.5,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 302 kWh/year for a 500 L two-door frost-free fridge; shown as average draw over 24 h."
+      },
+      {
+        "label": "600 L side-by-side, 3.5 stars",
+        "watts": 44.6,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 391 kWh/year for a 600 L side-by-side fridge; shown as average draw over 24 h."
+      },
+      {
+        "label": "700 L side-by-side, 2 stars",
+        "watts": 72,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-fridge-freezer-running-costs",
+        "note": "Sustainability Victoria: 631 kWh/year for a 700 L side-by-side fridge with a 2-star rating."
+      }
+    ]
   }
 ];
 
 export const programmaticHrefs: string[] = [
+  "/running-costs/air-fryer",
+  "/running-costs/electric-blanket",
   "/running-costs/electric-heater",
+  "/running-costs/freezer",
+  "/running-costs/fridge",
 ];

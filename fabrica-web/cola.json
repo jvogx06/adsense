@@ -88,8 +88,10 @@
       "tipo": "running-costs",
       "hub": "/calculators",
       "prioridad": 7,
-      "estado": "pendiente",
-      "origen": "semilla 11/12/2026"
+      "estado": "publicado",
+      "origen": "semilla 11/12/2026",
+      "url": "https://www.homecostaustralia.com/running-costs/electric-heater",
+      "nota": "cubierto por rc-electric-heater"
     },
     {
       "slug": "clothes-dryer-running-cost",
@@ -98,7 +100,8 @@
       "hub": "/calculators",
       "prioridad": 7,
       "estado": "pendiente",
-      "origen": "semilla 11/12/2026"
+      "origen": "semilla 11/12/2026",
+      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
     },
     {
       "slug": "flooring-installation-cost",
@@ -169,8 +172,11 @@
       "tipo": "running-costs",
       "hub": "/calculators",
       "prioridad": 5,
-      "estado": "pendiente",
-      "origen": "semilla 11/12/2026"
+      "estado": "publicado",
+      "origen": "semilla 11/12/2026",
+      "url": "https://www.homecostaustralia.com/running-costs/fridge",
+      "fecha": "2026-12-11",
+      "nota": "cubierto por rc-fridge y rc-freezer"
     },
     {
       "slug": "ducted-gas-heating-running-cost",
@@ -201,7 +207,8 @@
       "prioridad": 9,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
     },
     {
       "slug": "rc-fridge",
@@ -210,9 +217,10 @@
       "pagina": "src/content/programmatic/running-costs/fridge.json",
       "hub": "/running-costs",
       "prioridad": 9,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/fridge",
+      "fecha": "2026-12-11"
     },
     {
       "slug": "rc-freezer",
@@ -221,9 +229,10 @@
       "pagina": "src/content/programmatic/running-costs/freezer.json",
       "hub": "/running-costs",
       "prioridad": 7,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/freezer",
+      "fecha": "2026-12-11"
     },
     {
       "slug": "rc-dishwasher",
@@ -234,7 +243,8 @@
       "prioridad": 8,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
     },
     {
       "slug": "rc-washing-machine",
@@ -245,7 +255,8 @@
       "prioridad": 8,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
     },
     {
       "slug": "rc-electric-blanket",
@@ -254,9 +265,10 @@
       "pagina": "src/content/programmatic/running-costs/electric-blanket.json",
       "hub": "/running-costs",
       "prioridad": 8,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/electric-blanket",
+      "fecha": "2026-12-11"
     },
     {
       "slug": "rc-oven",
@@ -287,9 +299,10 @@
       "pagina": "src/content/programmatic/running-costs/air-fryer.json",
       "hub": "/running-costs",
       "prioridad": 8,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/air-fryer",
+      "fecha": "2026-12-11"
     },
     {
       "slug": "rc-kettle",

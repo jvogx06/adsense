@@ -842,6 +842,140 @@ export const programmaticPages: ProgrammaticPage[] = [
     ]
   },
   {
+    "slug": "game-console",
+    "title": "How Much Does It Cost to Run a PS5 or Xbox in Australia?",
+    "metaTitle": "PS5 and Xbox Running Cost Calculator Australia",
+    "description": "Work out what a PlayStation 5 or Xbox Series X|S costs per hour, day and year of gaming, from the makers' own measured power figures.",
+    "primaryKeyword": "PS5 running cost Australia",
+    "aliases": [
+      "how much electricity does a ps5 use",
+      "xbox series x power consumption cost",
+      "game console electricity cost"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Sony's own measurements put a PlayStation 5 at about 197 to 219 watts while gaming, depending on the model, and Microsoft measured about 154 watts for an Xbox Series X and 74 watts for an Xbox Series S in active gameplay. Multiply the console's kilowatts by your hours of play and your electricity rate, or pick your console below and enter your own hours and rate.",
+    "sections": [
+      {
+        "heading": "Which console uses the most power",
+        "paragraphs": [
+          "Every PS5 model Sony lists draws roughly 200 to 220 watts while gaming, from the 2020 launch model to the 2026 revisions and the PS5 Pro. Microsoft's figures put the Xbox Series X at about 154 watts and the smaller Xbox Series S at about 74 watts, roughly a third of a PS5. These are averages measured by the manufacturers in their own tests; a demanding game can draw more and a menu screen less.",
+          "Add the TV or monitor separately: a large TV can use as much power as the console itself."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Rest mode and standby add up over a year",
+        "paragraphs": [
+          "A console left in rest mode keeps drawing a small amount of power around the clock. Sony lists 4.71 W for the latest PS5 models with all rest mode features on, but only 0.84 W when the console just stays connected to the internet. Because rest mode can run for 20 hours or more a day, turning off features you do not use, such as charging controllers through the USB ports, trims the yearly total."
+        ],
+        "bullets": [
+          "Turn off USB power in rest mode if you charge controllers elsewhere.",
+          "Set the console to switch off or enter rest mode after a short idle time.",
+          "Switch the console off fully before going away for a few days."
+        ]
+      },
+      {
+        "heading": "Streaming video on a console",
+        "paragraphs": [
+          "Watching Netflix or YouTube on a console usually draws less than gaming but more than a TV's built-in apps or a small streaming stick. If you mostly use the console for video, measure it with a plug-in power meter and enter that wattage in the calculator."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Pick your exact model: the model number (CFI-…) is on the label on the console.",
+      "Count rest mode hours too, not only gaming hours.",
+      "Include the TV: see our TV running cost page.",
+      "Use the rate on your latest bill; evening play is often in the peak period."
+    ],
+    "related": [
+      {
+        "label": "TV running cost",
+        "href": "/running-costs/tv"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [
+      {
+        "id": "playstation-ecodesign",
+        "title": "Ecodesign: PlayStation power consumption information",
+        "organisation": "Sony Interactive Entertainment",
+        "url": "https://www.playstation.com/en-nz/legal/ecodesign/",
+        "sourceType": "industry",
+        "checkedAt": "2026-12-12",
+        "notes": "Manufacturer's measured power for each PS5 model: active gaming (HD and UHD, average of three games) and rest mode figures, with test dates from 15/12/2020 to 05/02/2026."
+      },
+      {
+        "id": "microsoft-xbox-lab-baselines",
+        "title": "Lab platform baselines (Xbox sustainability)",
+        "organisation": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/gaming/sustainability/lab-platform-baselines",
+        "sourceType": "industry",
+        "updatedAt": "2026-03-04",
+        "checkedAt": "2026-12-12",
+        "notes": "Microsoft's measured active gameplay power: Xbox Series X 154 W, Xbox Series S 74 W. The page is archived (no longer updated)."
+      }
+    ],
+    "sourceIds": [
+      "playstation-ecodesign",
+      "microsoft-xbox-lab-baselines"
+    ],
+    "family": "running-costs",
+    "appliance": "Game console",
+    "presets": [
+      {
+        "label": "PS5 Pro (CFI-7021) gaming",
+        "watts": 215.2,
+        "hoursPerDay": 3,
+        "daysPerWeek": 7,
+        "sourceId": "playstation-ecodesign",
+        "note": "Sony's published active gaming power (HD, average of three games) for the PS5 Pro, tested 31/01/2025. 3 hours a day is only an example: enter your own."
+      },
+      {
+        "label": "PS5 launch model (CFI-1016A) gaming",
+        "watts": 196.9,
+        "hoursPerDay": 3,
+        "daysPerWeek": 7,
+        "sourceId": "playstation-ecodesign",
+        "note": "Sony's published active gaming power (HD) for the original disc model, tested 15/12/2020. The 2024-2026 models measured about 214-219 W."
+      },
+      {
+        "label": "Xbox Series X gaming",
+        "watts": 154,
+        "hoursPerDay": 3,
+        "daysPerWeek": 7,
+        "sourceId": "microsoft-xbox-lab-baselines",
+        "note": "Microsoft's lab baseline for Xbox Series X power in active gameplay."
+      },
+      {
+        "label": "Xbox Series S gaming",
+        "watts": 74,
+        "hoursPerDay": 3,
+        "daysPerWeek": 7,
+        "sourceId": "microsoft-xbox-lab-baselines",
+        "note": "Microsoft's lab baseline for Xbox Series S power in active gameplay."
+      },
+      {
+        "label": "PS5 in rest mode (all features on)",
+        "watts": 4.71,
+        "hoursPerDay": 21,
+        "daysPerWeek": 7,
+        "sourceId": "playstation-ecodesign",
+        "note": "Sony's rest mode figure with all features enabled for the CFI-21 and CFI-71 models (0.84 W with only the internet connection kept). 21 h assumes 3 h of play a day."
+      }
+    ]
+  },
+  {
     "slug": "heated-towel-rail",
     "title": "How Much Does It Cost to Run a Heated Towel Rail in Australia?",
     "metaTitle": "Heated Towel Rail Running Cost Calculator Australia",
@@ -948,6 +1082,294 @@ export const programmaticPages: ProgrammaticPage[] = [
         "daysPerWeek": 7,
         "sourceId": "racv-heated-towel-rails-2025",
         "note": "RACV's worst-case example: a 200 W rail running all day, about $1.68 a day at 35c/kWh."
+      }
+    ]
+  },
+  {
+    "slug": "kettle",
+    "title": "How Much Does It Cost to Run an Electric Kettle in Australia?",
+    "metaTitle": "Electric Kettle Running Cost Calculator Australia",
+    "description": "Work out what boiling your kettle costs per use, day and year from its wattage (1800-2400 W is typical) and the rate on your electricity bill.",
+    "primaryKeyword": "kettle running cost Australia",
+    "aliases": [
+      "cost to boil a kettle",
+      "how much electricity does a kettle use",
+      "kettle cost per boil"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "An electric kettle draws a lot of power but only for a few minutes, so its cost depends mostly on how much water you boil and how often. The South Australian Government lists kettles at 1800 to 2400 watts. Multiply the kettle's kilowatts by the minutes it runs each day (as a fraction of an hour) and your electricity rate, or enter your own figures below.",
+    "sections": [
+      {
+        "heading": "Why the amount of water matters more than the wattage",
+        "paragraphs": [
+          "Heating water takes a fixed amount of energy: warming one litre from about 20°C to boiling needs roughly 0.093 kWh (4.186 kJ per kilogram per degree × 80 degrees), before any heat losses. A 2400 W kettle delivers that energy faster than an 1800 W kettle, but it does not use much less of it.",
+          "That is why boiling a full kettle for one cup is the biggest waste. Halving the water you boil roughly halves the energy, whatever kettle you own."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Working out your own kettle's running time",
+        "paragraphs": [
+          "Check the wattage on the base or the plate under the kettle, then time a typical boil with a phone stopwatch. Add up how many boils you do in a day and enter the total minutes as hours (6 minutes = 0.1 hours) in the calculator.",
+          "If you have a time-of-use tariff, the rate on your bill depends on when you boil. Morning and evening boils often fall in the peak period."
+        ],
+        "bullets": [
+          "Wattage: printed on the kettle base or rating plate.",
+          "Minutes per boil: time it once with your usual amount of water.",
+          "Boils per day: count a normal day, including the household."
+        ]
+      },
+      {
+        "heading": "Kettle, stovetop or instant boiling water tap?",
+        "paragraphs": [
+          "An electric kettle puts its heat straight into the water, while a pot on a gas or electric cooktop loses heat around the sides. A boiling water tap keeps a tank hot all day, so it adds standby energy even when no one is making a drink; check the standby figure in the manufacturer's specifications before comparing."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Boil only the water you need: use the cup markings on the kettle's gauge.",
+      "Descale the kettle regularly; scale on the element slows heating.",
+      "Do not reboil water that is already hot unless you need it boiling.",
+      "Check the rate on your latest bill, including peak and off-peak periods."
+    ],
+    "related": [
+      {
+        "label": "Microwave running cost",
+        "href": "/running-costs/microwave"
+      },
+      {
+        "label": "Electric hot water system running cost",
+        "href": "/running-costs/electric-hot-water-system"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "sa-gov-kitchen-energy-2024",
+        "title": "Saving energy in the kitchen",
+        "organisation": "Government of South Australia",
+        "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/using-and-buying-appliances/fridges%2C-freezers-and-kitchen",
+        "sourceType": "government",
+        "updatedAt": "2024-05-16",
+        "checkedAt": "2026-12-12",
+        "notes": "Table of typical kitchen appliance wattages and hourly running costs (based on AGL and Origin standing retail contracts): kettle 1800-2400 W, microwave 800-1500 W, electric oven 1800-3800 W, gas oven 12 MJ/h. We use only the wattages; users enter their own rate."
+      }
+    ],
+    "sourceIds": [
+      "sa-gov-kitchen-energy-2024"
+    ],
+    "family": "running-costs",
+    "appliance": "Electric kettle",
+    "presets": [
+      {
+        "label": "1800 W kettle",
+        "watts": 1800,
+        "hoursPerDay": 0.1,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Lower end of the 1800-2400 W range the SA Government lists for kettles. 6 minutes of boiling a day is only an example: time your own kettle and enter it."
+      },
+      {
+        "label": "2400 W kettle",
+        "watts": 2400,
+        "hoursPerDay": 0.1,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Upper end of the SA Government's 1800-2400 W kettle range. A higher-wattage kettle boils faster, so it runs for fewer minutes for the same water."
+      }
+    ]
+  },
+  {
+    "slug": "microwave",
+    "title": "How Much Does It Cost to Run a Microwave in Australia?",
+    "metaTitle": "Microwave Running Cost Calculator Australia",
+    "description": "Find out what your microwave costs to run per minute, day and year from its input wattage (800-1500 W is typical) and your electricity rate.",
+    "primaryKeyword": "microwave running cost Australia",
+    "aliases": [
+      "how much electricity does a microwave use",
+      "microwave cost per hour",
+      "microwave vs oven cost"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A microwave is one of the cheapest ways to cook because it runs for minutes rather than hours. The South Australian Government lists microwaves at 800 to 1500 watts and says they use about 75% less energy than ovens and cooktops. Your cost is the microwave's input power in kilowatts × the hours it runs × your electricity rate; enter your own figures below.",
+    "sections": [
+      {
+        "heading": "Input power vs cooking power on the label",
+        "paragraphs": [
+          "Microwaves are usually sold by their cooking (output) power, but the electricity they draw from the wall, the input power, is higher because some energy is lost as heat in the electronics. The input figure is the one to enter in the calculator. Look for it on the rating plate inside the door or on the back, or in the manual's specifications.",
+          "Grill and convection modes on combination microwaves work like a small oven and can draw more power than microwave mode, so time those separately."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Microwave vs oven vs cooktop",
+        "paragraphs": [
+          "A microwave heats the food rather than the air and the oven cavity, and it needs no preheating. That is why the SA Government estimates it uses about 75% less energy than ovens and cooktops. It is best for reheating, steaming vegetables and smaller portions; an oven or air fryer still makes sense for roasting and browning."
+        ],
+        "bullets": [
+          "Reheating leftovers: microwave, a few minutes at most.",
+          "Steaming vegetables: microwave with a covered dish.",
+          "Roasting or crisping: oven or air fryer (see their running cost pages)."
+        ]
+      },
+      {
+        "heading": "Standby power from the clock",
+        "paragraphs": [
+          "Most microwaves keep a clock and control panel powered all day. The draw is small, but it runs 24 hours a day; if you never use the clock, switching the microwave off at the wall removes it. Check the standby figure in the specifications if the manufacturer publishes one."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Cover food so it heats faster and more evenly.",
+      "Use the microwave for small portions instead of heating the whole oven.",
+      "Defrost in the fridge overnight rather than on the microwave's defrost setting when you can.",
+      "Enter the input wattage, not the cooking power, in the calculator."
+    ],
+    "related": [
+      {
+        "label": "Air fryer running cost",
+        "href": "/running-costs/air-fryer"
+      },
+      {
+        "label": "Electric oven running cost",
+        "href": "/running-costs/oven"
+      },
+      {
+        "label": "Electric kettle running cost",
+        "href": "/running-costs/kettle"
+      }
+    ],
+    "sources": [],
+    "sourceIds": [
+      "sa-gov-kitchen-energy-2024"
+    ],
+    "family": "running-costs",
+    "appliance": "Microwave",
+    "presets": [
+      {
+        "label": "800 W microwave",
+        "watts": 800,
+        "hoursPerDay": 0.25,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Lower end of the 800-1500 W range the SA Government lists for microwaves. 15 minutes a day is only an example: enter your own use."
+      },
+      {
+        "label": "1500 W microwave",
+        "watts": 1500,
+        "hoursPerDay": 0.25,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Upper end of the SA Government's 800-1500 W microwave range, typical of larger or combination models."
+      }
+    ]
+  },
+  {
+    "slug": "oven",
+    "title": "How Much Does It Cost to Run an Electric Oven in Australia?",
+    "metaTitle": "Electric Oven Running Cost Calculator Australia",
+    "description": "Work out what your electric oven costs per hour, per meal and per year from its rated power (1800-3800 W) and a tested real-world meal.",
+    "primaryKeyword": "oven running cost Australia",
+    "aliases": [
+      "how much electricity does an oven use",
+      "electric oven cost per hour",
+      "cost to run oven for an hour"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "An electric oven's running cost is its power in kilowatts × the hours it is on × your electricity rate. The South Australian Government lists electric ovens at 1800 to 3800 watts, but that is the most the oven can draw: once it reaches temperature the element cycles on and off. In a CHOICE test, an electric oven used about 0.97 kWh to cook sausages and roast vegetables in 36 minutes at 170°C.",
+    "sections": [
+      {
+        "heading": "Rated power vs what the oven really uses",
+        "paragraphs": [
+          "The wattage on the rating plate is the most the oven draws with every element on. During preheating it runs close to that figure; once the set temperature is reached the thermostat switches the element on and off, so the average draw over a meal is lower. CHOICE's tested meal, converted back to kWh, averaged about 1.6 kW over 36 minutes.",
+          "Use the full rated wattage for a cautious estimate, or the tested-meal preset for a typical bake at 170°C."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Electric or gas oven?",
+        "paragraphs": [
+          "The SA Government lists a gas oven at about 12 megajoules per hour. Gas is billed per megajoule, not per kWh, so compare the two using the gas rate on your gas bill rather than this calculator. If you are thinking of disconnecting gas altogether, include the gas supply charge you would stop paying."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Cheaper ways to cook the same meal",
+        "paragraphs": [
+          "For small portions, an air fryer or microwave heats far less space than a full-size oven and needs little or no preheating. In CHOICE's tests the air fryer meals cost roughly a quarter to a third of the oven meals; for a large batch that would need several air fryer loads, the oven can still be the better choice."
+        ],
+        "bullets": [
+          "Cook several dishes at once to share one preheat.",
+          "Use fan-forced mode, which lets you cook at a lower temperature.",
+          "Keep the door shut: each opening lets heat out and the element works again."
+        ]
+      }
+    ],
+    "tips": [
+      "Skip preheating for slow roasts and casseroles where the recipe allows.",
+      "Turn the oven off a few minutes early and let the retained heat finish the dish.",
+      "Check that the door seal is intact so heat is not escaping.",
+      "Use the rate on your latest bill, especially if evening is a peak period."
+    ],
+    "related": [
+      {
+        "label": "Air fryer running cost",
+        "href": "/running-costs/air-fryer"
+      },
+      {
+        "label": "Microwave running cost",
+        "href": "/running-costs/microwave"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [],
+    "sourceIds": [
+      "sa-gov-kitchen-energy-2024",
+      "choice-air-fryer-vs-oven-2023"
+    ],
+    "family": "running-costs",
+    "appliance": "Electric oven",
+    "presets": [
+      {
+        "label": "Smaller oven at full power (1800 W)",
+        "watts": 1800,
+        "hoursPerDay": 1,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Lower end of the 1800-3800 W rated range the SA Government lists for electric ovens; the oven only draws this while the element is on."
+      },
+      {
+        "label": "Large oven at full power (3800 W)",
+        "watts": 3800,
+        "hoursPerDay": 1,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Upper end of the SA Government's electric oven range: a worst case, as thermostats cycle the element once the oven is hot."
+      },
+      {
+        "label": "Tested meal: sausages and veg (36 min)",
+        "watts": 1617,
+        "hoursPerDay": 0.6,
+        "daysPerWeek": 7,
+        "sourceId": "choice-air-fryer-vs-oven-2023",
+        "note": "Derived from CHOICE's test: 31c at 32c/kWh ≈ 0.97 kWh over 36 minutes at 170°C, shown as about 1617 W over 0.6 h."
       }
     ]
   },
@@ -1074,6 +1496,10 @@ export const programmaticHrefs: string[] = [
   "/running-costs/fan",
   "/running-costs/freezer",
   "/running-costs/fridge",
+  "/running-costs/game-console",
   "/running-costs/heated-towel-rail",
+  "/running-costs/kettle",
+  "/running-costs/microwave",
+  "/running-costs/oven",
   "/running-costs/tv",
 ];

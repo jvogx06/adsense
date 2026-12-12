@@ -2,6 +2,15 @@
   "_nota": "Cola de la fábrica web. estados: pendiente → en_curso → publicado | sin_fuentes | error. prioridad 1-10 (10 = primero). tipo: running-costs (familia JSON) | guia | calculadora | mejora | familia-nueva. La fábrica añade temas nuevos desde Search Console y búsquedas.",
   "temas": [
     {
+      "slug": "fuentes-sustainability-victoria",
+      "tema": "Sustainability Victoria ha cerrado (sus URLs redirigen a DEECA): revisar y sustituir las fuentes sv-fridge-freezer-running-costs, sv-fans-2025 y sv-water-heating-running-costs-2025 por la página equivalente de DEECA o energy.vic.gov.au",
+      "tipo": "mejora",
+      "hub": "/running-costs",
+      "prioridad": 9,
+      "estado": "pendiente",
+      "origen": "fábrica 12/12/2026"
+    },
+    {
       "slug": "actualizar-programa-baterias",
       "tema": "Actualizar los datos del programa federal Cheaper Home Batteries (caducados: revisados por última vez el 20/09/2026)",
       "tipo": "mejora",
@@ -277,9 +286,10 @@
       "pagina": "src/content/programmatic/running-costs/oven.json",
       "hub": "/running-costs",
       "prioridad": 7,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/oven",
+      "fecha": "2026-12-12"
     },
     {
       "slug": "rc-induction-cooktop",
@@ -311,10 +321,11 @@
       "pagina": "src/content/programmatic/running-costs/kettle.json",
       "hub": "/running-costs",
       "prioridad": 6,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null,
-      "nota": "12/12: ActewAGL sin cifras; probar yourhome.gov.au o CHOICE kettles."
+      "url": "https://www.homecostaustralia.com/running-costs/kettle",
+      "nota": "12/12: ActewAGL sin cifras; probar yourhome.gov.au o CHOICE kettles.",
+      "fecha": "2026-12-12"
     },
     {
       "slug": "rc-microwave",
@@ -323,9 +334,10 @@
       "pagina": "src/content/programmatic/running-costs/microwave.json",
       "hub": "/running-costs",
       "prioridad": 6,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/microwave",
+      "fecha": "2026-12-12"
     },
     {
       "slug": "rc-pool-pump",
@@ -383,7 +395,8 @@
       "prioridad": 7,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "12/12: SA Gov (cooling) da solo $/hora sin tarifa declarada y CHOICE solo «menos de 1 kW» / 3-7c/h sin fecha: hace falta una fuente con vatios o kWh medidos."
     },
     {
       "slug": "rc-portable-air-conditioner",
@@ -394,7 +407,8 @@
       "prioridad": 7,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "12/12: SA Gov (cooling) da solo $/hora sin tarifa declarada y CHOICE solo «menos de 1 kW» / 3-7c/h sin fecha: hace falta una fuente con vatios o kWh medidos."
     },
     {
       "slug": "rc-heated-towel-rail",
@@ -452,9 +466,11 @@
       "pagina": "src/content/programmatic/running-costs/gaming-pc.json",
       "hub": "/running-costs",
       "prioridad": 6,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/game-console",
+      "fecha": "2026-12-12",
+      "nota": "Publicada solo la parte de consolas (PS5 y Xbox, datos de Sony y Microsoft). El PC queda en rc-desktop-computer."
     },
     {
       "slug": "rc-desktop-computer",

@@ -1,0 +1,118 @@
+{
+  "family": "running-costs",
+  "slug": "game-console",
+  "appliance": "Game console",
+  "title": "How Much Does It Cost to Run a PS5 or Xbox in Australia?",
+  "metaTitle": "PS5 and Xbox Running Cost Calculator Australia",
+  "description": "Work out what a PlayStation 5 or Xbox Series X|S costs per hour, day and year of gaming, from the makers' own measured power figures.",
+  "primaryKeyword": "PS5 running cost Australia",
+  "aliases": ["how much electricity does a ps5 use", "xbox series x power consumption cost", "game console electricity cost"],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "Sony's own measurements put a PlayStation 5 at about 197 to 219 watts while gaming, depending on the model, and Microsoft measured about 154 watts for an Xbox Series X and 74 watts for an Xbox Series S in active gameplay. Multiply the console's kilowatts by your hours of play and your electricity rate, or pick your console below and enter your own hours and rate.",
+  "presets": [
+    {
+      "label": "PS5 Pro (CFI-7021) gaming",
+      "watts": 215.2,
+      "hoursPerDay": 3,
+      "daysPerWeek": 7,
+      "sourceId": "playstation-ecodesign",
+      "note": "Sony's published active gaming power (HD, average of three games) for the PS5 Pro, tested 31/01/2025. 3 hours a day is only an example: enter your own."
+    },
+    {
+      "label": "PS5 launch model (CFI-1016A) gaming",
+      "watts": 196.9,
+      "hoursPerDay": 3,
+      "daysPerWeek": 7,
+      "sourceId": "playstation-ecodesign",
+      "note": "Sony's published active gaming power (HD) for the original disc model, tested 15/12/2020. The 2024-2026 models measured about 214-219 W."
+    },
+    {
+      "label": "Xbox Series X gaming",
+      "watts": 154,
+      "hoursPerDay": 3,
+      "daysPerWeek": 7,
+      "sourceId": "microsoft-xbox-lab-baselines",
+      "note": "Microsoft's lab baseline for Xbox Series X power in active gameplay."
+    },
+    {
+      "label": "Xbox Series S gaming",
+      "watts": 74,
+      "hoursPerDay": 3,
+      "daysPerWeek": 7,
+      "sourceId": "microsoft-xbox-lab-baselines",
+      "note": "Microsoft's lab baseline for Xbox Series S power in active gameplay."
+    },
+    {
+      "label": "PS5 in rest mode (all features on)",
+      "watts": 4.71,
+      "hoursPerDay": 21,
+      "daysPerWeek": 7,
+      "sourceId": "playstation-ecodesign",
+      "note": "Sony's rest mode figure with all features enabled for the CFI-21 and CFI-71 models (0.84 W with only the internet connection kept). 21 h assumes 3 h of play a day."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Which console uses the most power",
+      "paragraphs": [
+        "Every PS5 model Sony lists draws roughly 200 to 220 watts while gaming, from the 2020 launch model to the 2026 revisions and the PS5 Pro. Microsoft's figures put the Xbox Series X at about 154 watts and the smaller Xbox Series S at about 74 watts, roughly a third of a PS5. These are averages measured by the manufacturers in their own tests; a demanding game can draw more and a menu screen less.",
+        "Add the TV or monitor separately: a large TV can use as much power as the console itself."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Rest mode and standby add up over a year",
+      "paragraphs": [
+        "A console left in rest mode keeps drawing a small amount of power around the clock. Sony lists 4.71 W for the latest PS5 models with all rest mode features on, but only 0.84 W when the console just stays connected to the internet. Because rest mode can run for 20 hours or more a day, turning off features you do not use, such as charging controllers through the USB ports, trims the yearly total."
+      ],
+      "bullets": [
+        "Turn off USB power in rest mode if you charge controllers elsewhere.",
+        "Set the console to switch off or enter rest mode after a short idle time.",
+        "Switch the console off fully before going away for a few days."
+      ]
+    },
+    {
+      "heading": "Streaming video on a console",
+      "paragraphs": [
+        "Watching Netflix or YouTube on a console usually draws less than gaming but more than a TV's built-in apps or a small streaming stick. If you mostly use the console for video, measure it with a plug-in power meter and enter that wattage in the calculator."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Pick your exact model: the model number (CFI-…) is on the label on the console.",
+    "Count rest mode hours too, not only gaming hours.",
+    "Include the TV: see our TV running cost page.",
+    "Use the rate on your latest bill; evening play is often in the peak period."
+  ],
+  "related": [
+    { "label": "TV running cost", "href": "/running-costs/tv" },
+    { "label": "Electricity usage calculator (several appliances)", "href": "/calculators/electricity-usage" },
+    { "label": "All appliance running costs", "href": "/running-costs" }
+  ],
+  "sources": [
+    {
+      "id": "playstation-ecodesign",
+      "title": "Ecodesign: PlayStation power consumption information",
+      "organisation": "Sony Interactive Entertainment",
+      "url": "https://www.playstation.com/en-nz/legal/ecodesign/",
+      "sourceType": "industry",
+      "checkedAt": "2026-12-12",
+      "notes": "Manufacturer's measured power for each PS5 model: active gaming (HD and UHD, average of three games) and rest mode figures, with test dates from 15/12/2020 to 05/02/2026."
+    },
+    {
+      "id": "microsoft-xbox-lab-baselines",
+      "title": "Lab platform baselines (Xbox sustainability)",
+      "organisation": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/gaming/sustainability/lab-platform-baselines",
+      "sourceType": "industry",
+      "updatedAt": "2026-03-04",
+      "checkedAt": "2026-12-12",
+      "notes": "Microsoft's measured active gameplay power: Xbox Series X 154 W, Xbox Series S 74 W. The page is archived (no longer updated)."
+    }
+  ],
+  "sourceIds": ["playstation-ecodesign", "microsoft-xbox-lab-baselines"]
+}

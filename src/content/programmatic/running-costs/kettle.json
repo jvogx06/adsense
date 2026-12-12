@@ -1,0 +1,86 @@
+{
+  "family": "running-costs",
+  "slug": "kettle",
+  "appliance": "Electric kettle",
+  "title": "How Much Does It Cost to Run an Electric Kettle in Australia?",
+  "metaTitle": "Electric Kettle Running Cost Calculator Australia",
+  "description": "Work out what boiling your kettle costs per use, day and year from its wattage (1800-2400 W is typical) and the rate on your electricity bill.",
+  "primaryKeyword": "kettle running cost Australia",
+  "aliases": ["cost to boil a kettle", "how much electricity does a kettle use", "kettle cost per boil"],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "An electric kettle draws a lot of power but only for a few minutes, so its cost depends mostly on how much water you boil and how often. The South Australian Government lists kettles at 1800 to 2400 watts. Multiply the kettle's kilowatts by the minutes it runs each day (as a fraction of an hour) and your electricity rate, or enter your own figures below.",
+  "presets": [
+    {
+      "label": "1800 W kettle",
+      "watts": 1800,
+      "hoursPerDay": 0.1,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Lower end of the 1800-2400 W range the SA Government lists for kettles. 6 minutes of boiling a day is only an example: time your own kettle and enter it."
+    },
+    {
+      "label": "2400 W kettle",
+      "watts": 2400,
+      "hoursPerDay": 0.1,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Upper end of the SA Government's 1800-2400 W kettle range. A higher-wattage kettle boils faster, so it runs for fewer minutes for the same water."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why the amount of water matters more than the wattage",
+      "paragraphs": [
+        "Heating water takes a fixed amount of energy: warming one litre from about 20°C to boiling needs roughly 0.093 kWh (4.186 kJ per kilogram per degree × 80 degrees), before any heat losses. A 2400 W kettle delivers that energy faster than an 1800 W kettle, but it does not use much less of it.",
+        "That is why boiling a full kettle for one cup is the biggest waste. Halving the water you boil roughly halves the energy, whatever kettle you own."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Working out your own kettle's running time",
+      "paragraphs": [
+        "Check the wattage on the base or the plate under the kettle, then time a typical boil with a phone stopwatch. Add up how many boils you do in a day and enter the total minutes as hours (6 minutes = 0.1 hours) in the calculator.",
+        "If you have a time-of-use tariff, the rate on your bill depends on when you boil. Morning and evening boils often fall in the peak period."
+      ],
+      "bullets": [
+        "Wattage: printed on the kettle base or rating plate.",
+        "Minutes per boil: time it once with your usual amount of water.",
+        "Boils per day: count a normal day, including the household."
+      ]
+    },
+    {
+      "heading": "Kettle, stovetop or instant boiling water tap?",
+      "paragraphs": [
+        "An electric kettle puts its heat straight into the water, while a pot on a gas or electric cooktop loses heat around the sides. A boiling water tap keeps a tank hot all day, so it adds standby energy even when no one is making a drink; check the standby figure in the manufacturer's specifications before comparing."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Boil only the water you need: use the cup markings on the kettle's gauge.",
+    "Descale the kettle regularly; scale on the element slows heating.",
+    "Do not reboil water that is already hot unless you need it boiling.",
+    "Check the rate on your latest bill, including peak and off-peak periods."
+  ],
+  "related": [
+    { "label": "Microwave running cost", "href": "/running-costs/microwave" },
+    { "label": "Electric hot water system running cost", "href": "/running-costs/electric-hot-water-system" },
+    { "label": "Electricity usage calculator (several appliances)", "href": "/calculators/electricity-usage" }
+  ],
+  "sources": [
+    {
+      "id": "sa-gov-kitchen-energy-2024",
+      "title": "Saving energy in the kitchen",
+      "organisation": "Government of South Australia",
+      "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/using-and-buying-appliances/fridges%2C-freezers-and-kitchen",
+      "sourceType": "government",
+      "updatedAt": "2024-05-16",
+      "checkedAt": "2026-12-12",
+      "notes": "Table of typical kitchen appliance wattages and hourly running costs (based on AGL and Origin standing retail contracts): kettle 1800-2400 W, microwave 800-1500 W, electric oven 1800-3800 W, gas oven 12 MJ/h. We use only the wattages; users enter their own rate."
+    }
+  ],
+  "sourceIds": ["sa-gov-kitchen-energy-2024"]
+}

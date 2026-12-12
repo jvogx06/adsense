@@ -1,0 +1,82 @@
+{
+  "family": "running-costs",
+  "slug": "oven",
+  "appliance": "Electric oven",
+  "title": "How Much Does It Cost to Run an Electric Oven in Australia?",
+  "metaTitle": "Electric Oven Running Cost Calculator Australia",
+  "description": "Work out what your electric oven costs per hour, per meal and per year from its rated power (1800-3800 W) and a tested real-world meal.",
+  "primaryKeyword": "oven running cost Australia",
+  "aliases": ["how much electricity does an oven use", "electric oven cost per hour", "cost to run oven for an hour"],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "An electric oven's running cost is its power in kilowatts × the hours it is on × your electricity rate. The South Australian Government lists electric ovens at 1800 to 3800 watts, but that is the most the oven can draw: once it reaches temperature the element cycles on and off. In a CHOICE test, an electric oven used about 0.97 kWh to cook sausages and roast vegetables in 36 minutes at 170°C.",
+  "presets": [
+    {
+      "label": "Smaller oven at full power (1800 W)",
+      "watts": 1800,
+      "hoursPerDay": 1,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Lower end of the 1800-3800 W rated range the SA Government lists for electric ovens; the oven only draws this while the element is on."
+    },
+    {
+      "label": "Large oven at full power (3800 W)",
+      "watts": 3800,
+      "hoursPerDay": 1,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Upper end of the SA Government's electric oven range: a worst case, as thermostats cycle the element once the oven is hot."
+    },
+    {
+      "label": "Tested meal: sausages and veg (36 min)",
+      "watts": 1617,
+      "hoursPerDay": 0.6,
+      "daysPerWeek": 7,
+      "sourceId": "choice-air-fryer-vs-oven-2023",
+      "note": "Derived from CHOICE's test: 31c at 32c/kWh ≈ 0.97 kWh over 36 minutes at 170°C, shown as about 1617 W over 0.6 h."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Rated power vs what the oven really uses",
+      "paragraphs": [
+        "The wattage on the rating plate is the most the oven draws with every element on. During preheating it runs close to that figure; once the set temperature is reached the thermostat switches the element on and off, so the average draw over a meal is lower. CHOICE's tested meal, converted back to kWh, averaged about 1.6 kW over 36 minutes.",
+        "Use the full rated wattage for a cautious estimate, or the tested-meal preset for a typical bake at 170°C."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Electric or gas oven?",
+      "paragraphs": [
+        "The SA Government lists a gas oven at about 12 megajoules per hour. Gas is billed per megajoule, not per kWh, so compare the two using the gas rate on your gas bill rather than this calculator. If you are thinking of disconnecting gas altogether, include the gas supply charge you would stop paying."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Cheaper ways to cook the same meal",
+      "paragraphs": [
+        "For small portions, an air fryer or microwave heats far less space than a full-size oven and needs little or no preheating. In CHOICE's tests the air fryer meals cost roughly a quarter to a third of the oven meals; for a large batch that would need several air fryer loads, the oven can still be the better choice."
+      ],
+      "bullets": [
+        "Cook several dishes at once to share one preheat.",
+        "Use fan-forced mode, which lets you cook at a lower temperature.",
+        "Keep the door shut: each opening lets heat out and the element works again."
+      ]
+    }
+  ],
+  "tips": [
+    "Skip preheating for slow roasts and casseroles where the recipe allows.",
+    "Turn the oven off a few minutes early and let the retained heat finish the dish.",
+    "Check that the door seal is intact so heat is not escaping.",
+    "Use the rate on your latest bill, especially if evening is a peak period."
+  ],
+  "related": [
+    { "label": "Air fryer running cost", "href": "/running-costs/air-fryer" },
+    { "label": "Microwave running cost", "href": "/running-costs/microwave" },
+    { "label": "All appliance running costs", "href": "/running-costs" }
+  ],
+  "sources": [],
+  "sourceIds": ["sa-gov-kitchen-energy-2024", "choice-air-fryer-vs-oven-2023"]
+}

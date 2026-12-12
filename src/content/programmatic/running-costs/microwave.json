@@ -1,0 +1,74 @@
+{
+  "family": "running-costs",
+  "slug": "microwave",
+  "appliance": "Microwave",
+  "title": "How Much Does It Cost to Run a Microwave in Australia?",
+  "metaTitle": "Microwave Running Cost Calculator Australia",
+  "description": "Find out what your microwave costs to run per minute, day and year from its input wattage (800-1500 W is typical) and your electricity rate.",
+  "primaryKeyword": "microwave running cost Australia",
+  "aliases": ["how much electricity does a microwave use", "microwave cost per hour", "microwave vs oven cost"],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A microwave is one of the cheapest ways to cook because it runs for minutes rather than hours. The South Australian Government lists microwaves at 800 to 1500 watts and says they use about 75% less energy than ovens and cooktops. Your cost is the microwave's input power in kilowatts × the hours it runs × your electricity rate; enter your own figures below.",
+  "presets": [
+    {
+      "label": "800 W microwave",
+      "watts": 800,
+      "hoursPerDay": 0.25,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Lower end of the 800-1500 W range the SA Government lists for microwaves. 15 minutes a day is only an example: enter your own use."
+    },
+    {
+      "label": "1500 W microwave",
+      "watts": 1500,
+      "hoursPerDay": 0.25,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Upper end of the SA Government's 800-1500 W microwave range, typical of larger or combination models."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Input power vs cooking power on the label",
+      "paragraphs": [
+        "Microwaves are usually sold by their cooking (output) power, but the electricity they draw from the wall, the input power, is higher because some energy is lost as heat in the electronics. The input figure is the one to enter in the calculator. Look for it on the rating plate inside the door or on the back, or in the manual's specifications.",
+        "Grill and convection modes on combination microwaves work like a small oven and can draw more power than microwave mode, so time those separately."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Microwave vs oven vs cooktop",
+      "paragraphs": [
+        "A microwave heats the food rather than the air and the oven cavity, and it needs no preheating. That is why the SA Government estimates it uses about 75% less energy than ovens and cooktops. It is best for reheating, steaming vegetables and smaller portions; an oven or air fryer still makes sense for roasting and browning."
+      ],
+      "bullets": [
+        "Reheating leftovers: microwave, a few minutes at most.",
+        "Steaming vegetables: microwave with a covered dish.",
+        "Roasting or crisping: oven or air fryer (see their running cost pages)."
+      ]
+    },
+    {
+      "heading": "Standby power from the clock",
+      "paragraphs": [
+        "Most microwaves keep a clock and control panel powered all day. The draw is small, but it runs 24 hours a day; if you never use the clock, switching the microwave off at the wall removes it. Check the standby figure in the specifications if the manufacturer publishes one."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Cover food so it heats faster and more evenly.",
+    "Use the microwave for small portions instead of heating the whole oven.",
+    "Defrost in the fridge overnight rather than on the microwave's defrost setting when you can.",
+    "Enter the input wattage, not the cooking power, in the calculator."
+  ],
+  "related": [
+    { "label": "Air fryer running cost", "href": "/running-costs/air-fryer" },
+    { "label": "Electric oven running cost", "href": "/running-costs/oven" },
+    { "label": "Electric kettle running cost", "href": "/running-costs/kettle" }
+  ],
+  "sources": [],
+  "sourceIds": ["sa-gov-kitchen-energy-2024"]
+}

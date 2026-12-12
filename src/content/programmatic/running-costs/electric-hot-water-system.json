@@ -1,0 +1,103 @@
+{
+  "family": "running-costs",
+  "slug": "electric-hot-water-system",
+  "appliance": "Electric hot water system",
+  "title": "How Much Does It Cost to Run an Electric Hot Water System?",
+  "metaTitle": "Electric & Heat Pump Hot Water Running Cost Australia",
+  "description": "Compare what an electric storage hot water system and a heat pump cost to run each year for 2 or 4 people, using Sustainability Victoria figures and your rate.",
+  "primaryKeyword": "electric hot water system running cost",
+  "aliases": ["heat pump hot water running cost", "electric storage hot water cost per year", "hot water heat pump vs electric running cost", "cost to run hot water system australia"],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "Hot water is usually one of the biggest items on a household energy bill. Sustainability Victoria's mid-2025 figures for a Melbourne home put an electric storage system on a 29.2c/kWh peak rate at about $670 a year for two people and $1,015 for four, while a heat pump on the same rate costs about $185 and $275. Off-peak tariffs cut both: about $770 a year for a four-person electric storage system and $200 for a heat pump. Enter your household and rate below to estimate yours.",
+  "presets": [
+    {
+      "label": "Electric storage, 2 people",
+      "watts": 262,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-water-heating-running-costs-2025",
+      "note": "Sustainability Victoria: $670/year at 29.2c/kWh peak for 90 L/day, about 2,295 kWh/year; shown as average draw over 24 h (kWh/year ÷ 8.76)."
+    },
+    {
+      "label": "Electric storage, 4 people",
+      "watts": 397,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-water-heating-running-costs-2025",
+      "note": "Sustainability Victoria: $1,015/year at 29.2c/kWh peak for 150 L/day, about 3,476 kWh/year; shown as average draw over 24 h."
+    },
+    {
+      "label": "Heat pump, 2 people",
+      "watts": 72,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-water-heating-running-costs-2025",
+      "note": "Sustainability Victoria: $185/year at 29.2c/kWh peak, no solar PV, 20 STC heat pump, 90 L/day, about 634 kWh/year; shown as average draw over 24 h."
+    },
+    {
+      "label": "Heat pump, 4 people",
+      "watts": 108,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sv-water-heating-running-costs-2025",
+      "note": "Sustainability Victoria: $275/year at 29.2c/kWh peak, no solar PV, 20 STC heat pump, 150 L/day, about 942 kWh/year; shown as average draw over 24 h."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How we turned annual costs into a calculator",
+      "paragraphs": [
+        "Sustainability Victoria publishes annual running costs in dollars, not kilowatt-hours. We divided each cost by the 29.2c/kWh peak rate it was calculated with to get the yearly energy use, then spread that evenly over 8,760 hours so the calculator can apply your own rate. A water heater does not draw power evenly in reality, it heats in bursts, but the yearly total is what matters for your bill.",
+        "The figures assume a Melbourne household, exclude supply charges and are for the hot water use shown: 50 L a day for one person, 90 L for two, 120 L for three and 150 L for four."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Heat pump vs electric storage: the yearly difference",
+      "paragraphs": [
+        "A heat pump heats water by moving heat from the surrounding air, so it uses a fraction of the electricity of an element heating the tank directly. In Sustainability Victoria's peak-rate table, a four-person heat pump costs about $740 a year less than a four-person electric storage system, and a two-person heat pump about $485 less."
+      ],
+      "bullets": [
+        "1 person: electric storage about $435 a year on peak, heat pump about $125.",
+        "2 people: about $670 vs $185.",
+        "3 people: about $840 vs $230.",
+        "4 people: about $1,015 vs $275."
+      ]
+    },
+    {
+      "heading": "How off-peak tariffs and solar change the cost",
+      "paragraphs": [
+        "On a 21.3c/kWh off-peak rate the same table drops a four-person electric storage system to about $770 a year and a heat pump to about $200. Sustainability Victoria notes heat pump costs fall further when the unit runs on a timer during the day with rooftop solar, because it then uses your own solar power instead of grid electricity.",
+        "If you are already on a controlled-load or off-peak hot water tariff, use that rate in the calculator rather than your general usage rate."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Check your bill for a separate controlled-load or off-peak line: hot water is often metered on its own cheaper rate.",
+    "If you have rooftop solar, ask about a timer so a heat pump heats water in the middle of the day.",
+    "Fix dripping hot taps and use a water-efficient showerhead: less hot water used means less energy.",
+    "Compare upfront price and any state rebate along with running cost before replacing a working system."
+  ],
+  "related": [
+    { "label": "Solar system size calculator", "href": "/calculators/solar-system-size" },
+    { "label": "Electricity usage calculator (several appliances)", "href": "/calculators/electricity-usage" },
+    { "label": "All appliance running costs", "href": "/running-costs" }
+  ],
+  "sources": [
+    {
+      "id": "sv-water-heating-running-costs-2025",
+      "title": "Compare water heating running costs",
+      "organisation": "Sustainability Victoria",
+      "url": "https://www.sustainability.vic.gov.au/energy-efficiency-and-reducing-emissions/save-energy-in-the-home/water-heating/calculate-water-heating-running-costs",
+      "sourceType": "government",
+      "updatedAt": "2025",
+      "checkedAt": "2026-12-12",
+      "notes": "Approximate annual energy costs by household size (Melbourne, mid-2025 prices): peak 29.2c/kWh, off-peak 21.3c/kWh, supply charges excluded; heat pump 20 STC, zone 4. kWh/year derived by dividing each cost by the stated rate."
+    }
+  ],
+  "sourceIds": ["sv-water-heating-running-costs-2025"]
+}

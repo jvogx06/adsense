@@ -1,0 +1,110 @@
+{
+  "family": "running-costs",
+  "slug": "heated-towel-rail",
+  "appliance": "Heated towel rail",
+  "title": "How Much Does It Cost to Run a Heated Towel Rail in Australia?",
+  "metaTitle": "Heated Towel Rail Running Cost Calculator Australia",
+  "description": "Work out what a heated towel rail costs per day and per year, on a timer or left on all day, from typical 60-200 W ratings and your electricity rate.",
+  "primaryKeyword": "heated towel rail running cost",
+  "aliases": [
+    "how much does a heated towel rail cost to run",
+    "heated towel rail electricity use",
+    "heated towel rail power consumption",
+    "is a heated towel rail expensive to run"
+  ],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A heated towel rail is a low-wattage appliance: RACV says most use 100 to 200 watts, and some as little as 60 watts. Its cost depends mostly on how many hours it is switched on. RACV's example of a 200 W rail left on for 24 hours at 35c/kWh comes to about $1.68 a day, while running it for a few hours to dry towels costs a fraction of that. Enter your rail's wattage, hours and rate below.",
+  "presets": [
+    {
+      "label": "Low-wattage rail, 4 h a day",
+      "watts": 60,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "racv-heated-towel-rails-2025",
+      "note": "RACV: some models use as little as 60 W. Four hours a day is RACV's example of roughly the time needed to dry a soaked towel."
+    },
+    {
+      "label": "100 W rail, 4 h a day",
+      "watts": 100,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "racv-heated-towel-rails-2025",
+      "note": "RACV: most heated towel rails use 100 to 200 W; this is the low end of that range."
+    },
+    {
+      "label": "200 W rail, 4 h a day",
+      "watts": 200,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "racv-heated-towel-rails-2025",
+      "note": "RACV: most heated towel rails use 100 to 200 W; this is the high end of that range."
+    },
+    {
+      "label": "200 W rail left on 24 h",
+      "watts": 200,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "racv-heated-towel-rails-2025",
+      "note": "RACV's worst-case example: a 200 W rail running all day, about $1.68 a day at 35c/kWh."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hours matter more than the rail",
+      "paragraphs": [
+        "Because towel rails draw so little power, the difference between a 100 W and a 200 W model is small compared with the difference between running it for four hours and leaving it on around the clock. A 200 W rail uses 0.8 kWh in four hours but 4.8 kWh in 24 hours, six times as much for the same rail.",
+        "Unless your rail has a thermostat, assume it draws its rated power the whole time it is on. A timer, a timer switch fitted by an electrician or a model with a built-in timer is the simplest way to keep the cost down."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Towel rail or clothes dryer?",
+      "paragraphs": [
+        "RACV's trades expert says running a heated towel rail for a few hours a day costs a lot less than running a clothes dryer. A rail is designed to dry and warm a few towels, not to dry a full load of washing, so it only replaces the dryer for towels and small items."
+      ],
+      "bullets": [
+        "Good for: drying bath towels between uses and reducing damp in a small bathroom.",
+        "Not a room heater: a 100-200 W rail adds little warmth compared with a portable heater, which CHOICE measured at around 1.6-2 kWh per hour."
+      ]
+    }
+  ],
+  "tips": [
+    "Check the wattage on the rail's label or manual and enter it above instead of the presets.",
+    "Run the rail for a few hours after showers rather than all day.",
+    "Ask an electrician about a timer if your rail has only an on/off switch.",
+    "Use your actual rate from your bill: peak and off-peak rates change the result."
+  ],
+  "related": [
+    {
+      "label": "Electric heater running cost",
+      "href": "/running-costs/electric-heater"
+    },
+    {
+      "label": "Electric blanket running cost",
+      "href": "/running-costs/electric-blanket"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "racv-heated-towel-rails-2025",
+      "title": "Heated towel rails: the best types, running costs and installation questions answered",
+      "organisation": "RACV",
+      "url": "https://www.racv.com.au/royalauto/sustainability/home-appliances/are-heated-towel-rails-worth-it.html",
+      "sourceType": "publisher",
+      "publishedAt": "2025-06-02",
+      "checkedAt": "2026-12-12",
+      "notes": "RACV RoyalAuto article quoting the Head of RACV Trades: most rails use 100-200 W, some as little as 60 W; example of a 200 W rail on for 24 h at 35c/kWh costing about $1.68 a day."
+    }
+  ],
+  "sourceIds": [
+    "racv-heated-towel-rails-2025",
+    "choice-electric-heater-types-2026"
+  ]
+}

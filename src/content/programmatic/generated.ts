@@ -332,6 +332,258 @@ export const programmaticPages: ProgrammaticPage[] = [
     ]
   },
   {
+    "slug": "electric-hot-water-system",
+    "title": "How Much Does It Cost to Run an Electric Hot Water System?",
+    "metaTitle": "Electric & Heat Pump Hot Water Running Cost Australia",
+    "description": "Compare what an electric storage hot water system and a heat pump cost to run each year for 2 or 4 people, using Sustainability Victoria figures and your rate.",
+    "primaryKeyword": "electric hot water system running cost",
+    "aliases": [
+      "heat pump hot water running cost",
+      "electric storage hot water cost per year",
+      "hot water heat pump vs electric running cost",
+      "cost to run hot water system australia"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Hot water is usually one of the biggest items on a household energy bill. Sustainability Victoria's mid-2025 figures for a Melbourne home put an electric storage system on a 29.2c/kWh peak rate at about $670 a year for two people and $1,015 for four, while a heat pump on the same rate costs about $185 and $275. Off-peak tariffs cut both: about $770 a year for a four-person electric storage system and $200 for a heat pump. Enter your household and rate below to estimate yours.",
+    "sections": [
+      {
+        "heading": "How we turned annual costs into a calculator",
+        "paragraphs": [
+          "Sustainability Victoria publishes annual running costs in dollars, not kilowatt-hours. We divided each cost by the 29.2c/kWh peak rate it was calculated with to get the yearly energy use, then spread that evenly over 8,760 hours so the calculator can apply your own rate. A water heater does not draw power evenly in reality, it heats in bursts, but the yearly total is what matters for your bill.",
+          "The figures assume a Melbourne household, exclude supply charges and are for the hot water use shown: 50 L a day for one person, 90 L for two, 120 L for three and 150 L for four."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Heat pump vs electric storage: the yearly difference",
+        "paragraphs": [
+          "A heat pump heats water by moving heat from the surrounding air, so it uses a fraction of the electricity of an element heating the tank directly. In Sustainability Victoria's peak-rate table, a four-person heat pump costs about $740 a year less than a four-person electric storage system, and a two-person heat pump about $485 less."
+        ],
+        "bullets": [
+          "1 person: electric storage about $435 a year on peak, heat pump about $125.",
+          "2 people: about $670 vs $185.",
+          "3 people: about $840 vs $230.",
+          "4 people: about $1,015 vs $275."
+        ]
+      },
+      {
+        "heading": "How off-peak tariffs and solar change the cost",
+        "paragraphs": [
+          "On a 21.3c/kWh off-peak rate the same table drops a four-person electric storage system to about $770 a year and a heat pump to about $200. Sustainability Victoria notes heat pump costs fall further when the unit runs on a timer during the day with rooftop solar, because it then uses your own solar power instead of grid electricity.",
+          "If you are already on a controlled-load or off-peak hot water tariff, use that rate in the calculator rather than your general usage rate."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Check your bill for a separate controlled-load or off-peak line: hot water is often metered on its own cheaper rate.",
+      "If you have rooftop solar, ask about a timer so a heat pump heats water in the middle of the day.",
+      "Fix dripping hot taps and use a water-efficient showerhead: less hot water used means less energy.",
+      "Compare upfront price and any state rebate along with running cost before replacing a working system."
+    ],
+    "related": [
+      {
+        "label": "Solar system size calculator",
+        "href": "/calculators/solar-system-size"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [
+      {
+        "id": "sv-water-heating-running-costs-2025",
+        "title": "Compare water heating running costs",
+        "organisation": "Sustainability Victoria",
+        "url": "https://www.sustainability.vic.gov.au/energy-efficiency-and-reducing-emissions/save-energy-in-the-home/water-heating/calculate-water-heating-running-costs",
+        "sourceType": "government",
+        "updatedAt": "2025",
+        "checkedAt": "2026-12-12",
+        "notes": "Approximate annual energy costs by household size (Melbourne, mid-2025 prices): peak 29.2c/kWh, off-peak 21.3c/kWh, supply charges excluded; heat pump 20 STC, zone 4. kWh/year derived by dividing each cost by the stated rate."
+      }
+    ],
+    "sourceIds": [
+      "sv-water-heating-running-costs-2025"
+    ],
+    "family": "running-costs",
+    "appliance": "Electric hot water system",
+    "presets": [
+      {
+        "label": "Electric storage, 2 people",
+        "watts": 262,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-water-heating-running-costs-2025",
+        "note": "Sustainability Victoria: $670/year at 29.2c/kWh peak for 90 L/day, about 2,295 kWh/year; shown as average draw over 24 h (kWh/year ÷ 8.76)."
+      },
+      {
+        "label": "Electric storage, 4 people",
+        "watts": 397,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-water-heating-running-costs-2025",
+        "note": "Sustainability Victoria: $1,015/year at 29.2c/kWh peak for 150 L/day, about 3,476 kWh/year; shown as average draw over 24 h."
+      },
+      {
+        "label": "Heat pump, 2 people",
+        "watts": 72,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-water-heating-running-costs-2025",
+        "note": "Sustainability Victoria: $185/year at 29.2c/kWh peak, no solar PV, 20 STC heat pump, 90 L/day, about 634 kWh/year; shown as average draw over 24 h."
+      },
+      {
+        "label": "Heat pump, 4 people",
+        "watts": 108,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sv-water-heating-running-costs-2025",
+        "note": "Sustainability Victoria: $275/year at 29.2c/kWh peak, no solar PV, 20 STC heat pump, 150 L/day, about 942 kWh/year; shown as average draw over 24 h."
+      }
+    ]
+  },
+  {
+    "slug": "fan",
+    "title": "How Much Does It Cost to Run a Fan in Australia?",
+    "metaTitle": "Fan Running Cost Calculator Australia (Ceiling & Pedestal)",
+    "description": "Work out what a ceiling, pedestal or floor fan costs to run per hour, night and summer, using listed wattages and your own electricity rate.",
+    "primaryKeyword": "fan running cost Australia",
+    "aliases": [
+      "how much does it cost to run a ceiling fan",
+      "pedestal fan running cost",
+      "are fans expensive to run",
+      "fan vs air conditioner running cost"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Fans are among the cheapest ways to keep cool. The NSW Government says a fan can run for as little as 1 to 3 cents an hour, and using fans with only occasional air conditioning can cut cooling energy use by up to 76% compared with air conditioning alone. Listed maximum wattages for common models range from about 30 W for a ceiling fan to 45-115 W for pedestal and floor fans. Enter your fan's wattage and your rate below.",
+    "sections": [
+      {
+        "heading": "Why the wattage on the box is a ceiling, not an average",
+        "paragraphs": [
+          "The wattages above are maximum figures. Most fans spend much of the night on a low or medium setting, which draws less, so the calculator's result at top speed is a cautious upper estimate.",
+          "Ceiling fans with a light fitting use extra power when the light is on: roughly 5-15 W more with LED globes and up to 60 W per old incandescent globe. Sustainability Victoria also notes that fans with DC motors generally use less power than AC fans, so check the rated power before you buy."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Fan or air conditioner?",
+        "paragraphs": [
+          "A fan does not lower the room temperature; it cools you by moving air across your skin. That is why it costs cents rather than dollars to run. The NSW Government's guidance is to use fans first and air conditioning only when needed: combining the two can cut cooling energy by up to 76% compared with running the air conditioner on its own."
+        ],
+        "bullets": [
+          "Ceiling fan: best for bedrooms and living areas you use often; installation is extra.",
+          "Pedestal or floor fan: cheap to buy and portable, and can be aimed where you sit or sleep.",
+          "Air conditioner: needed in heatwaves, but far more expensive per hour."
+        ]
+      }
+    ],
+    "tips": [
+      "Switch fans off when you leave the room: they cool people, not the room.",
+      "Look for a DC-motor ceiling fan if you are buying new.",
+      "Use LED globes in ceiling fan light kits.",
+      "Run a fan before reaching for the air conditioner remote."
+    ],
+    "related": [
+      {
+        "label": "Air conditioner running cost calculator",
+        "href": "/calculators/air-conditioner-running-cost"
+      },
+      {
+        "label": "Reverse-cycle air conditioner running cost",
+        "href": "/air-conditioning/reverse-cycle-running-cost"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "nsw-ceiling-fans-2026",
+        "title": "Ceiling fans",
+        "organisation": "NSW Climate and Energy Action (NSW Government)",
+        "url": "https://www.energy.nsw.gov.au/households/upgrades/ceiling-fans",
+        "sourceType": "government",
+        "updatedAt": "2026-12-03",
+        "checkedAt": "2026-12-12",
+        "notes": "States a fan can run for as little as 1-3 cents per hour and that fans with occasional air conditioning can cut energy use by up to 76% compared with air conditioning alone."
+      },
+      {
+        "id": "reviewsorg-fan-running-costs-2025",
+        "title": "Are fans expensive to run in Australia?",
+        "organisation": "Reviews.org Australia",
+        "url": "https://www.reviews.org/au/lifestyle/air-conditioners/fan-running-costs-australia/",
+        "sourceType": "publisher",
+        "publishedAt": "2025-02-17",
+        "updatedAt": "2025-05-19",
+        "checkedAt": "2026-12-12",
+        "notes": "Table of listed maximum wattages for common fans (ceiling about 30 W; pedestal and floor 45-114.5 W) and light-kit additions. We use only the wattages; the page's own cost figures use a 14c/kWh tariff, which we do not use."
+      },
+      {
+        "id": "sv-fans-2025",
+        "title": "Fans",
+        "organisation": "Sustainability Victoria",
+        "url": "https://www.sustainability.vic.gov.au/energy-efficiency-and-reducing-emissions/save-energy-in-the-home/reduce-cooling-costs-at-home/choose-the-right-cooling-system/fans",
+        "sourceType": "government",
+        "updatedAt": "2025-01-16",
+        "checkedAt": "2026-12-12",
+        "notes": "Fans cost only a few cents per hour to run; DC motors generally have lower power consumption than AC fans."
+      }
+    ],
+    "sourceIds": [
+      "nsw-ceiling-fans-2026",
+      "reviewsorg-fan-running-costs-2025",
+      "sv-fans-2025"
+    ],
+    "family": "running-costs",
+    "appliance": "Fan",
+    "presets": [
+      {
+        "label": "Ceiling fan, top speed",
+        "watts": 30,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "reviewsorg-fan-running-costs-2025",
+        "note": "Listed maximum wattage of about 30 W for a ceiling fan at top speed, without lights; 8 h/day is the publisher's summer usage assumption."
+      },
+      {
+        "label": "40 cm pedestal fan",
+        "watts": 45,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "reviewsorg-fan-running-costs-2025",
+        "note": "Listed maximum wattage of a budget 40 cm pedestal fan (45 W)."
+      },
+      {
+        "label": "High-velocity floor fan",
+        "watts": 90,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "reviewsorg-fan-running-costs-2025",
+        "note": "Listed maximum wattage of a 40 cm high-velocity metal floor fan (90 W)."
+      },
+      {
+        "label": "Large premium pedestal fan",
+        "watts": 114.5,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "reviewsorg-fan-running-costs-2025",
+        "note": "Listed maximum wattage of a large pedestal air circulator (114.5 W), the highest in the comparison."
+      }
+    ]
+  },
+  {
     "slug": "freezer",
     "title": "How Much Does It Cost to Run a Chest or Upright Freezer?",
     "metaTitle": "Freezer Running Cost Calculator Australia",
@@ -588,6 +840,229 @@ export const programmaticPages: ProgrammaticPage[] = [
         "note": "Sustainability Victoria: 631 kWh/year for a 700 L side-by-side fridge with a 2-star rating."
       }
     ]
+  },
+  {
+    "slug": "heated-towel-rail",
+    "title": "How Much Does It Cost to Run a Heated Towel Rail in Australia?",
+    "metaTitle": "Heated Towel Rail Running Cost Calculator Australia",
+    "description": "Work out what a heated towel rail costs per day and per year, on a timer or left on all day, from typical 60-200 W ratings and your electricity rate.",
+    "primaryKeyword": "heated towel rail running cost",
+    "aliases": [
+      "how much does a heated towel rail cost to run",
+      "heated towel rail electricity use",
+      "heated towel rail power consumption",
+      "is a heated towel rail expensive to run"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A heated towel rail is a low-wattage appliance: RACV says most use 100 to 200 watts, and some as little as 60 watts. Its cost depends mostly on how many hours it is switched on. RACV's example of a 200 W rail left on for 24 hours at 35c/kWh comes to about $1.68 a day, while running it for a few hours to dry towels costs a fraction of that. Enter your rail's wattage, hours and rate below.",
+    "sections": [
+      {
+        "heading": "Hours matter more than the rail",
+        "paragraphs": [
+          "Because towel rails draw so little power, the difference between a 100 W and a 200 W model is small compared with the difference between running it for four hours and leaving it on around the clock. A 200 W rail uses 0.8 kWh in four hours but 4.8 kWh in 24 hours, six times as much for the same rail.",
+          "Unless your rail has a thermostat, assume it draws its rated power the whole time it is on. A timer, a timer switch fitted by an electrician or a model with a built-in timer is the simplest way to keep the cost down."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Towel rail or clothes dryer?",
+        "paragraphs": [
+          "RACV's trades expert says running a heated towel rail for a few hours a day costs a lot less than running a clothes dryer. A rail is designed to dry and warm a few towels, not to dry a full load of washing, so it only replaces the dryer for towels and small items."
+        ],
+        "bullets": [
+          "Good for: drying bath towels between uses and reducing damp in a small bathroom.",
+          "Not a room heater: a 100-200 W rail adds little warmth compared with a portable heater, which CHOICE measured at around 1.6-2 kWh per hour."
+        ]
+      }
+    ],
+    "tips": [
+      "Check the wattage on the rail's label or manual and enter it above instead of the presets.",
+      "Run the rail for a few hours after showers rather than all day.",
+      "Ask an electrician about a timer if your rail has only an on/off switch.",
+      "Use your actual rate from your bill: peak and off-peak rates change the result."
+    ],
+    "related": [
+      {
+        "label": "Electric heater running cost",
+        "href": "/running-costs/electric-heater"
+      },
+      {
+        "label": "Electric blanket running cost",
+        "href": "/running-costs/electric-blanket"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "racv-heated-towel-rails-2025",
+        "title": "Heated towel rails: the best types, running costs and installation questions answered",
+        "organisation": "RACV",
+        "url": "https://www.racv.com.au/royalauto/sustainability/home-appliances/are-heated-towel-rails-worth-it.html",
+        "sourceType": "publisher",
+        "publishedAt": "2025-06-02",
+        "checkedAt": "2026-12-12",
+        "notes": "RACV RoyalAuto article quoting the Head of RACV Trades: most rails use 100-200 W, some as little as 60 W; example of a 200 W rail on for 24 h at 35c/kWh costing about $1.68 a day."
+      }
+    ],
+    "sourceIds": [
+      "racv-heated-towel-rails-2025",
+      "choice-electric-heater-types-2026"
+    ],
+    "family": "running-costs",
+    "appliance": "Heated towel rail",
+    "presets": [
+      {
+        "label": "Low-wattage rail, 4 h a day",
+        "watts": 60,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "racv-heated-towel-rails-2025",
+        "note": "RACV: some models use as little as 60 W. Four hours a day is RACV's example of roughly the time needed to dry a soaked towel."
+      },
+      {
+        "label": "100 W rail, 4 h a day",
+        "watts": 100,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "racv-heated-towel-rails-2025",
+        "note": "RACV: most heated towel rails use 100 to 200 W; this is the low end of that range."
+      },
+      {
+        "label": "200 W rail, 4 h a day",
+        "watts": 200,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "racv-heated-towel-rails-2025",
+        "note": "RACV: most heated towel rails use 100 to 200 W; this is the high end of that range."
+      },
+      {
+        "label": "200 W rail left on 24 h",
+        "watts": 200,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "racv-heated-towel-rails-2025",
+        "note": "RACV's worst-case example: a 200 W rail running all day, about $1.68 a day at 35c/kWh."
+      }
+    ]
+  },
+  {
+    "slug": "tv",
+    "title": "How Much Does It Cost to Run a TV in Australia?",
+    "metaTitle": "TV Running Cost Calculator Australia (Watts & kWh)",
+    "description": "Estimate what your TV costs to run per day and per year from tested annual running costs, screen size and star rating, using your own electricity rate.",
+    "primaryKeyword": "TV running cost Australia",
+    "aliases": [
+      "how much power does a tv use",
+      "how much does it cost to run a tv",
+      "tv electricity cost per year",
+      "big tv running cost"
+    ],
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A TV's running cost depends heavily on the model and screen size. In CHOICE testing, one efficient 65-inch TV cost about $96 a year to run and a 74-inch high-end model about $351, both at 40c/kWh with 10 hours of viewing and 14 hours on standby a day. The Australian Government's Energy Rating program says a 65-inch TV uses about 112 kWh a year more than an average 55-inch model. Enter your TV's wattage, viewing hours and rate below.",
+    "sections": [
+      {
+        "heading": "Screen size and star rating move the cost most",
+        "paragraphs": [
+          "The Energy Rating program's figures, based on standard testing at 10 hours of use a day, show how much the choice of TV matters:"
+        ],
+        "bullets": [
+          "A 65-inch TV uses about 112 kWh a year more than an average 55-inch model.",
+          "A 4.5-star 55-inch TV uses about 78 kWh a year more than a 5.5-star model of the same size.",
+          "An average LCD TV from five years earlier uses about 233 kWh a year more than a current equivalent."
+        ]
+      },
+      {
+        "heading": "Compare star ratings only between similar sizes",
+        "paragraphs": [
+          "Energy Rating labels compare TVs of a similar screen size, so a 5-star 75-inch TV can still use more electricity than a 4-star 50-inch one. The label also shows the tested kWh per year: multiply it by your rate for a quick yearly cost, or divide it by 3,650 hours (10 hours a day) to get a wattage to enter in the calculator.",
+          "CHOICE found 24 different 65-inch TVs that cost at least $100 a year less to run than its most expensive 74-inch model, so checking the label before buying can save more over the TV's life than a small difference in price."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Standby and the rest of the entertainment setup",
+        "paragraphs": [
+          "Soundbars, set-top boxes and game consoles left on standby add to the bill. CHOICE measured soundbar standby costs ranging from $1.20 to $28.10 a year, so switching the whole setup off at the wall when not in use can make a noticeable difference."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Check the kWh per year on the Energy Rating label and enter its wattage equivalent above.",
+      "Lower the screen brightness or use an energy-saving picture mode.",
+      "Switch the TV, soundbar and consoles off at the wall overnight.",
+      "Use your actual rate from your bill rather than an average."
+    ],
+    "related": [
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      },
+      {
+        "label": "Fridge running cost",
+        "href": "/running-costs/fridge"
+      },
+      {
+        "label": "All appliance running costs",
+        "href": "/running-costs"
+      }
+    ],
+    "sources": [
+      {
+        "id": "choice-home-entertainment-energy-2025",
+        "title": "How to keep energy costs down on your home entertainment system",
+        "organisation": "CHOICE",
+        "url": "https://www.choice.com.au/home-improvement/energy-saving/reducing-your-carbon-footprint/articles/energy-hungry-home-entertainment-devices",
+        "sourceType": "publisher",
+        "publishedAt": "2025-06-11",
+        "updatedAt": "2025-06-12",
+        "checkedAt": "2026-12-12",
+        "notes": "Tested annual running costs for a 74-inch ($351) and a 65-inch ($96) TV at 40c/kWh with 14 h standby a day; soundbar standby costs $1.20-$28.10 a year. Wattages derived from cost ÷ 40c ÷ 3,650 h."
+      },
+      {
+        "id": "energyrating-tv-factsheet",
+        "title": "Retailer and tradie factsheet: TVs",
+        "organisation": "Energy Rating (Australian Government)",
+        "url": "https://www.energyrating.gov.au/sites/default/files/2022-12/Retailer-and-tradie-factsheet-TVs-A4.pdf",
+        "sourceType": "government",
+        "publishedAt": "2022-12",
+        "checkedAt": "2026-12-12",
+        "notes": "Standard testing based on 10 h/day; 65-inch uses 112 kWh/year more than an average 55-inch; 4.5-star vs 5.5-star 55-inch differ by 78 kWh/year; five-year-old LCD uses 233 kWh/year more."
+      }
+    ],
+    "sourceIds": [
+      "choice-home-entertainment-energy-2025",
+      "energyrating-tv-factsheet"
+    ],
+    "family": "running-costs",
+    "appliance": "TV",
+    "presets": [
+      {
+        "label": "Efficient 65-inch TV",
+        "watts": 66,
+        "hoursPerDay": 10,
+        "daysPerWeek": 7,
+        "sourceId": "choice-home-entertainment-energy-2025",
+        "note": "CHOICE: $96/year at 40c/kWh (about 240 kWh/year) with 10 h on and 14 h standby a day; shown as about 66 W over 10 h/day, standby included."
+      },
+      {
+        "label": "74-inch high-end TV",
+        "watts": 240,
+        "hoursPerDay": 10,
+        "daysPerWeek": 7,
+        "sourceId": "choice-home-entertainment-energy-2025",
+        "note": "CHOICE: $351/year at 40c/kWh (about 878 kWh/year) with 10 h on and 14 h standby a day; shown as about 240 W over 10 h/day, standby included."
+      }
+    ]
   }
 ];
 
@@ -595,6 +1070,10 @@ export const programmaticHrefs: string[] = [
   "/running-costs/air-fryer",
   "/running-costs/electric-blanket",
   "/running-costs/electric-heater",
+  "/running-costs/electric-hot-water-system",
+  "/running-costs/fan",
   "/running-costs/freezer",
   "/running-costs/fridge",
+  "/running-costs/heated-towel-rail",
+  "/running-costs/tv",
 ];

@@ -1,0 +1,133 @@
+{
+  "family": "running-costs",
+  "slug": "fan",
+  "appliance": "Fan",
+  "title": "How Much Does It Cost to Run a Fan in Australia?",
+  "metaTitle": "Fan Running Cost Calculator Australia (Ceiling & Pedestal)",
+  "description": "Work out what a ceiling, pedestal or floor fan costs to run per hour, night and summer, using listed wattages and your own electricity rate.",
+  "primaryKeyword": "fan running cost Australia",
+  "aliases": [
+    "how much does it cost to run a ceiling fan",
+    "pedestal fan running cost",
+    "are fans expensive to run",
+    "fan vs air conditioner running cost"
+  ],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "Fans are among the cheapest ways to keep cool. The NSW Government says a fan can run for as little as 1 to 3 cents an hour, and using fans with only occasional air conditioning can cut cooling energy use by up to 76% compared with air conditioning alone. Listed maximum wattages for common models range from about 30 W for a ceiling fan to 45-115 W for pedestal and floor fans. Enter your fan's wattage and your rate below.",
+  "presets": [
+    {
+      "label": "Ceiling fan, top speed",
+      "watts": 30,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "reviewsorg-fan-running-costs-2025",
+      "note": "Listed maximum wattage of about 30 W for a ceiling fan at top speed, without lights; 8 h/day is the publisher's summer usage assumption."
+    },
+    {
+      "label": "40 cm pedestal fan",
+      "watts": 45,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "reviewsorg-fan-running-costs-2025",
+      "note": "Listed maximum wattage of a budget 40 cm pedestal fan (45 W)."
+    },
+    {
+      "label": "High-velocity floor fan",
+      "watts": 90,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "reviewsorg-fan-running-costs-2025",
+      "note": "Listed maximum wattage of a 40 cm high-velocity metal floor fan (90 W)."
+    },
+    {
+      "label": "Large premium pedestal fan",
+      "watts": 114.5,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "reviewsorg-fan-running-costs-2025",
+      "note": "Listed maximum wattage of a large pedestal air circulator (114.5 W), the highest in the comparison."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why the wattage on the box is a ceiling, not an average",
+      "paragraphs": [
+        "The wattages above are maximum figures. Most fans spend much of the night on a low or medium setting, which draws less, so the calculator's result at top speed is a cautious upper estimate.",
+        "Ceiling fans with a light fitting use extra power when the light is on: roughly 5-15 W more with LED globes and up to 60 W per old incandescent globe. Sustainability Victoria also notes that fans with DC motors generally use less power than AC fans, so check the rated power before you buy."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Fan or air conditioner?",
+      "paragraphs": [
+        "A fan does not lower the room temperature; it cools you by moving air across your skin. That is why it costs cents rather than dollars to run. The NSW Government's guidance is to use fans first and air conditioning only when needed: combining the two can cut cooling energy by up to 76% compared with running the air conditioner on its own."
+      ],
+      "bullets": [
+        "Ceiling fan: best for bedrooms and living areas you use often; installation is extra.",
+        "Pedestal or floor fan: cheap to buy and portable, and can be aimed where you sit or sleep.",
+        "Air conditioner: needed in heatwaves, but far more expensive per hour."
+      ]
+    }
+  ],
+  "tips": [
+    "Switch fans off when you leave the room: they cool people, not the room.",
+    "Look for a DC-motor ceiling fan if you are buying new.",
+    "Use LED globes in ceiling fan light kits.",
+    "Run a fan before reaching for the air conditioner remote."
+  ],
+  "related": [
+    {
+      "label": "Air conditioner running cost calculator",
+      "href": "/calculators/air-conditioner-running-cost"
+    },
+    {
+      "label": "Reverse-cycle air conditioner running cost",
+      "href": "/air-conditioning/reverse-cycle-running-cost"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nsw-ceiling-fans-2026",
+      "title": "Ceiling fans",
+      "organisation": "NSW Climate and Energy Action (NSW Government)",
+      "url": "https://www.energy.nsw.gov.au/households/upgrades/ceiling-fans",
+      "sourceType": "government",
+      "updatedAt": "2026-12-03",
+      "checkedAt": "2026-12-12",
+      "notes": "States a fan can run for as little as 1-3 cents per hour and that fans with occasional air conditioning can cut energy use by up to 76% compared with air conditioning alone."
+    },
+    {
+      "id": "reviewsorg-fan-running-costs-2025",
+      "title": "Are fans expensive to run in Australia?",
+      "organisation": "Reviews.org Australia",
+      "url": "https://www.reviews.org/au/lifestyle/air-conditioners/fan-running-costs-australia/",
+      "sourceType": "publisher",
+      "publishedAt": "2025-02-17",
+      "updatedAt": "2025-05-19",
+      "checkedAt": "2026-12-12",
+      "notes": "Table of listed maximum wattages for common fans (ceiling about 30 W; pedestal and floor 45-114.5 W) and light-kit additions. We use only the wattages; the page's own cost figures use a 14c/kWh tariff, which we do not use."
+    },
+    {
+      "id": "sv-fans-2025",
+      "title": "Fans",
+      "organisation": "Sustainability Victoria",
+      "url": "https://www.sustainability.vic.gov.au/energy-efficiency-and-reducing-emissions/save-energy-in-the-home/reduce-cooling-costs-at-home/choose-the-right-cooling-system/fans",
+      "sourceType": "government",
+      "updatedAt": "2025-01-16",
+      "checkedAt": "2026-12-12",
+      "notes": "Fans cost only a few cents per hour to run; DC motors generally have lower power consumption than AC fans."
+    }
+  ],
+  "sourceIds": [
+    "nsw-ceiling-fans-2026",
+    "reviewsorg-fan-running-costs-2025",
+    "sv-fans-2025"
+  ]
+}

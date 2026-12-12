@@ -313,7 +313,8 @@
       "prioridad": 6,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "12/12: ActewAGL sin cifras; probar yourhome.gov.au o CHOICE kettles."
     },
     {
       "slug": "rc-microwave",
@@ -332,10 +333,11 @@
       "tipo": "running-costs",
       "pagina": "src/content/programmatic/running-costs/pool-pump.json",
       "hub": "/running-costs",
-      "prioridad": 7,
+      "prioridad": 3,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "Ya existe página propia (/air-conditioning/reverse-cycle-running-cost o /calculators/pool-running-cost): una página running-costs sería casi duplicada. Solo hacerla si Search Console muestra una búsqueda distinta."
     },
     {
       "slug": "rc-spa",
@@ -354,10 +356,11 @@
       "tipo": "running-costs",
       "pagina": "src/content/programmatic/running-costs/dehumidifier.json",
       "hub": "/running-costs",
-      "prioridad": 7,
+      "prioridad": 4,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "12/12: CHOICE no da vatios en abierto; solo hay fabricante (Andatech 2021, desecantes). Buscar ficha oficial o test con modelos de compresor antes de publicar."
     },
     {
       "slug": "rc-fan",
@@ -366,9 +369,10 @@
       "pagina": "src/content/programmatic/running-costs/fan.json",
       "hub": "/running-costs",
       "prioridad": 7,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/fan",
+      "fecha": "2026-12-12"
     },
     {
       "slug": "rc-evaporative-cooler",
@@ -399,9 +403,10 @@
       "pagina": "src/content/programmatic/running-costs/heated-towel-rail.json",
       "hub": "/running-costs",
       "prioridad": 6,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/heated-towel-rail",
+      "fecha": "2026-12-12"
     },
     {
       "slug": "rc-electric-hot-water-system",
@@ -410,9 +415,10 @@
       "pagina": "src/content/programmatic/running-costs/electric-hot-water-system.json",
       "hub": "/running-costs",
       "prioridad": 8,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/electric-hot-water-system",
+      "fecha": "2026-12-12"
     },
     {
       "slug": "rc-heat-pump-hot-water",
@@ -421,9 +427,11 @@
       "pagina": "src/content/programmatic/running-costs/heat-pump-hot-water.json",
       "hub": "/running-costs",
       "prioridad": 8,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/electric-hot-water-system",
+      "fecha": "2026-12-12",
+      "nota": "Cubierto en la misma página que el termo eléctrico (comparativa, misma fuente SV) para no duplicar."
     },
     {
       "slug": "rc-tv",
@@ -432,9 +440,10 @@
       "pagina": "src/content/programmatic/running-costs/tv.json",
       "hub": "/running-costs",
       "prioridad": 6,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/tv",
+      "fecha": "2026-12-12"
     },
     {
       "slug": "rc-gaming-pc",
@@ -585,10 +594,11 @@
       "tipo": "running-costs",
       "pagina": "src/content/programmatic/running-costs/split-system.json",
       "hub": "/running-costs",
-      "prioridad": 8,
+      "prioridad": 3,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "Ya existe página propia (/air-conditioning/reverse-cycle-running-cost o /calculators/pool-running-cost): una página running-costs sería casi duplicada. Solo hacerla si Search Console muestra una búsqueda distinta."
     },
     {
       "slug": "familia-precios-luz-estados",

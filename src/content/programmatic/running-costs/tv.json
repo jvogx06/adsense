@@ -1,0 +1,96 @@
+{
+  "family": "running-costs",
+  "slug": "tv",
+  "appliance": "TV",
+  "title": "How Much Does It Cost to Run a TV in Australia?",
+  "metaTitle": "TV Running Cost Calculator Australia (Watts & kWh)",
+  "description": "Estimate what your TV costs to run per day and per year from tested annual running costs, screen size and star rating, using your own electricity rate.",
+  "primaryKeyword": "TV running cost Australia",
+  "aliases": ["how much power does a tv use", "how much does it cost to run a tv", "tv electricity cost per year", "big tv running cost"],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A TV's running cost depends heavily on the model and screen size. In CHOICE testing, one efficient 65-inch TV cost about $96 a year to run and a 74-inch high-end model about $351, both at 40c/kWh with 10 hours of viewing and 14 hours on standby a day. The Australian Government's Energy Rating program says a 65-inch TV uses about 112 kWh a year more than an average 55-inch model. Enter your TV's wattage, viewing hours and rate below.",
+  "presets": [
+    {
+      "label": "Efficient 65-inch TV",
+      "watts": 66,
+      "hoursPerDay": 10,
+      "daysPerWeek": 7,
+      "sourceId": "choice-home-entertainment-energy-2025",
+      "note": "CHOICE: $96/year at 40c/kWh (about 240 kWh/year) with 10 h on and 14 h standby a day; shown as about 66 W over 10 h/day, standby included."
+    },
+    {
+      "label": "74-inch high-end TV",
+      "watts": 240,
+      "hoursPerDay": 10,
+      "daysPerWeek": 7,
+      "sourceId": "choice-home-entertainment-energy-2025",
+      "note": "CHOICE: $351/year at 40c/kWh (about 878 kWh/year) with 10 h on and 14 h standby a day; shown as about 240 W over 10 h/day, standby included."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Screen size and star rating move the cost most",
+      "paragraphs": [
+        "The Energy Rating program's figures, based on standard testing at 10 hours of use a day, show how much the choice of TV matters:"
+      ],
+      "bullets": [
+        "A 65-inch TV uses about 112 kWh a year more than an average 55-inch model.",
+        "A 4.5-star 55-inch TV uses about 78 kWh a year more than a 5.5-star model of the same size.",
+        "An average LCD TV from five years earlier uses about 233 kWh a year more than a current equivalent."
+      ]
+    },
+    {
+      "heading": "Compare star ratings only between similar sizes",
+      "paragraphs": [
+        "Energy Rating labels compare TVs of a similar screen size, so a 5-star 75-inch TV can still use more electricity than a 4-star 50-inch one. The label also shows the tested kWh per year: multiply it by your rate for a quick yearly cost, or divide it by 3,650 hours (10 hours a day) to get a wattage to enter in the calculator.",
+        "CHOICE found 24 different 65-inch TVs that cost at least $100 a year less to run than its most expensive 74-inch model, so checking the label before buying can save more over the TV's life than a small difference in price."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Standby and the rest of the entertainment setup",
+      "paragraphs": [
+        "Soundbars, set-top boxes and game consoles left on standby add to the bill. CHOICE measured soundbar standby costs ranging from $1.20 to $28.10 a year, so switching the whole setup off at the wall when not in use can make a noticeable difference."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Check the kWh per year on the Energy Rating label and enter its wattage equivalent above.",
+    "Lower the screen brightness or use an energy-saving picture mode.",
+    "Switch the TV, soundbar and consoles off at the wall overnight.",
+    "Use your actual rate from your bill rather than an average."
+  ],
+  "related": [
+    { "label": "Electricity usage calculator (several appliances)", "href": "/calculators/electricity-usage" },
+    { "label": "Fridge running cost", "href": "/running-costs/fridge" },
+    { "label": "All appliance running costs", "href": "/running-costs" }
+  ],
+  "sources": [
+    {
+      "id": "choice-home-entertainment-energy-2025",
+      "title": "How to keep energy costs down on your home entertainment system",
+      "organisation": "CHOICE",
+      "url": "https://www.choice.com.au/home-improvement/energy-saving/reducing-your-carbon-footprint/articles/energy-hungry-home-entertainment-devices",
+      "sourceType": "publisher",
+      "publishedAt": "2025-06-11",
+      "updatedAt": "2025-06-12",
+      "checkedAt": "2026-12-12",
+      "notes": "Tested annual running costs for a 74-inch ($351) and a 65-inch ($96) TV at 40c/kWh with 14 h standby a day; soundbar standby costs $1.20-$28.10 a year. Wattages derived from cost ÷ 40c ÷ 3,650 h."
+    },
+    {
+      "id": "energyrating-tv-factsheet",
+      "title": "Retailer and tradie factsheet: TVs",
+      "organisation": "Energy Rating (Australian Government)",
+      "url": "https://www.energyrating.gov.au/sites/default/files/2022-12/Retailer-and-tradie-factsheet-TVs-A4.pdf",
+      "sourceType": "government",
+      "publishedAt": "2022-12",
+      "checkedAt": "2026-12-12",
+      "notes": "Standard testing based on 10 h/day; 65-inch uses 112 kWh/year more than an average 55-inch; 4.5-star vs 5.5-star 55-inch differ by 78 kWh/year; five-year-old LCD uses 233 kWh/year more."
+    }
+  ],
+  "sourceIds": ["choice-home-entertainment-energy-2025", "energyrating-tv-factsheet"]
+}

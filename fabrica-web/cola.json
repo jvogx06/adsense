@@ -16,8 +16,11 @@
       "tipo": "mejora",
       "hub": "/solar-batteries/federal-battery-program",
       "prioridad": 10,
-      "estado": "pendiente",
-      "origen": "semilla 11/12/2026"
+      "estado": "publicado",
+      "origen": "semilla 11/12/2026",
+      "fecha": "2026-12-15",
+      "url": "https://www.homecostaustralia.com/solar-batteries/federal-battery-program",
+      "nota": "15/12: revisado. Cambios anunciados el 11/12/2026 (CER), pendientes de reglamento: aviso en notas e historial; calendario vigente sin tocar."
     },
     {
       "slug": "hot-water-system-replacement-cost",
@@ -297,10 +300,11 @@
       "tipo": "running-costs",
       "pagina": "src/content/programmatic/running-costs/induction-cooktop.json",
       "hub": "/running-costs",
-      "prioridad": 7,
+      "prioridad": 4,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "15/12: publicada /running-costs/electric-cooktop (SA Gov 1200-2400 W por fuego, sin distinguir inducción). Página propia de inducción solo con fuente que dé vatios de inducción."
     },
     {
       "slug": "rc-air-fryer",
@@ -479,9 +483,10 @@
       "pagina": "src/content/programmatic/running-costs/desktop-computer.json",
       "hub": "/running-costs",
       "prioridad": 5,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/desktop-computer",
+      "fecha": "2026-12-15"
     },
     {
       "slug": "rc-electric-car-charger",
@@ -639,9 +644,70 @@
       "tema": "Nueva familia: coste por oficio (tiler, plasterer, roofer, painter, carpenter…) con tarifas publicadas y salarios mínimos de Fair Work",
       "tipo": "familia-nueva",
       "hub": "/trades",
-      "prioridad": 6,
+      "prioridad": 9,
       "estado": "pendiente",
-      "origen": "plan 11/12/2026"
+      "origen": "plan 11/12/2026",
+      "nota": "15/12: primeras impresiones de Google son de oficios (switchboard upgrade 11 impr., plumber cost, electrician cost). Prioridad alta."
+    },
+    {
+      "slug": "rc-laptop",
+      "tema": "How much does it cost to run a Laptop in Australia",
+      "tipo": "running-costs",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "publicado",
+      "origen": "fábrica 15/12/2026",
+      "fecha": "2026-12-15",
+      "url": "https://www.homecostaustralia.com/running-costs/laptop"
+    },
+    {
+      "slug": "rc-toaster",
+      "tema": "How much does it cost to run a Toaster in Australia",
+      "tipo": "running-costs",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "publicado",
+      "origen": "fábrica 15/12/2026",
+      "fecha": "2026-12-15",
+      "url": "https://www.homecostaustralia.com/running-costs/toaster"
+    },
+    {
+      "slug": "rc-electric-cooktop",
+      "tema": "How much does it cost to run an Electric cooktop in Australia",
+      "tipo": "running-costs",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "publicado",
+      "origen": "fábrica 15/12/2026",
+      "fecha": "2026-12-15",
+      "url": "https://www.homecostaustralia.com/running-costs/electric-cooktop"
+    },
+    {
+      "slug": "baterias-reglamento-2027",
+      "tema": "Cuando se publique el reglamento de los cambios del 11/12/2026 (Cheaper Home Batteries): actualizar stcFactorSchedule (trimestral desde abril 2027), tope 25 kWh, 30% para 14-28 kWh desde marzo 2027 y fin el 31/12/2029",
+      "tipo": "mejora",
+      "hub": "/solar-batteries/federal-battery-program",
+      "prioridad": 10,
+      "estado": "pendiente",
+      "origen": "fábrica 15/12/2026"
+    },
+    {
+      "slug": "switchboard-upgrade-mejora",
+      "tema": "Mejorar /trades/switchboard-upgrade-cost para «switchboard upgrade cost» (11 impresiones, posición 34 en Search Console)",
+      "tipo": "mejora",
+      "hub": "/trades",
+      "prioridad": 9,
+      "estado": "pendiente",
+      "origen": "Search Console 15/12/2026"
+    },
+    {
+      "slug": "plumber-cost-mejora",
+      "tema": "Mejorar /trades/plumber-cost para «plumber cost», «plumbing prices», «plumber hourly rate» (posición 60-95)",
+      "tipo": "mejora",
+      "hub": "/trades",
+      "prioridad": 8,
+      "estado": "pendiente",
+      "origen": "Search Console 15/12/2026"
     }
   ],
   "lote_por_ejecucion": 5

@@ -1,0 +1,83 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "laptop",
+  "appliance": "Laptop",
+  "title": "How Much Does It Cost to Run a Laptop in Australia?",
+  "metaTitle": "Laptop Running Cost Calculator Australia",
+  "description": "Work out what charging and using a laptop costs per day and year from its wattage (10-38 W is typical, per the SA Government) and your electricity rate.",
+  "primaryKeyword": "laptop running cost Australia",
+  "aliases": [
+    "how much electricity does a laptop use",
+    "cost to charge a laptop",
+    "laptop power consumption"
+  ],
+  "answer": "Laptops are among the cheapest devices in the home to run: the South Australian Government lists them at 10 to 38 watts. Even a full working day adds only a small amount to a quarterly bill. Multiply the kilowatts by the hours it is plugged in and your electricity rate, or enter your own figures below.",
+  "presets": [
+    {
+      "label": "Small laptop (10 W)",
+      "watts": 10,
+      "hoursPerDay": 8,
+      "daysPerWeek": 5,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "Lower end of the 10-38 W range the SA Government lists for laptops. 8 hours on 5 days a week is only an example: enter your own hours."
+    },
+    {
+      "label": "Larger laptop (38 W)",
+      "watts": 38,
+      "hoursPerDay": 8,
+      "daysPerWeek": 5,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "Upper end of the SA Government's 10-38 W laptop range. A laptop under heavy load, or charging a flat battery, can briefly draw up to its charger's rating, printed on the power brick."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Charger rating versus real use",
+      "paragraphs": [
+        "The watts printed on a laptop's charger are its maximum output, not what the laptop draws most of the time. The SA Government's typical range for laptops is 10-38 W, because the full rating is only used while charging fast or working hard.",
+        "For a closer figure, plug the charger into a plug-in power meter for a normal working day and read the kWh it records."
+      ],
+      "bullets": [
+        "Typical use: 10-38 W (SA Government).",
+        "Maximum: the output rating on the charger brick.",
+        "Measured: a plug-in meter over a normal day."
+      ]
+    },
+    {
+      "heading": "Working from home: what else adds up",
+      "paragraphs": [
+        "The laptop itself is rarely the expensive part of working from home. An external monitor, a printer and above all heating or cooling the room usually cost more. Add the watts of any monitor you plug in, and use the heater or air conditioner calculators for the room.",
+        "If you claim work-from-home running expenses at tax time, keep your own records of hours and costs; this calculator is only an estimate."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Unplug the charger once the battery is full if you do not need it plugged in.",
+    "Use the laptop's battery-saver or eco power mode for light work.",
+    "Lower screen brightness; the display is one of the largest loads.",
+    "Check the rate on your latest bill, including peak and off-peak periods."
+  ],
+  "related": [
+    {
+      "label": "Desktop computer running cost",
+      "href": "/running-costs/desktop-computer"
+    },
+    {
+      "label": "Electric heater running cost",
+      "href": "/running-costs/electric-heater"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [],
+  "sourceIds": [
+    "sa-gov-other-appliances-2023"
+  ]
+}

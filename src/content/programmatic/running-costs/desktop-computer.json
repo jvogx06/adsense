@@ -1,0 +1,101 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "desktop-computer",
+  "appliance": "Desktop computer",
+  "title": "How Much Does It Cost to Run a Desktop Computer in Australia?",
+  "metaTitle": "Desktop Computer Running Cost Calculator Australia",
+  "description": "Estimate what your desktop PC costs to run per day and year from its wattage (17-163 W is typical, per the SA Government) and your electricity rate.",
+  "primaryKeyword": "desktop computer running cost Australia",
+  "aliases": [
+    "how much electricity does a computer use",
+    "cost to run a PC all day",
+    "gaming pc running cost"
+  ],
+  "answer": "A typical desktop computer is a modest power user: the South Australian Government lists desktops at 17 to 163 watts. The cost depends far more on how many hours it stays on, and on extras such as monitors, than on the tower alone. Multiply the kilowatts by your daily hours and the rate on your bill, or enter your own figures below.",
+  "presets": [
+    {
+      "label": "Light-use desktop (17 W)",
+      "watts": 17,
+      "hoursPerDay": 8,
+      "daysPerWeek": 5,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "Lower end of the 17-163 W range the SA Government lists for desktop computers. 8 hours on 5 days a week is only an example: enter your own hours."
+    },
+    {
+      "label": "Heavier-use desktop (163 W)",
+      "watts": 163,
+      "hoursPerDay": 8,
+      "daysPerWeek": 5,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "Upper end of the SA Government's 17-163 W desktop range. Gaming PCs with a powerful graphics card can draw more under load: check the power supply rating or measure with a plug-in meter."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Count the monitor and accessories too",
+      "paragraphs": [
+        "The SA Government reminds households to include the devices used with a computer, such as monitors, when working out its running cost. A tower, a monitor, speakers and a printer each draw their own power, so add their watts together before you use the calculator.",
+        "Monitors list their power use on the rating label or in the specification sheet. For a printer, the SA Government gives a wide 25-1200 W range because laser printers draw a lot while warming up and printing."
+      ],
+      "bullets": [
+        "Tower or all-in-one: rating label or manufacturer specifications.",
+        "Monitor: power figure in the specifications, usually lower in eco mode.",
+        "Printer, speakers and chargers: add them if they stay switched on."
+      ]
+    },
+    {
+      "heading": "Sleep, standby and leaving the PC on",
+      "paragraphs": [
+        "A computer left on overnight runs for 24 hours instead of 8, which roughly triples its daily cost at the same wattage. Sleep mode cuts the draw sharply (check the sleep figure in the specifications), and switching off at the wall removes standby use entirely.",
+        "The SA Government says the average Australian household's standby use is 81.8 W, with 60% coming from home entertainment and computers, so a desk full of devices left on standby is worth checking."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Desktop or laptop?",
+      "paragraphs": [
+        "The same SA Government table lists laptops at 10-38 W, well below most desktops. If you mainly browse, stream and write documents, a laptop does the same work for less energy; a desktop earns its keep with heavier workloads such as gaming, video editing or several large screens."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Set the PC and monitor to sleep after 10-15 minutes of inactivity.",
+    "Switch the desk power board off at night to remove standby use.",
+    "Turn down monitor brightness; screens are a large share of the desk's power.",
+    "Check the rate on your latest bill, including peak and off-peak periods."
+  ],
+  "related": [
+    {
+      "label": "Laptop running cost",
+      "href": "/running-costs/laptop"
+    },
+    {
+      "label": "Game console running cost",
+      "href": "/running-costs/game-console"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sa-gov-other-appliances-2023",
+      "title": "Save energy using the TV, computers and electronics",
+      "organisation": "Government of South Australia",
+      "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/using-and-buying-appliances/other-appliances",
+      "sourceType": "government",
+      "updatedAt": "2023-12-14",
+      "checkedAt": "2026-12-15",
+      "notes": "Table of typical watts and hourly running costs for entertainment and office appliances: desktop computer 17-163 W, laptop 10-38 W, printer 25-1200 W, game console 15-200 W; standby table; average household standby 81.8 W, 60% from home entertainment and computers. We use only the wattages; users enter their own rate."
+    }
+  ],
+  "sourceIds": [
+    "sa-gov-other-appliances-2023"
+  ]
+}

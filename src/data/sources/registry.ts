@@ -173,6 +173,17 @@ const records: SourceRecord[] = [
       "Primary source for federal battery program rules, eligibility and effective dates.",
   },
   {
+    id: "cer-battery-changes-dec-2026",
+    title: "Changes announced to Cheaper Home Batteries Program (December 2026)",
+    organisation: "Clean Energy Regulator (CER)",
+    url: "https://cer.gov.au/news-and-media/news/2026/december/changes-announced-to-cheaper-home-batteries-program",
+    sourceType: "regulator",
+    publishedAt: "2026-12-11",
+    checkedAt: "2026-12-15",
+    notes:
+      "Announced 11 December 2026, subject to regulations being made: 30% STC factor for 14–28 kWh from 1 March 2027; from 1 April 2027 only the first 25 kWh of usable capacity is eligible and the STC factor reduces quarterly; program finishes 31 December 2029.",
+  },
+  {
     id: "cer-record-growth-2026",
     title:
       "Record solar and battery growth shows clean energy transition accelerating (August 2026)",

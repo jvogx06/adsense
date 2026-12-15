@@ -16,7 +16,7 @@ import { requireSource } from "@/data/sources/registry";
 const program: BatteryProgram = {
   id: "cheaper-home-batteries",
   name: "Cheaper Home Batteries Program",
-  checkedAt: "2026-09-20",
+  checkedAt: "2026-12-15",
   effectiveFrom: "2026-05-01",
   approxProgramTargetPercent: 30,
 
@@ -48,12 +48,18 @@ const program: BatteryProgram = {
   capacityEligibilityNote:
     "Eligible battery installations are nominally 5–100 kWh, but STC support is calculated on usable capacity up to 50 kWh using the capacity taper. STC support must follow the current official program rules.",
 
-  sourceIds: ["dcceew-battery-program", "cer-q2-2026", "rec-registry-stc-calculator"],
+  sourceIds: [
+    "dcceew-battery-program",
+    "cer-battery-changes-dec-2026",
+    "cer-q2-2026",
+    "rec-registry-stc-calculator",
+  ],
   officialUrl: "https://www.dcceew.gov.au/energy/programs/cheaper-home-batteries",
   recRegistryUrl:
     "https://www.rec-registry.gov.au/rec-registry/app/calculators/systemcalc",
 
   notes: [
+    "Changes announced on 11 December 2026 (subject to regulations being made): from 1 March 2027 the STC factor for capacity between 14 and 28 kWh drops to 30%; from 1 April 2027 only the first 25 kWh of usable capacity is eligible and the STC factor reduces quarterly; the program is due to finish on 31 December 2029, a year earlier. The schedule below shows the settings in force when we checked; estimates for installs from March 2027 will be lower once the new regulations are made.",
     "This is an unofficial estimate. Confirm your actual STC entitlement using the REC Registry calculator and your accredited installer.",
     "STC support declines over time until 2030; the factor depends on your installation date.",
     "The '~30%' figure is the Government's approximate program target, not the calculator formula.",
@@ -68,6 +74,11 @@ const program: BatteryProgram = {
     {
       date: "2026-09-20",
       change: "Source pages re-checked; no rule change recorded on this check.",
+    },
+    {
+      date: "2026-12-11",
+      change:
+        "Government announced changes subject to regulations: 30% STC factor for 14–28 kWh from 1 March 2027, a 25 kWh usable-capacity cap and quarterly factor reductions from 1 April 2027, and an earlier end date of 31 December 2029 (Clean Energy Regulator notice, checked 15 December 2026).",
     },
   ],
 };

@@ -1,0 +1,89 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "electric-cooktop",
+  "appliance": "Electric cooktop",
+  "title": "How Much Does It Cost to Run an Electric Cooktop in Australia?",
+  "metaTitle": "Electric Cooktop Running Cost Calculator Australia",
+  "description": "Estimate what cooking on an electric cooktop costs per meal and year from the element wattage (1200-2400 W per element is typical) and your rate.",
+  "primaryKeyword": "electric cooktop running cost Australia",
+  "aliases": [
+    "how much electricity does a stove top use",
+    "cost to run an electric stove",
+    "cooktop element cost per hour"
+  ],
+  "answer": "An electric cooktop's cost depends on how many elements you use, how high you set them and for how long. The South Australian Government lists electric cooktops at 1200 to 2400 watts per element. Multiply each element's kilowatts by the time it is on and your electricity rate, or enter your own figures below.",
+  "presets": [
+    {
+      "label": "Small element (1200 W)",
+      "watts": 1200,
+      "hoursPerDay": 0.5,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Lower end of the 1200-2400 W per-element range the SA Government lists for electric cooktops. 30 minutes a day on full power is only an example; elements cycle on and off at lower settings, so real use is often less."
+    },
+    {
+      "label": "Large element (2400 W)",
+      "watts": 2400,
+      "hoursPerDay": 0.5,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Upper end of the SA Government's 1200-2400 W per-element range. Some induction zones have a boost setting above this: check your cooktop's manual."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Per element, not per cooktop",
+      "paragraphs": [
+        "A cooktop's total rating on the label is the sum of all its elements at full power, which you almost never use at once. Work out the cost per element: enter the wattage of the element you actually use and the time it is on. For a meal on two elements, add both.",
+        "At medium settings, coil and ceramic elements switch on and off to hold the temperature, and induction zones reduce their power, so full-power hours overstate the cost of slow simmering."
+      ],
+      "bullets": [
+        "Element wattage: in the manual or on the rating label under the cooktop.",
+        "Time: count minutes on the element, not total cooking time.",
+        "Several elements: add each one's cost."
+      ]
+    },
+    {
+      "heading": "Electric cooktop or gas?",
+      "paragraphs": [
+        "The same SA Government page lists a gas cooktop burner at 12 MJ per hour. Gas is billed per megajoule and electricity per kilowatt-hour, so compare using the rates on your own gas and electricity bills rather than a general rule; gas customers also pay a daily supply charge for the gas connection."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Cutting the cost of stovetop cooking",
+      "paragraphs": [
+        "Match the pan to the element so heat is not lost around the edges, keep lids on, and boil water in the kettle before pouring it into the pot. A flat-bottomed pan makes good contact with ceramic and coil elements; induction needs pans with a magnetic base."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Use the smallest element that fits the pan.",
+    "Put a lid on pots to boil faster and simmer at lower settings.",
+    "Pre-boil water in the kettle for pasta and vegetables.",
+    "Check the rate on your latest bill, including peak and off-peak periods."
+  ],
+  "related": [
+    {
+      "label": "Oven running cost",
+      "href": "/running-costs/oven"
+    },
+    {
+      "label": "Kettle running cost",
+      "href": "/running-costs/kettle"
+    },
+    {
+      "label": "Microwave running cost",
+      "href": "/running-costs/microwave"
+    }
+  ],
+  "sources": [],
+  "sourceIds": [
+    "sa-gov-kitchen-energy-2024"
+  ]
+}

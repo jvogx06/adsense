@@ -1,0 +1,83 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "toaster",
+  "appliance": "Toaster",
+  "title": "How Much Does It Cost to Run a Toaster in Australia?",
+  "metaTitle": "Toaster Running Cost Calculator Australia",
+  "description": "Find out what making toast costs per day and year from your toaster's wattage (600-1000 W is typical, per the SA Government) and your electricity rate.",
+  "primaryKeyword": "toaster running cost Australia",
+  "aliases": [
+    "how much electricity does a toaster use",
+    "cost to use a toaster",
+    "toaster vs grill energy"
+  ],
+  "answer": "A toaster draws a fair amount of power but only for a few minutes at a time, so it costs very little to run. The South Australian Government lists toasters at 600 to 1000 watts. Multiply the kilowatts by the minutes it runs each day (as a fraction of an hour) and your electricity rate, or enter your own figures below.",
+  "presets": [
+    {
+      "label": "600 W toaster",
+      "watts": 600,
+      "hoursPerDay": 0.1,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Lower end of the 600-1000 W range the SA Government lists for toasters. 6 minutes of toasting a day is only an example: time your own toaster and enter it."
+    },
+    {
+      "label": "1000 W toaster",
+      "watts": 1000,
+      "hoursPerDay": 0.1,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-kitchen-energy-2024",
+      "note": "Upper end of the SA Government's 600-1000 W toaster range. Four-slice toasters and models with extra settings often sit at the higher end."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Toaster, oven grill or toaster oven?",
+      "paragraphs": [
+        "A toaster heats only the bread, while an oven grill heats a large cavity first. The same SA Government table lists electric ovens at 1800-3800 W, several times a toaster's draw, so toasting under the grill uses more energy for the same slices.",
+        "The SA Government also notes that a toaster oven can grill a toasted sandwich faster than the oven grill and uses less energy."
+      ],
+      "bullets": [
+        "Toaster: 600-1000 W (SA Government).",
+        "Electric oven: 1800-3800 W (SA Government).",
+        "Toaster oven: check the wattage on its rating label."
+      ]
+    },
+    {
+      "heading": "Timing your own toaster",
+      "paragraphs": [
+        "Check the wattage on the base or rating plate, then time a normal round of toast. Add up the rounds your household makes in a day and enter the total minutes as hours (6 minutes = 0.1 hours).",
+        "Higher browning settings run the elements longer, so the same toaster can cost more for darker toast."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Toast in one batch rather than several separate rounds.",
+    "Use the toaster instead of the oven grill for toast.",
+    "Empty the crumb tray; built-up crumbs are a fire risk.",
+    "Check the rate on your latest bill, including peak and off-peak periods."
+  ],
+  "related": [
+    {
+      "label": "Kettle running cost",
+      "href": "/running-costs/kettle"
+    },
+    {
+      "label": "Oven running cost",
+      "href": "/running-costs/oven"
+    },
+    {
+      "label": "Air fryer running cost",
+      "href": "/running-costs/air-fryer"
+    }
+  ],
+  "sources": [],
+  "sourceIds": [
+    "sa-gov-kitchen-energy-2024"
+  ]
+}

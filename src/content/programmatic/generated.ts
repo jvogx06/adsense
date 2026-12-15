@@ -115,6 +115,107 @@ export const programmaticPages: ProgrammaticPage[] = [
     ]
   },
   {
+    "slug": "desktop-computer",
+    "title": "How Much Does It Cost to Run a Desktop Computer in Australia?",
+    "metaTitle": "Desktop Computer Running Cost Calculator Australia",
+    "description": "Estimate what your desktop PC costs to run per day and year from its wattage (17-163 W is typical, per the SA Government) and your electricity rate.",
+    "primaryKeyword": "desktop computer running cost Australia",
+    "aliases": [
+      "how much electricity does a computer use",
+      "cost to run a PC all day",
+      "gaming pc running cost"
+    ],
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A typical desktop computer is a modest power user: the South Australian Government lists desktops at 17 to 163 watts. The cost depends far more on how many hours it stays on, and on extras such as monitors, than on the tower alone. Multiply the kilowatts by your daily hours and the rate on your bill, or enter your own figures below.",
+    "sections": [
+      {
+        "heading": "Count the monitor and accessories too",
+        "paragraphs": [
+          "The SA Government reminds households to include the devices used with a computer, such as monitors, when working out its running cost. A tower, a monitor, speakers and a printer each draw their own power, so add their watts together before you use the calculator.",
+          "Monitors list their power use on the rating label or in the specification sheet. For a printer, the SA Government gives a wide 25-1200 W range because laser printers draw a lot while warming up and printing."
+        ],
+        "bullets": [
+          "Tower or all-in-one: rating label or manufacturer specifications.",
+          "Monitor: power figure in the specifications, usually lower in eco mode.",
+          "Printer, speakers and chargers: add them if they stay switched on."
+        ]
+      },
+      {
+        "heading": "Sleep, standby and leaving the PC on",
+        "paragraphs": [
+          "A computer left on overnight runs for 24 hours instead of 8, which roughly triples its daily cost at the same wattage. Sleep mode cuts the draw sharply (check the sleep figure in the specifications), and switching off at the wall removes standby use entirely.",
+          "The SA Government says the average Australian household's standby use is 81.8 W, with 60% coming from home entertainment and computers, so a desk full of devices left on standby is worth checking."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Desktop or laptop?",
+        "paragraphs": [
+          "The same SA Government table lists laptops at 10-38 W, well below most desktops. If you mainly browse, stream and write documents, a laptop does the same work for less energy; a desktop earns its keep with heavier workloads such as gaming, video editing or several large screens."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Set the PC and monitor to sleep after 10-15 minutes of inactivity.",
+      "Switch the desk power board off at night to remove standby use.",
+      "Turn down monitor brightness; screens are a large share of the desk's power.",
+      "Check the rate on your latest bill, including peak and off-peak periods."
+    ],
+    "related": [
+      {
+        "label": "Laptop running cost",
+        "href": "/running-costs/laptop"
+      },
+      {
+        "label": "Game console running cost",
+        "href": "/running-costs/game-console"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "sa-gov-other-appliances-2023",
+        "title": "Save energy using the TV, computers and electronics",
+        "organisation": "Government of South Australia",
+        "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/using-and-buying-appliances/other-appliances",
+        "sourceType": "government",
+        "updatedAt": "2023-12-14",
+        "checkedAt": "2026-12-15",
+        "notes": "Table of typical watts and hourly running costs for entertainment and office appliances: desktop computer 17-163 W, laptop 10-38 W, printer 25-1200 W, game console 15-200 W; standby table; average household standby 81.8 W, 60% from home entertainment and computers. We use only the wattages; users enter their own rate."
+      }
+    ],
+    "sourceIds": [
+      "sa-gov-other-appliances-2023"
+    ],
+    "family": "running-costs",
+    "appliance": "Desktop computer",
+    "presets": [
+      {
+        "label": "Light-use desktop (17 W)",
+        "watts": 17,
+        "hoursPerDay": 8,
+        "daysPerWeek": 5,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "Lower end of the 17-163 W range the SA Government lists for desktop computers. 8 hours on 5 days a week is only an example: enter your own hours."
+      },
+      {
+        "label": "Heavier-use desktop (163 W)",
+        "watts": 163,
+        "hoursPerDay": 8,
+        "daysPerWeek": 5,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "Upper end of the SA Government's 17-163 W desktop range. Gaming PCs with a powerful graphics card can draw more under load: check the power supply rating or measure with a plug-in meter."
+      }
+    ]
+  },
+  {
     "slug": "electric-blanket",
     "title": "How Much Does It Cost to Run an Electric Blanket in Australia?",
     "metaTitle": "Electric Blanket Running Cost Calculator Australia",
@@ -218,6 +319,95 @@ export const programmaticPages: ProgrammaticPage[] = [
         "daysPerWeek": 7,
         "sourceId": "choice-electric-blankets-buying-guide-2025",
         "note": "Upper end of CHOICE's typical 100–150 W range; 30-minute pre-heat from Red Energy's guide."
+      }
+    ]
+  },
+  {
+    "slug": "electric-cooktop",
+    "title": "How Much Does It Cost to Run an Electric Cooktop in Australia?",
+    "metaTitle": "Electric Cooktop Running Cost Calculator Australia",
+    "description": "Estimate what cooking on an electric cooktop costs per meal and year from the element wattage (1200-2400 W per element is typical) and your rate.",
+    "primaryKeyword": "electric cooktop running cost Australia",
+    "aliases": [
+      "how much electricity does a stove top use",
+      "cost to run an electric stove",
+      "cooktop element cost per hour"
+    ],
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "An electric cooktop's cost depends on how many elements you use, how high you set them and for how long. The South Australian Government lists electric cooktops at 1200 to 2400 watts per element. Multiply each element's kilowatts by the time it is on and your electricity rate, or enter your own figures below.",
+    "sections": [
+      {
+        "heading": "Per element, not per cooktop",
+        "paragraphs": [
+          "A cooktop's total rating on the label is the sum of all its elements at full power, which you almost never use at once. Work out the cost per element: enter the wattage of the element you actually use and the time it is on. For a meal on two elements, add both.",
+          "At medium settings, coil and ceramic elements switch on and off to hold the temperature, and induction zones reduce their power, so full-power hours overstate the cost of slow simmering."
+        ],
+        "bullets": [
+          "Element wattage: in the manual or on the rating label under the cooktop.",
+          "Time: count minutes on the element, not total cooking time.",
+          "Several elements: add each one's cost."
+        ]
+      },
+      {
+        "heading": "Electric cooktop or gas?",
+        "paragraphs": [
+          "The same SA Government page lists a gas cooktop burner at 12 MJ per hour. Gas is billed per megajoule and electricity per kilowatt-hour, so compare using the rates on your own gas and electricity bills rather than a general rule; gas customers also pay a daily supply charge for the gas connection."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Cutting the cost of stovetop cooking",
+        "paragraphs": [
+          "Match the pan to the element so heat is not lost around the edges, keep lids on, and boil water in the kettle before pouring it into the pot. A flat-bottomed pan makes good contact with ceramic and coil elements; induction needs pans with a magnetic base."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Use the smallest element that fits the pan.",
+      "Put a lid on pots to boil faster and simmer at lower settings.",
+      "Pre-boil water in the kettle for pasta and vegetables.",
+      "Check the rate on your latest bill, including peak and off-peak periods."
+    ],
+    "related": [
+      {
+        "label": "Oven running cost",
+        "href": "/running-costs/oven"
+      },
+      {
+        "label": "Kettle running cost",
+        "href": "/running-costs/kettle"
+      },
+      {
+        "label": "Microwave running cost",
+        "href": "/running-costs/microwave"
+      }
+    ],
+    "sources": [],
+    "sourceIds": [
+      "sa-gov-kitchen-energy-2024"
+    ],
+    "family": "running-costs",
+    "appliance": "Electric cooktop",
+    "presets": [
+      {
+        "label": "Small element (1200 W)",
+        "watts": 1200,
+        "hoursPerDay": 0.5,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Lower end of the 1200-2400 W per-element range the SA Government lists for electric cooktops. 30 minutes a day on full power is only an example; elements cycle on and off at lower settings, so real use is often less."
+      },
+      {
+        "label": "Large element (2400 W)",
+        "watts": 2400,
+        "hoursPerDay": 0.5,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Upper end of the SA Government's 1200-2400 W per-element range. Some induction zones have a boost setting above this: check your cooktop's manual."
       }
     ]
   },
@@ -1187,6 +1377,89 @@ export const programmaticPages: ProgrammaticPage[] = [
     ]
   },
   {
+    "slug": "laptop",
+    "title": "How Much Does It Cost to Run a Laptop in Australia?",
+    "metaTitle": "Laptop Running Cost Calculator Australia",
+    "description": "Work out what charging and using a laptop costs per day and year from its wattage (10-38 W is typical, per the SA Government) and your electricity rate.",
+    "primaryKeyword": "laptop running cost Australia",
+    "aliases": [
+      "how much electricity does a laptop use",
+      "cost to charge a laptop",
+      "laptop power consumption"
+    ],
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Laptops are among the cheapest devices in the home to run: the South Australian Government lists them at 10 to 38 watts. Even a full working day adds only a small amount to a quarterly bill. Multiply the kilowatts by the hours it is plugged in and your electricity rate, or enter your own figures below.",
+    "sections": [
+      {
+        "heading": "Charger rating versus real use",
+        "paragraphs": [
+          "The watts printed on a laptop's charger are its maximum output, not what the laptop draws most of the time. The SA Government's typical range for laptops is 10-38 W, because the full rating is only used while charging fast or working hard.",
+          "For a closer figure, plug the charger into a plug-in power meter for a normal working day and read the kWh it records."
+        ],
+        "bullets": [
+          "Typical use: 10-38 W (SA Government).",
+          "Maximum: the output rating on the charger brick.",
+          "Measured: a plug-in meter over a normal day."
+        ]
+      },
+      {
+        "heading": "Working from home: what else adds up",
+        "paragraphs": [
+          "The laptop itself is rarely the expensive part of working from home. An external monitor, a printer and above all heating or cooling the room usually cost more. Add the watts of any monitor you plug in, and use the heater or air conditioner calculators for the room.",
+          "If you claim work-from-home running expenses at tax time, keep your own records of hours and costs; this calculator is only an estimate."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Unplug the charger once the battery is full if you do not need it plugged in.",
+      "Use the laptop's battery-saver or eco power mode for light work.",
+      "Lower screen brightness; the display is one of the largest loads.",
+      "Check the rate on your latest bill, including peak and off-peak periods."
+    ],
+    "related": [
+      {
+        "label": "Desktop computer running cost",
+        "href": "/running-costs/desktop-computer"
+      },
+      {
+        "label": "Electric heater running cost",
+        "href": "/running-costs/electric-heater"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [],
+    "sourceIds": [
+      "sa-gov-other-appliances-2023"
+    ],
+    "family": "running-costs",
+    "appliance": "Laptop",
+    "presets": [
+      {
+        "label": "Small laptop (10 W)",
+        "watts": 10,
+        "hoursPerDay": 8,
+        "daysPerWeek": 5,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "Lower end of the 10-38 W range the SA Government lists for laptops. 8 hours on 5 days a week is only an example: enter your own hours."
+      },
+      {
+        "label": "Larger laptop (38 W)",
+        "watts": 38,
+        "hoursPerDay": 8,
+        "daysPerWeek": 5,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "Upper end of the SA Government's 10-38 W laptop range. A laptop under heavy load, or charging a flat battery, can briefly draw up to its charger's rating, printed on the power brick."
+      }
+    ]
+  },
+  {
     "slug": "microwave",
     "title": "How Much Does It Cost to Run a Microwave in Australia?",
     "metaTitle": "Microwave Running Cost Calculator Australia",
@@ -1374,6 +1647,89 @@ export const programmaticPages: ProgrammaticPage[] = [
     ]
   },
   {
+    "slug": "toaster",
+    "title": "How Much Does It Cost to Run a Toaster in Australia?",
+    "metaTitle": "Toaster Running Cost Calculator Australia",
+    "description": "Find out what making toast costs per day and year from your toaster's wattage (600-1000 W is typical, per the SA Government) and your electricity rate.",
+    "primaryKeyword": "toaster running cost Australia",
+    "aliases": [
+      "how much electricity does a toaster use",
+      "cost to use a toaster",
+      "toaster vs grill energy"
+    ],
+    "publishedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A toaster draws a fair amount of power but only for a few minutes at a time, so it costs very little to run. The South Australian Government lists toasters at 600 to 1000 watts. Multiply the kilowatts by the minutes it runs each day (as a fraction of an hour) and your electricity rate, or enter your own figures below.",
+    "sections": [
+      {
+        "heading": "Toaster, oven grill or toaster oven?",
+        "paragraphs": [
+          "A toaster heats only the bread, while an oven grill heats a large cavity first. The same SA Government table lists electric ovens at 1800-3800 W, several times a toaster's draw, so toasting under the grill uses more energy for the same slices.",
+          "The SA Government also notes that a toaster oven can grill a toasted sandwich faster than the oven grill and uses less energy."
+        ],
+        "bullets": [
+          "Toaster: 600-1000 W (SA Government).",
+          "Electric oven: 1800-3800 W (SA Government).",
+          "Toaster oven: check the wattage on its rating label."
+        ]
+      },
+      {
+        "heading": "Timing your own toaster",
+        "paragraphs": [
+          "Check the wattage on the base or rating plate, then time a normal round of toast. Add up the rounds your household makes in a day and enter the total minutes as hours (6 minutes = 0.1 hours).",
+          "Higher browning settings run the elements longer, so the same toaster can cost more for darker toast."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Toast in one batch rather than several separate rounds.",
+      "Use the toaster instead of the oven grill for toast.",
+      "Empty the crumb tray; built-up crumbs are a fire risk.",
+      "Check the rate on your latest bill, including peak and off-peak periods."
+    ],
+    "related": [
+      {
+        "label": "Kettle running cost",
+        "href": "/running-costs/kettle"
+      },
+      {
+        "label": "Oven running cost",
+        "href": "/running-costs/oven"
+      },
+      {
+        "label": "Air fryer running cost",
+        "href": "/running-costs/air-fryer"
+      }
+    ],
+    "sources": [],
+    "sourceIds": [
+      "sa-gov-kitchen-energy-2024"
+    ],
+    "family": "running-costs",
+    "appliance": "Toaster",
+    "presets": [
+      {
+        "label": "600 W toaster",
+        "watts": 600,
+        "hoursPerDay": 0.1,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Lower end of the 600-1000 W range the SA Government lists for toasters. 6 minutes of toasting a day is only an example: time your own toaster and enter it."
+      },
+      {
+        "label": "1000 W toaster",
+        "watts": 1000,
+        "hoursPerDay": 0.1,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-kitchen-energy-2024",
+        "note": "Upper end of the SA Government's 600-1000 W toaster range. Four-slice toasters and models with extra settings often sit at the higher end."
+      }
+    ]
+  },
+  {
     "slug": "tv",
     "title": "How Much Does It Cost to Run a TV in Australia?",
     "metaTitle": "TV Running Cost Calculator Australia (Watts & kWh)",
@@ -1490,7 +1846,9 @@ export const programmaticPages: ProgrammaticPage[] = [
 
 export const programmaticHrefs: string[] = [
   "/running-costs/air-fryer",
+  "/running-costs/desktop-computer",
   "/running-costs/electric-blanket",
+  "/running-costs/electric-cooktop",
   "/running-costs/electric-heater",
   "/running-costs/electric-hot-water-system",
   "/running-costs/fan",
@@ -1499,7 +1857,9 @@ export const programmaticHrefs: string[] = [
   "/running-costs/game-console",
   "/running-costs/heated-towel-rail",
   "/running-costs/kettle",
+  "/running-costs/laptop",
   "/running-costs/microwave",
   "/running-costs/oven",
+  "/running-costs/toaster",
   "/running-costs/tv",
 ];

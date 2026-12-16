@@ -1,0 +1,103 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "hair-dryer",
+  "appliance": "Hair dryer",
+  "title": "How Much Does It Cost to Run a Hair Dryer in Australia?",
+  "metaTitle": "Hair Dryer Running Cost Calculator Australia",
+  "description": "Work out what drying your hair costs per day and year from your hair dryer's wattage (1000-2400 W is typical) and your own electricity rate.",
+  "primaryKeyword": "hair dryer running cost Australia",
+  "aliases": [
+    "how much electricity does a hair dryer use",
+    "hair dryer wattage australia",
+    "cost to use a hair dryer"
+  ],
+  "answer": "A hair dryer is one of the most powerful appliances in a home, but it only runs for a few minutes at a time. ActewAGL says hair dryers typically draw 1000 to 2400 watts, and Canstar Blue says most general-purpose models use 1900 to 2400 watts on high. Multiply the kilowatts by the minutes you use it each day (as a fraction of an hour) and your electricity rate, or enter your own figures below.",
+  "presets": [
+    {
+      "label": "1200 W dryer",
+      "watts": 1200,
+      "hoursPerDay": 0.17,
+      "daysPerWeek": 7,
+      "sourceId": "actewagl-hair-styling-energy",
+      "note": "ActewAGL says a 1200-1600 W dryer is enough for most hair types. 10 minutes a day (0.17 hours) is only an example: time your own routine."
+    },
+    {
+      "label": "2400 W dryer on high",
+      "watts": 2400,
+      "hoursPerDay": 0.17,
+      "daysPerWeek": 5,
+      "sourceId": "canstar-blue-hair-dryer-cost",
+      "note": "Top of the 1900-2400 W range Canstar Blue gives for dryers on high. Canstar's yearly figures assume 10 minutes a day, 5 days a week, which this preset copies."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Wattage vs drying time",
+      "paragraphs": [
+        "The rated wattage is the most a dryer draws, usually on its hottest, fastest setting. Lower heat or speed settings draw less, so the same dryer can cost less if you use a cooler setting.",
+        "A more powerful dryer is not always dearer to run: if it dries your hair in less time, the total kilowatt-hours can end up similar. What matters is watts multiplied by the minutes it actually runs."
+      ],
+      "bullets": [
+        "Typical range: 1000-2400 W (ActewAGL).",
+        "Most general-purpose dryers on high: 1900-2400 W (Canstar Blue).",
+        "Check the exact figure on the rating label near the cord."
+      ]
+    },
+    {
+      "heading": "Why a hair dryer can trip a circuit",
+      "paragraphs": [
+        "At up to 2400 W, a hair dryer can draw close to the limit of a standard 10 amp power point. Running it on the same circuit as a heater or kettle at the same time can trip the breaker or safety switch.",
+        "If that happens often, use a different power point and ask a licensed electrician to check the circuit rather than swapping to a stronger breaker yourself."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Towel-dry or air-dry first so the dryer runs for fewer minutes.",
+    "Use a lower heat setting where it still does the job.",
+    "Keep the air filter at the back clear of lint so it dries efficiently.",
+    "Unplug it after use; it should never be left plugged in near water."
+  ],
+  "related": [
+    {
+      "label": "Heated towel rail running cost",
+      "href": "/running-costs/heated-towel-rail"
+    },
+    {
+      "label": "Electric heater running cost",
+      "href": "/running-costs/electric-heater"
+    },
+    {
+      "label": "Kettle running cost",
+      "href": "/running-costs/kettle"
+    }
+  ],
+  "sources": [
+    {
+      "id": "actewagl-hair-styling-energy",
+      "title": "Styling your hair: energy saving tips",
+      "organisation": "ActewAGL",
+      "url": "https://actewagl.com.au/news-and-info/energy-savings/styling-your-hair",
+      "sourceType": "industry",
+      "checkedAt": "2026-12-16",
+      "notes": "Energy retailer guide: hair dryers are typically between 1,000 and 2,400 watts; a 1,200-1,600 W dryer is sufficient for most hair types. No publication date shown. We use only the wattages."
+    },
+    {
+      "id": "canstar-blue-hair-dryer-cost",
+      "title": "How much does it cost to run a hair dryer?",
+      "organisation": "Canstar Blue",
+      "url": "https://www.canstarblue.com.au/?p=73333",
+      "sourceType": "publisher",
+      "checkedAt": "2026-12-16",
+      "notes": "Most general-purpose hair dryers use 1,900-2,400 W on high; about 1.0-1.3c per minute on high depending on the rate; annual cost table assumes 10 minutes a day, 5 days a week. No date shown. We use only the wattages and usage pattern."
+    }
+  ],
+  "sourceIds": [
+    "actewagl-hair-styling-energy",
+    "canstar-blue-hair-dryer-cost"
+  ]
+}

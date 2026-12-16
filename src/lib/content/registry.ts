@@ -157,9 +157,9 @@ const entries: ContentEntry[] = [
 
   // -- Trades --
   entry("/trades", "Tradie Costs in Australia", "Tradie Costs in Australia", "How tradie pricing works — hourly rate versus call-out versus fixed quote — with sourced electrician and plumber references.", "trades", "informational", "tradie costs Australia", { sourceIds: ["plumber-hourly", "electrician-hourly"] }),
-  entry("/trades/plumber-cost", "How Much Does a Plumber Cost?", "Plumber Cost in Australia: Hourly Rates & Call-Outs", "See sourced 2026 plumber rate and call-out ranges, what affects the final quote and how to compare itemised plumbing costs.", "trades", "commercial-research", "plumber cost Australia", { sourceIds: ["plumber-hourly", "plumber-callout"] }),
+  entry("/trades/plumber-cost", "How Much Does a Plumber Cost?", "Plumber Cost Australia 2026: Hourly Rates & Call-Out Fees", "Plumber hourly rates (A$80–A$200), call-out and emergency fees, plus 2026 prices for blocked drains, tap and toilet repairs and hot water systems.", "trades", "commercial-research", "plumber cost Australia", { updatedAt: "2026-12-16", sourceIds: ["yellowpages-plumbing-2026", "plumber-hourly", "plumber-callout"], aliases: ["plumber hourly rate australia", "plumbing prices", "plumber call out fee"] }),
   entry("/trades/electrician-cost", "How Much Does an Electrician Cost?", "Electrician Cost in Australia: Rates & Service Fees", "Sourced electrician hourly rate and service-fee ranges, the factors that change a quote, and how to compare electrical work.", "trades", "commercial-research", "electrician cost Australia", { sourceIds: ["electrician-hourly", "electrician-service-fee"] }),
-  entry("/trades/switchboard-upgrade-cost", "Switchboard Upgrade Cost", "Switchboard Upgrade Cost in Australia", "Sourced 2026 switchboard cost ranges by scope — hardware, installed replacement and rewiring — kept separate, plus the variables that move the price.", "trades", "commercial-research", "switchboard upgrade cost Australia", { sourceIds: ["switchboard-160a-hardware", "switchboard-250a-hardware", "switchboard-installed-12pole", "switchboard-rewiring-project"] }),
+  entry("/trades/switchboard-upgrade-cost", "Switchboard Upgrade Cost", "Switchboard Upgrade Cost Australia (2026 Prices)", "Switchboard upgrade cost in Australia: A$1,500–A$4,000 per the NSW Government, plus 2026 ranges by scope, signs you need one and safety switch rules.", "trades", "commercial-research", "switchboard upgrade cost Australia", { updatedAt: "2026-12-16", sourceIds: ["energy-nsw-switchboard-2026", "sa-gov-safety-switches-2023", "wa-gov-switchboard-fuses-2024", "switchboard-160a-hardware", "switchboard-250a-hardware", "switchboard-installed-12pole", "switchboard-rewiring-project"] }),
 
   // -- States hub (indexable) + jurisdiction pages (noindex until differentiated) --
   entry("/states", "Home Costs by State & Territory", "Home Costs by State & Territory Australia", "How home running, energy and renovation costs can differ across Australian states and territories — with links to national tools.", "states", "informational", "home costs by state Australia"),
@@ -220,7 +220,7 @@ function entry(
     intent,
     primaryKeyword,
     publishedAt: D,
-    updatedAt: D,
+    updatedAt: extra.updatedAt ?? D,
     sourceIds: extra.sourceIds ?? [],
     calculatorId: extra.calculatorId ?? null,
     index,

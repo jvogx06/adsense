@@ -494,10 +494,11 @@
       "tipo": "running-costs",
       "pagina": "src/content/programmatic/running-costs/electric-car-charger.json",
       "hub": "/running-costs",
-      "prioridad": 6,
+      "prioridad": 3,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "16/12: ya existe /calculators/ev-charging-cost: una página running-costs sería casi duplicada. Fuentes útiles para mejorar esa calculadora: Energex «Charging your EV at home» (10A 2,3 kW, 7 kW monofásico, 22 kW trifásico, ~10 kWh/día) y energy.vic.gov.au (act. 28/08/2024)."
     },
     {
       "slug": "rc-slow-cooker",
@@ -506,9 +507,10 @@
       "pagina": "src/content/programmatic/running-costs/slow-cooker.json",
       "hub": "/running-costs",
       "prioridad": 6,
-      "estado": "pendiente",
+      "estado": "sin_fuentes",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "16/12: CHOICE (2022) da solo $/año con uso ambiguo (8 h/día, bajo más caro que alto) y Ergon solo c/hora sin tarifa: no se pueden sacar vatios sin inventar. Siguiente: ficha de fabricante australiano con vatios por ajuste."
     },
     {
       "slug": "rc-rice-cooker",
@@ -519,7 +521,8 @@
       "prioridad": 5,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "16/12: Ergon «Appliance Running Costs» da solo c/hora sin tarifa ni fecha (no sirve para vatios). Buscar ficha de fabricante o guía oficial con vatios."
     },
     {
       "slug": "rc-coffee-machine",
@@ -530,7 +533,8 @@
       "prioridad": 6,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "16/12: Ergon «Appliance Running Costs» da solo c/hora sin tarifa ni fecha (no sirve para vatios). Buscar ficha de fabricante o guía oficial con vatios."
     },
     {
       "slug": "rc-hair-dryer",
@@ -539,9 +543,10 @@
       "pagina": "src/content/programmatic/running-costs/hair-dryer.json",
       "hub": "/running-costs",
       "prioridad": 5,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/hair-dryer",
+      "fecha": "2026-12-16"
     },
     {
       "slug": "rc-aquarium",
@@ -563,7 +568,8 @@
       "prioridad": 6,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "16/12: CHOICE y Canstar Blue solo cubren neveras de 300 L o más; falta fuente abierta con kWh/año de neveras pequeñas (probar registro E3/energyrating)."
     },
     {
       "slug": "rc-underfloor-heating",
@@ -697,8 +703,11 @@
       "tipo": "mejora",
       "hub": "/trades",
       "prioridad": 9,
-      "estado": "pendiente",
-      "origen": "Search Console 15/12/2026"
+      "estado": "publicado",
+      "origen": "Search Console 15/12/2026",
+      "fecha": "2026-12-16",
+      "url": "https://www.homecostaustralia.com/trades/switchboard-upgrade-cost",
+      "nota": "16/12: añadida fuente NSW Gov (A$1.500-4.000, act. 03/12/2026), señales para cambiarlo, safety switches (SA Gov), fusibles (WA Gov); título y descripción nuevos."
     },
     {
       "slug": "plumber-cost-mejora",
@@ -706,8 +715,11 @@
       "tipo": "mejora",
       "hub": "/trades",
       "prioridad": 8,
-      "estado": "pendiente",
-      "origen": "Search Console 15/12/2026"
+      "estado": "publicado",
+      "origen": "Search Console 15/12/2026",
+      "fecha": "2026-12-16",
+      "url": "https://www.homecostaustralia.com/trades/plumber-cost",
+      "nota": "16/12: añadida Yellow Pages (abr 2026): tarifas de urgencia y precios por trabajo; título con «hourly rates & call-out fees»."
     }
   ],
   "lote_por_ejecucion": 5

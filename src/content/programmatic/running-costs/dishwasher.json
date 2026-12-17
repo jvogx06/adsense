@@ -1,0 +1,126 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "dishwasher",
+  "appliance": "Dishwasher",
+  "title": "How Much Does It Cost to Run a Dishwasher in Australia?",
+  "metaTitle": "Dishwasher Running Cost Calculator Australia",
+  "description": "Work out what your dishwasher costs per load, week and year from its energy per cycle (about 0.4-0.8 kWh by size and stars) and your electricity rate.",
+  "primaryKeyword": "dishwasher running cost Australia",
+  "aliases": [
+    "how much does it cost to run a dishwasher",
+    "dishwasher cost per load",
+    "dishwasher electricity usage per cycle"
+  ],
+  "answer": "A dishwasher is measured per load, not per hour. Canstar Blue's analysis of the government E3 registration database puts the electricity for one normal load at about 12c for a small 3.5-4.5 star model up to about 27c for a large 1-3 star model at 32c/kWh, which works out to roughly 0.4-0.8 kWh per cycle. Multiply your model's kWh per cycle by your loads per week and your own rate, or use the calculator below.",
+  "cyclePresets": [
+    {
+      "label": "6-9 place settings, 3.5-4.5 stars",
+      "kWhPerCycle": 0.37,
+      "cyclesPerWeek": 7,
+      "sourceId": "canstar-blue-dishwasher-cost",
+      "note": "Canstar Blue: 11.9c per normal load at 32.0c/kWh, so 11.9 ÷ 32 = 0.37 kWh. 7 loads a week is Canstar's and the energy label's assumption."
+    },
+    {
+      "label": "10-12 place settings, 3.5-4.5 stars",
+      "kWhPerCycle": 0.53,
+      "cyclesPerWeek": 7,
+      "sourceId": "canstar-blue-dishwasher-cost",
+      "note": "Canstar Blue: 16.8c per normal load at 32.0c/kWh, so 16.8 ÷ 32 = 0.53 kWh. Same size at 1-3 stars: 23.2c (0.73 kWh)."
+    },
+    {
+      "label": "10-12 place settings, 1-3 stars",
+      "kWhPerCycle": 0.73,
+      "cyclesPerWeek": 7,
+      "sourceId": "canstar-blue-dishwasher-cost",
+      "note": "Canstar Blue: 23.2c per normal load at 32.0c/kWh, so 23.2 ÷ 32 = 0.73 kWh."
+    },
+    {
+      "label": "13-16 place settings, 3.5-4.5 stars",
+      "kWhPerCycle": 0.67,
+      "cyclesPerWeek": 7,
+      "sourceId": "canstar-blue-dishwasher-cost",
+      "note": "Canstar Blue: 21.5c per normal load at 32.0c/kWh, so 21.5 ÷ 32 = 0.67 kWh. Same size at 1-3 stars: 26.8c (0.84 kWh)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Reading the kWh figure on a dishwasher energy label",
+      "paragraphs": [
+        "The Energy Rating Label shows a yearly kWh figure, not a per-load one. The government's Energy Rating site says that figure assumes the dishwasher is used 7 times a week, so dividing the label's kWh per year by about 364 gives an approximate kWh per load you can enter in the calculator.",
+        "Most star ratings are based on the dishwasher's eco program, CHOICE notes, while its own testing uses the default, normal or auto program. Expect a normal or intensive program to use more than the label suggests."
+      ],
+      "bullets": [
+        "Label kWh per year ÷ 364 ≈ kWh per load (7 loads a week).",
+        "Compare models of the same size: more stars means fewer kWh for the same job."
+      ]
+    },
+    {
+      "heading": "Size and stars change the cost more than brand",
+      "paragraphs": [
+        "In Canstar Blue's figures a 10-12 place-setting machine with 3.5-4.5 stars uses about 0.53 kWh a load against about 0.73 kWh for a 1-3 star model of the same size, about 27% less electricity every cycle.",
+        "A bigger machine only saves money if you fill it: running a 13-16 place-setting dishwasher half empty costs more per plate than a smaller one run full."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Run it only when it is full, so each kWh washes more dishes.",
+    "Use the eco program for everyday loads.",
+    "Skip the heated dry and open the door at the end to let dishes air-dry.",
+    "On a time-of-use plan, use the delay timer to run it in the off-peak or solar window."
+  ],
+  "related": [
+    {
+      "label": "Washing machine running cost",
+      "href": "/running-costs/washing-machine"
+    },
+    {
+      "label": "Electric hot water system running cost",
+      "href": "/running-costs/electric-hot-water-system"
+    },
+    {
+      "label": "Kettle running cost",
+      "href": "/running-costs/kettle"
+    }
+  ],
+  "sources": [
+    {
+      "id": "canstar-blue-dishwasher-cost",
+      "title": "How much does it cost to run a dishwasher?",
+      "organisation": "Canstar Blue",
+      "url": "https://www.canstarblue.com.au/?p=73209",
+      "sourceType": "publisher",
+      "updatedAt": "2024-09-12",
+      "checkedAt": "2026-12-17",
+      "notes": "Electricity cost per normal load by size and star rating from the Commonwealth E3 Program registration database, at an average 32.0c/kWh and 7 uses a week (source line dated 12/09/2024). We convert cents per load to kWh by dividing by 32."
+    },
+    {
+      "id": "energyrating-dishwashers",
+      "title": "Dishwashers",
+      "organisation": "Energy Rating (Australian Government)",
+      "url": "https://www.energyrating.gov.au/consumer-information/products/dishwashers",
+      "sourceType": "government",
+      "checkedAt": "2026-12-17",
+      "notes": "States the label's energy figure assumes the dishwasher is used 7 times a week."
+    },
+    {
+      "id": "choice-efficient-dishwasher",
+      "title": "The most energy-efficient dishwashers",
+      "organisation": "CHOICE",
+      "url": "https://www.choice.com.au/home-and-living/kitchen/dishwashers/articles/how-to-choose-an-efficient-dishwasher",
+      "sourceType": "publisher",
+      "updatedAt": "2026-06-03",
+      "checkedAt": "2026-12-17",
+      "notes": "Most star ratings are based on the eco mode; CHOICE tests on the default, normal or auto mode. Per-model results are for members; we use only the methodology statements."
+    }
+  ],
+  "sourceIds": [
+    "canstar-blue-dishwasher-cost",
+    "energyrating-dishwashers",
+    "choice-efficient-dishwasher"
+  ]
+}

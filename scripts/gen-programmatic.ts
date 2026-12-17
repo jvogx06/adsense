@@ -35,7 +35,7 @@ for (const family of Object.keys(FAMILIES)) {
     if (`${p.slug}.json` !== file) errors.push(`${family}/${file}: slug "${p.slug}" must match file name`);
     const declared = new Set(p.sources.map((s) => s.id));
     if (p.family === "running-costs") {
-      for (const pr of p.presets) {
+      for (const pr of [...p.presets, ...p.cyclePresets]) {
         if (!p.sourceIds.includes(pr.sourceId)) errors.push(`${file}: preset source "${pr.sourceId}" missing from sourceIds`);
       }
     }

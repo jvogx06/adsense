@@ -5,6 +5,7 @@ import { DataTable } from "@/components/content/DataTable";
 import { Checklist } from "@/components/content/callouts";
 import { SourceBadge } from "@/components/content/sources";
 import { RunningCostCalculator } from "@/components/calculator/tools/RunningCostCalculator";
+import { CycleCostCalculator } from "@/components/calculator/tools/CycleCostCalculator";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { formatNumber } from "@/lib/format";
 import { programmaticPages } from "@/content/programmatic/generated";
@@ -43,6 +44,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const p = find(slug);
   if (!p) notFound();
   const href = pageHref(p);
+  const perCycle = p.cyclePresets.length > 0;
 
   return (
     <ArticleLayout
@@ -55,43 +57,74 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       related={[...p.related, { label: "All appliance running costs", href: "/running-costs" }]}
       toc={[
         { id: "calculator", label: "Calculator" },
-        { id: "power-figures", label: "Power figures and sources" },
+        { id: "power-figures", label: p.cyclePresets.length > 0 ? "Energy per cycle and sources" : "Power figures and sources" },
         ...p.sections.map((s) => ({ id: headingId(s.heading), label: s.heading })),
       ]}
     >
       <h2 id="calculator">{p.appliance} running cost calculator</h2>
       <div className="my-6">
-        <RunningCostCalculator
-          calcId={`running-cost-${p.slug}`}
-          appliance={p.appliance}
-          presets={p.presets.map(({ label, watts, hoursPerDay, daysPerWeek }) => ({ label, watts, hoursPerDay, daysPerWeek }))}
-        />
+        {perCycle ? (
+          <CycleCostCalculator
+            calcId={`running-cost-${p.slug}`}
+            presets={p.cyclePresets.map(({ label, kWhPerCycle, cyclesPerWeek }) => ({ label, kWhPerCycle, cyclesPerWeek }))}
+          />
+        ) : (
+          <RunningCostCalculator
+            calcId={`running-cost-${p.slug}`}
+            appliance={p.appliance}
+            presets={p.presets.map(({ label, watts, hoursPerDay, daysPerWeek }) => ({ label, watts, hoursPerDay, daysPerWeek }))}
+          />
+        )}
       </div>
 
-      <h2 id="power-figures">Power figures and sources</h2>
-      <DataTable
-        caption={`${p.appliance}: power draw used by the calculator`}
-        columns={[
-          { key: "type", header: "Type" },
-          { key: "watts", header: "Power (W)", numeric: true },
-          { key: "kwh", header: "kWh per hour", numeric: true },
-          { key: "hours", header: "Example hours/day", numeric: true },
-          { key: "source", header: "Source" },
-        ]}
-        rows={p.presets.map((pr) => ({
-          type: (
-            <>
-              <strong>{pr.label}</strong>
-              <br />
-              <span className="text-xs text-muted">{pr.note}</span>
-            </>
-          ),
-          watts: formatNumber(pr.watts, 0),
-          kwh: formatNumber(pr.watts / 1000, 2),
-          hours: formatNumber(pr.hoursPerDay, 1),
-          source: <SourceBadge sourceId={pr.sourceId} />,
-        }))}
-      />
+      <h2 id="power-figures">{perCycle ? "Energy per cycle and sources" : "Power figures and sources"}</h2>
+      {perCycle ? (
+        <DataTable
+          caption={`${p.appliance}: energy per cycle used by the calculator`}
+          columns={[
+            { key: "type", header: "Type" },
+            { key: "kwh", header: "kWh per cycle", numeric: true },
+            { key: "cycles", header: "Example cycles/week", numeric: true },
+            { key: "source", header: "Source" },
+          ]}
+          rows={p.cyclePresets.map((pr) => ({
+            type: (
+              <>
+                <strong>{pr.label}</strong>
+                <br />
+                <span className="text-xs text-muted">{pr.note}</span>
+              </>
+            ),
+            kwh: formatNumber(pr.kWhPerCycle, 2),
+            cycles: formatNumber(pr.cyclesPerWeek, 0),
+            source: <SourceBadge sourceId={pr.sourceId} />,
+          }))}
+        />
+      ) : (
+        <DataTable
+          caption={`${p.appliance}: power draw used by the calculator`}
+          columns={[
+            { key: "type", header: "Type" },
+            { key: "watts", header: "Power (W)", numeric: true },
+            { key: "kwh", header: "kWh per hour", numeric: true },
+            { key: "hours", header: "Example hours/day", numeric: true },
+            { key: "source", header: "Source" },
+          ]}
+          rows={p.presets.map((pr) => ({
+            type: (
+              <>
+                <strong>{pr.label}</strong>
+                <br />
+                <span className="text-xs text-muted">{pr.note}</span>
+              </>
+            ),
+            watts: formatNumber(pr.watts, 0),
+            kwh: formatNumber(pr.watts / 1000, 2),
+            hours: formatNumber(pr.hoursPerDay, 1),
+            source: <SourceBadge sourceId={pr.sourceId} />,
+          }))}
+        />
+      )}
 
       {p.sections.map((s) => (
         <section key={s.heading}>

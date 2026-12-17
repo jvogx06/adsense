@@ -64,16 +64,44 @@ export const usagePresetSchema = z.object({
   note: z.string().min(1).max(240),
 });
 
+/**
+ * Per-cycle profile for appliances that sources measure per load (dishwasher,
+ * washing machine, clothes dryer): energy per cycle, never invented watts × hours.
+ */
+export const cyclePresetSchema = z.object({
+  label: z.string().min(1).max(60),
+  kWhPerCycle: z.number().positive().max(20),
+  /** Example only (the user edits it); copy the source's own assumption when it has one. */
+  cyclesPerWeek: z.number().min(0).max(21),
+  sourceId: z.string().min(1),
+  /** What exactly the source says and how kWh per cycle was derived from it. */
+  note: z.string().min(1).max(240),
+});
+export type CyclePreset = z.infer<typeof cyclePresetSchema>;
+
 /** Family 1: "How much does it cost to run a <appliance> in Australia?" */
 export const runningCostPageSchema = pageBase.extend({
   family: z.literal("running-costs"),
   /** Singular appliance name, e.g. "Electric heater". */
   appliance: z.string().min(2).max(60),
-  presets: z.array(usagePresetSchema).min(1).max(8),
+  /** Power-based presets (watts × hours). Exactly one of presets / cyclePresets is filled. */
+  presets: z.array(usagePresetSchema).max(8).default([]),
+  /** Per-cycle presets (kWh per load × loads per week). */
+  cyclePresets: z.array(cyclePresetSchema).max(8).default([]),
 });
 export type RunningCostPage = z.infer<typeof runningCostPageSchema>;
 
-export const programmaticPageSchema = z.discriminatedUnion("family", [runningCostPageSchema]);
+export const programmaticPageSchema = z
+  .discriminatedUnion("family", [runningCostPageSchema])
+  .superRefine((p, ctx) => {
+    if (p.family === "running-costs" && (p.presets.length > 0) === (p.cyclePresets.length > 0)) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["presets"],
+        message: "fill exactly one of presets (watts) or cyclePresets (kWh per cycle)",
+      });
+    }
+  });
 export type ProgrammaticPage = z.infer<typeof programmaticPageSchema>;
 
 /** Families and their URL prefix / hub. */

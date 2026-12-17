@@ -1,0 +1,127 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "washing-machine",
+  "appliance": "Washing machine",
+  "title": "How Much Does It Cost to Run a Washing Machine in Australia?",
+  "metaTitle": "Washing Machine Running Cost Calculator Australia",
+  "description": "See what a washing machine costs per load and per year from its energy per warm wash (about 0.6-1.5 kWh by star rating) and your own electricity rate.",
+  "primaryKeyword": "washing machine running cost Australia",
+  "aliases": [
+    "how much does it cost to run a washing machine",
+    "washing machine cost per load",
+    "cold wash vs warm wash cost"
+  ],
+  "answer": "Whether you wash warm or cold makes the biggest difference to what a washing machine costs. Canstar Blue's analysis of the government E3 registration database puts a 5-10 kg machine doing 3 warm washes a week at about 94 kWh a year for a 5-5.5 star model up to 237 kWh for a 1-2 star model, roughly 0.6-1.5 kWh per warm load. A cold wash uses far less: the SA Government's table puts cold cycles at 6-14c against 20-37c for warm ones.",
+  "cyclePresets": [
+    {
+      "label": "Warm wash, 5-5.5 stars",
+      "kWhPerCycle": 0.6,
+      "cyclesPerWeek": 3,
+      "sourceId": "canstar-blue-washing-machine-cost",
+      "note": "Canstar Blue: 94 kWh a year at 3 warm washes a week (156 loads), so 94 ÷ 156 = 0.60 kWh per load (5-10 kg machines)."
+    },
+    {
+      "label": "Warm wash, 4-4.5 stars",
+      "kWhPerCycle": 0.8,
+      "cyclesPerWeek": 3,
+      "sourceId": "canstar-blue-washing-machine-cost",
+      "note": "Canstar Blue: 125 kWh a year at 3 warm washes a week, so 125 ÷ 156 = 0.80 kWh per load."
+    },
+    {
+      "label": "Warm wash, 2.5-3.5 stars",
+      "kWhPerCycle": 1.21,
+      "cyclesPerWeek": 3,
+      "sourceId": "canstar-blue-washing-machine-cost",
+      "note": "Canstar Blue: 189 kWh a year at 3 warm washes a week, so 189 ÷ 156 = 1.21 kWh per load."
+    },
+    {
+      "label": "Warm wash, 1-2 stars",
+      "kWhPerCycle": 1.52,
+      "cyclesPerWeek": 3,
+      "sourceId": "canstar-blue-washing-machine-cost",
+      "note": "Canstar Blue: 237 kWh a year at 3 warm washes a week, so 237 ÷ 156 = 1.52 kWh per load."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cold wash vs warm wash",
+      "paragraphs": [
+        "The SA Government's cost table for a machine connected to the cold tap only shows how much of the bill is water heating: a cold cycle costs 6-14c while a warm cycle costs 20-37c, depending on size and type. Those costs are based on AGL and Origin Energy standing contracts (page updated December 2023), so use them to compare, not as today's price.",
+        "In that table, top loaders are the cheapest on a cold wash (about 6c a cycle) but among the dearest on a warm wash (31-37c), while front loaders sit closer together (11-14c cold, 20-27c warm)."
+      ],
+      "bullets": [
+        "Presets above are for warm washes; for cold washes, enter a smaller kWh figure from your model's label or manual.",
+        "Machines that heat their own water use the most electricity on hot and sanitise programs."
+      ]
+    },
+    {
+      "heading": "Front loader or top loader?",
+      "paragraphs": [
+        "Canstar Blue says front loaders use around half the water and electricity of top loaders, and NSW Climate and Energy Action says an efficient front loader can cut water use by up to 70% compared with a standard top loader and save $40-$300 a year on energy bills.",
+        "NSW suggests choosing a model with at least 3.5 stars on the Energy Rating Label."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Wash in cold water whenever the load allows.",
+    "Wait for a full load rather than running small ones.",
+    "Use a high spin speed so clothes need less time in a dryer.",
+    "Run it in your plan's off-peak or solar hours if you have a time-of-use tariff."
+  ],
+  "related": [
+    {
+      "label": "Clothes dryer running cost",
+      "href": "/running-costs/clothes-dryer"
+    },
+    {
+      "label": "Dishwasher running cost",
+      "href": "/running-costs/dishwasher"
+    },
+    {
+      "label": "Electric hot water system running cost",
+      "href": "/running-costs/electric-hot-water-system"
+    }
+  ],
+  "sources": [
+    {
+      "id": "canstar-blue-washing-machine-cost",
+      "title": "How much does it cost to run a washing machine?",
+      "organisation": "Canstar Blue",
+      "url": "https://www.canstarblue.com.au/?p=73671",
+      "sourceType": "publisher",
+      "updatedAt": "2023-08-15",
+      "checkedAt": "2026-12-17",
+      "notes": "Annual kWh and cost by star rating for 5-10 kg machines from the Commonwealth E3 Program registration database, at 33.2c/kWh and 3 warm washes a week (data dated 15/08/2023). Says front loaders use around half the water and electricity. We divide annual kWh by 156 loads."
+    },
+    {
+      "id": "sa-gov-washers-dryers-2023",
+      "title": "Clothes washers and dryers",
+      "organisation": "Government of South Australia",
+      "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/using-and-buying-appliances/clothes-washers-and-dryers",
+      "sourceType": "government",
+      "updatedAt": "2023-12-14",
+      "checkedAt": "2026-12-17",
+      "notes": "Cost per cycle for washers (cold and warm, cold-tap connection) and dryers (6-star condenser vs 1.5-star vented) by size, based on AGL and Origin Energy standing retail contracts; tariff not stated."
+    },
+    {
+      "id": "nsw-washing-machines-2026",
+      "title": "Energy efficient washing machines",
+      "organisation": "NSW Climate and Energy Action",
+      "url": "https://www.energy.nsw.gov.au/households/upgrades/washing-machines",
+      "sourceType": "government",
+      "updatedAt": "2026-07-01",
+      "checkedAt": "2026-12-17",
+      "notes": "Efficient front loader: save $40-$300 a year on energy bills and cut water use by up to 70% vs a standard top loader; heat pump dryer: save $70-$170 a year; choose at least 3.5 stars."
+    }
+  ],
+  "sourceIds": [
+    "canstar-blue-washing-machine-cost",
+    "sa-gov-washers-dryers-2023",
+    "nsw-washing-machines-2026"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "family": "running-costs",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "status": "published-index",
+  "noindexReason": null,
+  "slug": "clothes-dryer",
+  "appliance": "Clothes dryer",
+  "title": "How Much Does It Cost to Run a Clothes Dryer in Australia?",
+  "metaTitle": "Clothes Dryer Running Cost Calculator Australia",
+  "description": "Find out what each dryer load costs: vented dryers use about 6 kWh a load, efficient condenser models about 2.6 kWh. Enter your loads and electricity rate.",
+  "primaryKeyword": "clothes dryer running cost Australia",
+  "aliases": [
+    "how much does it cost to run a dryer",
+    "dryer cost per load",
+    "heat pump dryer vs vented dryer running cost"
+  ],
+  "answer": "A clothes dryer is one of the most expensive appliances to run per use. Canstar Blue's analysis of the government E3 registration database puts a 5-10 kg vented dryer at about 6.1 kWh per load and a 5-10 star condenser model at about 2.6 kWh, or roughly $2.01 and $0.87 a load at 33c/kWh. Multiply your dryer's kWh per load by your loads per week and your own rate, or use the calculator below.",
+  "cyclePresets": [
+    {
+      "label": "Condenser, 5-10 stars",
+      "kWhPerCycle": 2.63,
+      "cyclesPerWeek": 2,
+      "sourceId": "canstar-blue-clothes-dryer-cost",
+      "note": "Canstar Blue (E3 database, 5-10 kg): 2.63 kWh per load, $0.87 at 33.0c/kWh. 2 loads a week is only an example: enter your own."
+    },
+    {
+      "label": "Condenser, 1-4 stars",
+      "kWhPerCycle": 5.1,
+      "cyclesPerWeek": 2,
+      "sourceId": "canstar-blue-clothes-dryer-cost",
+      "note": "Canstar Blue (E3 database, 5-10 kg): 5.10 kWh per load, $1.68 at 33.0c/kWh."
+    },
+    {
+      "label": "Vented",
+      "kWhPerCycle": 6.1,
+      "cyclesPerWeek": 2,
+      "sourceId": "canstar-blue-clothes-dryer-cost",
+      "note": "Canstar Blue (E3 database, 5-10 kg): 6.10 kWh per load, $2.01 at 33.0c/kWh (vented dryers in its table are 1-4 stars)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Vented, condenser or heat pump?",
+      "paragraphs": [
+        "Vented dryers blow hot, damp air out of the machine and are the cheapest to buy but the dearest to run. Condenser dryers recover the moisture into a tank or drain, and heat pump dryers, which Canstar Blue calls some of the most efficient dryers on the market, reuse the heat instead of making it new each time.",
+        "NSW Climate and Energy Action says switching to a heat pump dryer can save $70-$170 a year on energy bills. Heat pump models are not listed separately in the figures above, so if you have one, take the kWh per year from its energy label and enter your own figure."
+      ],
+      "bullets": [
+        "Vented: about 6.1 kWh a load (Canstar Blue).",
+        "Efficient condenser (5-10 stars): about 2.6 kWh a load (Canstar Blue).",
+        "Heat pump: check the label; NSW estimates $70-$170 a year in savings."
+      ]
+    },
+    {
+      "heading": "Why cost per load beats cost per hour",
+      "paragraphs": [
+        "The SA Government says that because dryers use different drying times and loads, the cost per cycle is more useful than an hourly running cost. Its own table puts a 6-star condenser dryer at 40-59c a cycle against 92c-$1.17 for a 1.5-star vented dryer (standing-contract prices, December 2023).",
+        "The same dryer costs more with heavy cotton or a load that was not spun well, so a fast spin in the washing machine is one of the cheapest ways to cut drying costs."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Dry outside or on a clothes horse whenever the weather allows.",
+    "Spin clothes at the highest speed the fabric allows before drying.",
+    "Clean the lint filter every load; a clogged filter lengthens every cycle.",
+    "Use the sensor or auto-dry setting instead of a long timed cycle."
+  ],
+  "related": [
+    {
+      "label": "Washing machine running cost",
+      "href": "/running-costs/washing-machine"
+    },
+    {
+      "label": "Heated towel rail running cost",
+      "href": "/running-costs/heated-towel-rail"
+    },
+    {
+      "label": "Electricity usage calculator",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "canstar-blue-clothes-dryer-cost",
+      "title": "How much energy does a clothes dryer use?",
+      "organisation": "Canstar Blue",
+      "url": "https://www.canstarblue.com.au/appliances/how-much-energy-does-a-clothes-dryer-use",
+      "sourceType": "publisher",
+      "updatedAt": "2025-07-30",
+      "checkedAt": "2026-12-17",
+      "notes": "kWh and cost per load for 5-10 kg dryers from the Commonwealth E3 Program registration database at 33.0c/kWh: condenser 1-4 stars 5.10 kWh ($1.68), condenser 5-10 stars 2.63 kWh ($0.87), vented 6.10 kWh ($2.01). Source notes dated 30/07/2024 and 30/07/2025."
+    }
+  ],
+  "sourceIds": [
+    "canstar-blue-clothes-dryer-cost",
+    "sa-gov-washers-dryers-2023",
+    "nsw-washing-machines-2026"
+  ]
+}

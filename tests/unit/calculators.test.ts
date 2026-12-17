@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { airConditionerRunningCost } from "@/lib/calculators/air-conditioner";
 import { electricityUsage } from "@/lib/calculators/electricity-usage";
+import { cycleCost } from "@/lib/calculators/cycle-cost";
 import { evChargingCost } from "@/lib/calculators/ev-charging";
 import { poolRunningCost } from "@/lib/calculators/pool-running";
 import { solarSystemSize } from "@/lib/calculators/solar-system-size";
@@ -420,5 +421,22 @@ describe("loose number parsing (international decimal commas)", () => {
     expect(parseLooseNumber("1.234,56")).toBeCloseTo(1234.56, 6);
     expect(parseLooseNumber("2000")).toBe(2000);
     expect(Number.isNaN(parseLooseNumber("abc"))).toBe(true);
+  });
+});
+
+describe("cycleCost", () => {
+  it("multiplies kWh per cycle by cycles and the tariff", () => {
+    const r = cycleCost(1.5, 3, 30);
+    expect(r.costPerCycle).toBeCloseTo(0.45, 6);
+    expect(r.costPerWeek).toBeCloseTo(1.35, 6);
+    expect(r.kWhPerYear).toBeCloseTo(234, 6);
+    expect(r.costPerYear).toBeCloseTo(70.2, 6);
+    expect(r.costPerMonthEquivalent).toBeCloseTo(5.85, 6);
+  });
+
+  it("rejects bad inputs", () => {
+    expect(() => cycleCost(0, 3, 30)).toThrow();
+    expect(() => cycleCost(1, 22, 30)).toThrow();
+    expect(() => cycleCost(1, 3, -1)).toThrow();
   });
 });

@@ -111,9 +111,11 @@
       "tipo": "running-costs",
       "hub": "/calculators",
       "prioridad": 7,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
+      "nota": "17/12: cubierto por /running-costs/clothes-dryer (no crear otra calculadora: sería duplicado).",
+      "fecha": "2026-12-17",
+      "url": "https://www.homecostaustralia.com/running-costs/clothes-dryer"
     },
     {
       "slug": "flooring-installation-cost",
@@ -217,10 +219,11 @@
       "pagina": "src/content/programmatic/running-costs/clothes-dryer.json",
       "hub": "/running-costs",
       "prioridad": 9,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null,
-      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
+      "url": "https://www.homecostaustralia.com/running-costs/clothes-dryer",
+      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla. 17/12: publicado con el modo por ciclo nuevo (cyclePresets, kWh por carga).",
+      "fecha": "2026-12-17"
     },
     {
       "slug": "rc-fridge",
@@ -253,10 +256,11 @@
       "pagina": "src/content/programmatic/running-costs/dishwasher.json",
       "hub": "/running-costs",
       "prioridad": 8,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null,
-      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
+      "url": "https://www.homecostaustralia.com/running-costs/dishwasher",
+      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla. 17/12: publicado con el modo por ciclo nuevo (cyclePresets, kWh por carga).",
+      "fecha": "2026-12-17"
     },
     {
       "slug": "rc-washing-machine",
@@ -265,10 +269,11 @@
       "pagina": "src/content/programmatic/running-costs/washing-machine.json",
       "hub": "/running-costs",
       "prioridad": 8,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null,
-      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla."
+      "url": "https://www.homecostaustralia.com/running-costs/washing-machine",
+      "nota": "11/12: las fuentes dan coste o kWh POR CICLO (Sustainability Victoria, SA Gov, CHOICE), no vatios por hora; la calculadora por vatios no encaja sin inventar la duración del ciclo. Hace falta un preset por ciclo (kWhPerCycle) en schema.ts antes de publicarla. 17/12: publicado con el modo por ciclo nuevo (cyclePresets, kWh por carga).",
+      "fecha": "2026-12-17"
     },
     {
       "slug": "rc-electric-blanket",
@@ -720,6 +725,24 @@
       "fecha": "2026-12-16",
       "url": "https://www.homecostaustralia.com/trades/plumber-cost",
       "nota": "16/12: añadida Yellow Pages (abr 2026): tarifas de urgencia y precios por trabajo; título con «hourly rates & call-out fees»."
+    },
+    {
+      "slug": "electric-shower-installation-cost",
+      "tema": "Electric (instantaneous) shower / point-of-use hot water installation cost in Australia",
+      "tipo": "guia",
+      "hub": "/trades",
+      "prioridad": 6,
+      "estado": "pendiente",
+      "origen": "Search Console 17/12/2026 (3 impr., pos. 55 en la portada)"
+    },
+    {
+      "slug": "home-generator-installation-cost",
+      "tema": "Home backup generator installation cost in Australia (changeover switch, electrician)",
+      "tipo": "guia",
+      "hub": "/trades",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "origen": "Search Console 17/12/2026 (2 impr. en la portada)"
     }
   ],
   "lote_por_ejecucion": 5

@@ -112,6 +112,109 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "choice-air-fryer-vs-oven-2023",
         "note": "Derived from CHOICE's test: 43c at 32c/kWh ≈ 1.34 kWh over 50 minutes, including 15 minutes of preheating."
       }
+    ],
+    "cyclePresets": []
+  },
+  {
+    "slug": "clothes-dryer",
+    "title": "How Much Does It Cost to Run a Clothes Dryer in Australia?",
+    "metaTitle": "Clothes Dryer Running Cost Calculator Australia",
+    "description": "Find out what each dryer load costs: vented dryers use about 6 kWh a load, efficient condenser models about 2.6 kWh. Enter your loads and electricity rate.",
+    "primaryKeyword": "clothes dryer running cost Australia",
+    "aliases": [
+      "how much does it cost to run a dryer",
+      "dryer cost per load",
+      "heat pump dryer vs vented dryer running cost"
+    ],
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A clothes dryer is one of the most expensive appliances to run per use. Canstar Blue's analysis of the government E3 registration database puts a 5-10 kg vented dryer at about 6.1 kWh per load and a 5-10 star condenser model at about 2.6 kWh, or roughly $2.01 and $0.87 a load at 33c/kWh. Multiply your dryer's kWh per load by your loads per week and your own rate, or use the calculator below.",
+    "sections": [
+      {
+        "heading": "Vented, condenser or heat pump?",
+        "paragraphs": [
+          "Vented dryers blow hot, damp air out of the machine and are the cheapest to buy but the dearest to run. Condenser dryers recover the moisture into a tank or drain, and heat pump dryers, which Canstar Blue calls some of the most efficient dryers on the market, reuse the heat instead of making it new each time.",
+          "NSW Climate and Energy Action says switching to a heat pump dryer can save $70-$170 a year on energy bills. Heat pump models are not listed separately in the figures above, so if you have one, take the kWh per year from its energy label and enter your own figure."
+        ],
+        "bullets": [
+          "Vented: about 6.1 kWh a load (Canstar Blue).",
+          "Efficient condenser (5-10 stars): about 2.6 kWh a load (Canstar Blue).",
+          "Heat pump: check the label; NSW estimates $70-$170 a year in savings."
+        ]
+      },
+      {
+        "heading": "Why cost per load beats cost per hour",
+        "paragraphs": [
+          "The SA Government says that because dryers use different drying times and loads, the cost per cycle is more useful than an hourly running cost. Its own table puts a 6-star condenser dryer at 40-59c a cycle against 92c-$1.17 for a 1.5-star vented dryer (standing-contract prices, December 2023).",
+          "The same dryer costs more with heavy cotton or a load that was not spun well, so a fast spin in the washing machine is one of the cheapest ways to cut drying costs."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Dry outside or on a clothes horse whenever the weather allows.",
+      "Spin clothes at the highest speed the fabric allows before drying.",
+      "Clean the lint filter every load; a clogged filter lengthens every cycle.",
+      "Use the sensor or auto-dry setting instead of a long timed cycle."
+    ],
+    "related": [
+      {
+        "label": "Washing machine running cost",
+        "href": "/running-costs/washing-machine"
+      },
+      {
+        "label": "Heated towel rail running cost",
+        "href": "/running-costs/heated-towel-rail"
+      },
+      {
+        "label": "Electricity usage calculator",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "canstar-blue-clothes-dryer-cost",
+        "title": "How much energy does a clothes dryer use?",
+        "organisation": "Canstar Blue",
+        "url": "https://www.canstarblue.com.au/appliances/how-much-energy-does-a-clothes-dryer-use",
+        "sourceType": "publisher",
+        "updatedAt": "2025-07-30",
+        "checkedAt": "2026-12-17",
+        "notes": "kWh and cost per load for 5-10 kg dryers from the Commonwealth E3 Program registration database at 33.0c/kWh: condenser 1-4 stars 5.10 kWh ($1.68), condenser 5-10 stars 2.63 kWh ($0.87), vented 6.10 kWh ($2.01). Source notes dated 30/07/2024 and 30/07/2025."
+      }
+    ],
+    "sourceIds": [
+      "canstar-blue-clothes-dryer-cost",
+      "sa-gov-washers-dryers-2023",
+      "nsw-washing-machines-2026"
+    ],
+    "family": "running-costs",
+    "appliance": "Clothes dryer",
+    "presets": [],
+    "cyclePresets": [
+      {
+        "label": "Condenser, 5-10 stars",
+        "kWhPerCycle": 2.63,
+        "cyclesPerWeek": 2,
+        "sourceId": "canstar-blue-clothes-dryer-cost",
+        "note": "Canstar Blue (E3 database, 5-10 kg): 2.63 kWh per load, $0.87 at 33.0c/kWh. 2 loads a week is only an example: enter your own."
+      },
+      {
+        "label": "Condenser, 1-4 stars",
+        "kWhPerCycle": 5.1,
+        "cyclesPerWeek": 2,
+        "sourceId": "canstar-blue-clothes-dryer-cost",
+        "note": "Canstar Blue (E3 database, 5-10 kg): 5.10 kWh per load, $1.68 at 33.0c/kWh."
+      },
+      {
+        "label": "Vented",
+        "kWhPerCycle": 6.1,
+        "cyclesPerWeek": 2,
+        "sourceId": "canstar-blue-clothes-dryer-cost",
+        "note": "Canstar Blue (E3 database, 5-10 kg): 6.10 kWh per load, $2.01 at 33.0c/kWh (vented dryers in its table are 1-4 stars)."
+      }
     ]
   },
   {
@@ -212,6 +315,134 @@ export const programmaticPages: ProgrammaticPage[] = [
         "daysPerWeek": 5,
         "sourceId": "sa-gov-other-appliances-2023",
         "note": "Upper end of the SA Government's 17-163 W desktop range. Gaming PCs with a powerful graphics card can draw more under load: check the power supply rating or measure with a plug-in meter."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
+    "slug": "dishwasher",
+    "title": "How Much Does It Cost to Run a Dishwasher in Australia?",
+    "metaTitle": "Dishwasher Running Cost Calculator Australia",
+    "description": "Work out what your dishwasher costs per load, week and year from its energy per cycle (about 0.4-0.8 kWh by size and stars) and your electricity rate.",
+    "primaryKeyword": "dishwasher running cost Australia",
+    "aliases": [
+      "how much does it cost to run a dishwasher",
+      "dishwasher cost per load",
+      "dishwasher electricity usage per cycle"
+    ],
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A dishwasher is measured per load, not per hour. Canstar Blue's analysis of the government E3 registration database puts the electricity for one normal load at about 12c for a small 3.5-4.5 star model up to about 27c for a large 1-3 star model at 32c/kWh, which works out to roughly 0.4-0.8 kWh per cycle. Multiply your model's kWh per cycle by your loads per week and your own rate, or use the calculator below.",
+    "sections": [
+      {
+        "heading": "Reading the kWh figure on a dishwasher energy label",
+        "paragraphs": [
+          "The Energy Rating Label shows a yearly kWh figure, not a per-load one. The government's Energy Rating site says that figure assumes the dishwasher is used 7 times a week, so dividing the label's kWh per year by about 364 gives an approximate kWh per load you can enter in the calculator.",
+          "Most star ratings are based on the dishwasher's eco program, CHOICE notes, while its own testing uses the default, normal or auto program. Expect a normal or intensive program to use more than the label suggests."
+        ],
+        "bullets": [
+          "Label kWh per year ÷ 364 ≈ kWh per load (7 loads a week).",
+          "Compare models of the same size: more stars means fewer kWh for the same job."
+        ]
+      },
+      {
+        "heading": "Size and stars change the cost more than brand",
+        "paragraphs": [
+          "In Canstar Blue's figures a 10-12 place-setting machine with 3.5-4.5 stars uses about 0.53 kWh a load against about 0.73 kWh for a 1-3 star model of the same size, about 27% less electricity every cycle.",
+          "A bigger machine only saves money if you fill it: running a 13-16 place-setting dishwasher half empty costs more per plate than a smaller one run full."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Run it only when it is full, so each kWh washes more dishes.",
+      "Use the eco program for everyday loads.",
+      "Skip the heated dry and open the door at the end to let dishes air-dry.",
+      "On a time-of-use plan, use the delay timer to run it in the off-peak or solar window."
+    ],
+    "related": [
+      {
+        "label": "Washing machine running cost",
+        "href": "/running-costs/washing-machine"
+      },
+      {
+        "label": "Electric hot water system running cost",
+        "href": "/running-costs/electric-hot-water-system"
+      },
+      {
+        "label": "Kettle running cost",
+        "href": "/running-costs/kettle"
+      }
+    ],
+    "sources": [
+      {
+        "id": "canstar-blue-dishwasher-cost",
+        "title": "How much does it cost to run a dishwasher?",
+        "organisation": "Canstar Blue",
+        "url": "https://www.canstarblue.com.au/?p=73209",
+        "sourceType": "publisher",
+        "updatedAt": "2024-09-12",
+        "checkedAt": "2026-12-17",
+        "notes": "Electricity cost per normal load by size and star rating from the Commonwealth E3 Program registration database, at an average 32.0c/kWh and 7 uses a week (source line dated 12/09/2024). We convert cents per load to kWh by dividing by 32."
+      },
+      {
+        "id": "energyrating-dishwashers",
+        "title": "Dishwashers",
+        "organisation": "Energy Rating (Australian Government)",
+        "url": "https://www.energyrating.gov.au/consumer-information/products/dishwashers",
+        "sourceType": "government",
+        "checkedAt": "2026-12-17",
+        "notes": "States the label's energy figure assumes the dishwasher is used 7 times a week."
+      },
+      {
+        "id": "choice-efficient-dishwasher",
+        "title": "The most energy-efficient dishwashers",
+        "organisation": "CHOICE",
+        "url": "https://www.choice.com.au/home-and-living/kitchen/dishwashers/articles/how-to-choose-an-efficient-dishwasher",
+        "sourceType": "publisher",
+        "updatedAt": "2026-06-03",
+        "checkedAt": "2026-12-17",
+        "notes": "Most star ratings are based on the eco mode; CHOICE tests on the default, normal or auto mode. Per-model results are for members; we use only the methodology statements."
+      }
+    ],
+    "sourceIds": [
+      "canstar-blue-dishwasher-cost",
+      "energyrating-dishwashers",
+      "choice-efficient-dishwasher"
+    ],
+    "family": "running-costs",
+    "appliance": "Dishwasher",
+    "presets": [],
+    "cyclePresets": [
+      {
+        "label": "6-9 place settings, 3.5-4.5 stars",
+        "kWhPerCycle": 0.37,
+        "cyclesPerWeek": 7,
+        "sourceId": "canstar-blue-dishwasher-cost",
+        "note": "Canstar Blue: 11.9c per normal load at 32.0c/kWh, so 11.9 ÷ 32 = 0.37 kWh. 7 loads a week is Canstar's and the energy label's assumption."
+      },
+      {
+        "label": "10-12 place settings, 3.5-4.5 stars",
+        "kWhPerCycle": 0.53,
+        "cyclesPerWeek": 7,
+        "sourceId": "canstar-blue-dishwasher-cost",
+        "note": "Canstar Blue: 16.8c per normal load at 32.0c/kWh, so 16.8 ÷ 32 = 0.53 kWh. Same size at 1-3 stars: 23.2c (0.73 kWh)."
+      },
+      {
+        "label": "10-12 place settings, 1-3 stars",
+        "kWhPerCycle": 0.73,
+        "cyclesPerWeek": 7,
+        "sourceId": "canstar-blue-dishwasher-cost",
+        "note": "Canstar Blue: 23.2c per normal load at 32.0c/kWh, so 23.2 ÷ 32 = 0.73 kWh."
+      },
+      {
+        "label": "13-16 place settings, 3.5-4.5 stars",
+        "kWhPerCycle": 0.67,
+        "cyclesPerWeek": 7,
+        "sourceId": "canstar-blue-dishwasher-cost",
+        "note": "Canstar Blue: 21.5c per normal load at 32.0c/kWh, so 21.5 ÷ 32 = 0.67 kWh. Same size at 1-3 stars: 26.8c (0.84 kWh)."
       }
     ]
   },
@@ -320,7 +551,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "choice-electric-blankets-buying-guide-2025",
         "note": "Upper end of CHOICE's typical 100–150 W range; 30-minute pre-heat from Red Energy's guide."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "electric-cooktop",
@@ -409,7 +641,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sa-gov-kitchen-energy-2024",
         "note": "Upper end of the SA Government's 1200-2400 W per-element range. Some induction zones have a boost setting above this: check your cooktop's manual."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "electric-heater",
@@ -519,7 +752,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "choice-electric-heater-types-2026",
         "note": "Measured energy use of 1.62 kWh per hour (2400 W maximum heat output) in CHOICE testing."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "electric-hot-water-system",
@@ -638,7 +872,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sv-water-heating-running-costs-2025",
         "note": "Sustainability Victoria: $275/year at 29.2c/kWh peak, no solar PV, 20 STC heat pump, 150 L/day, about 942 kWh/year; shown as average draw over 24 h."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "fan",
@@ -771,7 +1006,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "reviewsorg-fan-running-costs-2025",
         "note": "Listed maximum wattage of a large pedestal air circulator (114.5 W), the highest in the comparison."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "freezer",
@@ -885,7 +1121,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sv-fridge-freezer-running-costs",
         "note": "Sustainability Victoria: 471 kWh/year for a 350 L upright freezer with a 1.5-star rating."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "fridge",
@@ -1029,7 +1266,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sv-fridge-freezer-running-costs",
         "note": "Sustainability Victoria: 631 kWh/year for a 700 L side-by-side fridge with a 2-star rating."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "game-console",
@@ -1163,7 +1401,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "playstation-ecodesign",
         "note": "Sony's rest mode figure with all features enabled for the CFI-21 and CFI-71 models (0.84 W with only the internet connection kept). 21 h assumes 3 h of play a day."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "hair-dryer",
@@ -1266,7 +1505,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "canstar-blue-hair-dryer-cost",
         "note": "Top of the 1900-2400 W range Canstar Blue gives for dryers on high. Canstar's yearly figures assume 10 minutes a day, 5 days a week, which this preset copies."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "heated-towel-rail",
@@ -1376,7 +1616,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "racv-heated-towel-rails-2025",
         "note": "RACV's worst-case example: a 200 W rail running all day, about $1.68 a day at 35c/kWh."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "kettle",
@@ -1477,7 +1718,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sa-gov-kitchen-energy-2024",
         "note": "Upper end of the SA Government's 1800-2400 W kettle range. A higher-wattage kettle boils faster, so it runs for fewer minutes for the same water."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "laptop",
@@ -1560,7 +1802,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sa-gov-other-appliances-2023",
         "note": "Upper end of the SA Government's 10-38 W laptop range. A laptop under heavy load, or charging a flat battery, can briefly draw up to its charger's rating, printed on the power brick."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "microwave",
@@ -1649,7 +1892,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sa-gov-kitchen-energy-2024",
         "note": "Upper end of the SA Government's 800-1500 W microwave range, typical of larger or combination models."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "oven",
@@ -1747,7 +1991,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "choice-air-fryer-vs-oven-2023",
         "note": "Derived from CHOICE's test: 31c at 32c/kWh ≈ 0.97 kWh over 36 minutes at 170°C, shown as about 1617 W over 0.6 h."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "toaster",
@@ -1830,7 +2075,8 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "sa-gov-kitchen-energy-2024",
         "note": "Upper end of the SA Government's 600-1000 W toaster range. Four-slice toasters and models with extra settings often sit at the higher end."
       }
-    ]
+    ],
+    "cyclePresets": []
   },
   {
     "slug": "tv",
@@ -1943,13 +2189,144 @@ export const programmaticPages: ProgrammaticPage[] = [
         "sourceId": "choice-home-entertainment-energy-2025",
         "note": "CHOICE: $351/year at 40c/kWh (about 878 kWh/year) with 10 h on and 14 h standby a day; shown as about 240 W over 10 h/day, standby included."
       }
+    ],
+    "cyclePresets": []
+  },
+  {
+    "slug": "washing-machine",
+    "title": "How Much Does It Cost to Run a Washing Machine in Australia?",
+    "metaTitle": "Washing Machine Running Cost Calculator Australia",
+    "description": "See what a washing machine costs per load and per year from its energy per warm wash (about 0.6-1.5 kWh by star rating) and your own electricity rate.",
+    "primaryKeyword": "washing machine running cost Australia",
+    "aliases": [
+      "how much does it cost to run a washing machine",
+      "washing machine cost per load",
+      "cold wash vs warm wash cost"
+    ],
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Whether you wash warm or cold makes the biggest difference to what a washing machine costs. Canstar Blue's analysis of the government E3 registration database puts a 5-10 kg machine doing 3 warm washes a week at about 94 kWh a year for a 5-5.5 star model up to 237 kWh for a 1-2 star model, roughly 0.6-1.5 kWh per warm load. A cold wash uses far less: the SA Government's table puts cold cycles at 6-14c against 20-37c for warm ones.",
+    "sections": [
+      {
+        "heading": "Cold wash vs warm wash",
+        "paragraphs": [
+          "The SA Government's cost table for a machine connected to the cold tap only shows how much of the bill is water heating: a cold cycle costs 6-14c while a warm cycle costs 20-37c, depending on size and type. Those costs are based on AGL and Origin Energy standing contracts (page updated December 2023), so use them to compare, not as today's price.",
+          "In that table, top loaders are the cheapest on a cold wash (about 6c a cycle) but among the dearest on a warm wash (31-37c), while front loaders sit closer together (11-14c cold, 20-27c warm)."
+        ],
+        "bullets": [
+          "Presets above are for warm washes; for cold washes, enter a smaller kWh figure from your model's label or manual.",
+          "Machines that heat their own water use the most electricity on hot and sanitise programs."
+        ]
+      },
+      {
+        "heading": "Front loader or top loader?",
+        "paragraphs": [
+          "Canstar Blue says front loaders use around half the water and electricity of top loaders, and NSW Climate and Energy Action says an efficient front loader can cut water use by up to 70% compared with a standard top loader and save $40-$300 a year on energy bills.",
+          "NSW suggests choosing a model with at least 3.5 stars on the Energy Rating Label."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Wash in cold water whenever the load allows.",
+      "Wait for a full load rather than running small ones.",
+      "Use a high spin speed so clothes need less time in a dryer.",
+      "Run it in your plan's off-peak or solar hours if you have a time-of-use tariff."
+    ],
+    "related": [
+      {
+        "label": "Clothes dryer running cost",
+        "href": "/running-costs/clothes-dryer"
+      },
+      {
+        "label": "Dishwasher running cost",
+        "href": "/running-costs/dishwasher"
+      },
+      {
+        "label": "Electric hot water system running cost",
+        "href": "/running-costs/electric-hot-water-system"
+      }
+    ],
+    "sources": [
+      {
+        "id": "canstar-blue-washing-machine-cost",
+        "title": "How much does it cost to run a washing machine?",
+        "organisation": "Canstar Blue",
+        "url": "https://www.canstarblue.com.au/?p=73671",
+        "sourceType": "publisher",
+        "updatedAt": "2023-08-15",
+        "checkedAt": "2026-12-17",
+        "notes": "Annual kWh and cost by star rating for 5-10 kg machines from the Commonwealth E3 Program registration database, at 33.2c/kWh and 3 warm washes a week (data dated 15/08/2023). Says front loaders use around half the water and electricity. We divide annual kWh by 156 loads."
+      },
+      {
+        "id": "sa-gov-washers-dryers-2023",
+        "title": "Clothes washers and dryers",
+        "organisation": "Government of South Australia",
+        "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/using-and-buying-appliances/clothes-washers-and-dryers",
+        "sourceType": "government",
+        "updatedAt": "2023-12-14",
+        "checkedAt": "2026-12-17",
+        "notes": "Cost per cycle for washers (cold and warm, cold-tap connection) and dryers (6-star condenser vs 1.5-star vented) by size, based on AGL and Origin Energy standing retail contracts; tariff not stated."
+      },
+      {
+        "id": "nsw-washing-machines-2026",
+        "title": "Energy efficient washing machines",
+        "organisation": "NSW Climate and Energy Action",
+        "url": "https://www.energy.nsw.gov.au/households/upgrades/washing-machines",
+        "sourceType": "government",
+        "updatedAt": "2026-07-01",
+        "checkedAt": "2026-12-17",
+        "notes": "Efficient front loader: save $40-$300 a year on energy bills and cut water use by up to 70% vs a standard top loader; heat pump dryer: save $70-$170 a year; choose at least 3.5 stars."
+      }
+    ],
+    "sourceIds": [
+      "canstar-blue-washing-machine-cost",
+      "sa-gov-washers-dryers-2023",
+      "nsw-washing-machines-2026"
+    ],
+    "family": "running-costs",
+    "appliance": "Washing machine",
+    "presets": [],
+    "cyclePresets": [
+      {
+        "label": "Warm wash, 5-5.5 stars",
+        "kWhPerCycle": 0.6,
+        "cyclesPerWeek": 3,
+        "sourceId": "canstar-blue-washing-machine-cost",
+        "note": "Canstar Blue: 94 kWh a year at 3 warm washes a week (156 loads), so 94 ÷ 156 = 0.60 kWh per load (5-10 kg machines)."
+      },
+      {
+        "label": "Warm wash, 4-4.5 stars",
+        "kWhPerCycle": 0.8,
+        "cyclesPerWeek": 3,
+        "sourceId": "canstar-blue-washing-machine-cost",
+        "note": "Canstar Blue: 125 kWh a year at 3 warm washes a week, so 125 ÷ 156 = 0.80 kWh per load."
+      },
+      {
+        "label": "Warm wash, 2.5-3.5 stars",
+        "kWhPerCycle": 1.21,
+        "cyclesPerWeek": 3,
+        "sourceId": "canstar-blue-washing-machine-cost",
+        "note": "Canstar Blue: 189 kWh a year at 3 warm washes a week, so 189 ÷ 156 = 1.21 kWh per load."
+      },
+      {
+        "label": "Warm wash, 1-2 stars",
+        "kWhPerCycle": 1.52,
+        "cyclesPerWeek": 3,
+        "sourceId": "canstar-blue-washing-machine-cost",
+        "note": "Canstar Blue: 237 kWh a year at 3 warm washes a week, so 237 ÷ 156 = 1.52 kWh per load."
+      }
     ]
   }
 ];
 
 export const programmaticHrefs: string[] = [
   "/running-costs/air-fryer",
+  "/running-costs/clothes-dryer",
   "/running-costs/desktop-computer",
+  "/running-costs/dishwasher",
   "/running-costs/electric-blanket",
   "/running-costs/electric-cooktop",
   "/running-costs/electric-heater",
@@ -1966,4 +2343,5 @@ export const programmaticHrefs: string[] = [
   "/running-costs/oven",
   "/running-costs/toaster",
   "/running-costs/tv",
+  "/running-costs/washing-machine",
 ];

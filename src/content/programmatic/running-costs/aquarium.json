@@ -1,0 +1,118 @@
+{
+  "family": "running-costs",
+  "slug": "aquarium",
+  "appliance": "Aquarium (heater, filter and lights)",
+  "title": "How Much Does It Cost to Run a Fish Tank in Australia?",
+  "metaTitle": "Aquarium & Fish Tank Running Cost Calculator Australia",
+  "description": "Estimate what a fish tank's heater, filter pump and lights cost to run per day and year by tank size, using published kWh figures and your electricity rate.",
+  "primaryKeyword": "aquarium running cost Australia",
+  "aliases": [
+    "how much does it cost to run a fish tank",
+    "fish tank electricity cost australia",
+    "aquarium heater running cost",
+    "aquarium power usage per year"
+  ],
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A tropical fish tank runs 24 hours a day, so small loads add up. Canstar Blue estimates a 70-litre aquarium uses about 164 kWh a year (about $54 at 32.8c/kWh) and a 200-litre tank about 480 kWh (about $157), with the heater running 4 hours a day, LED lights 12 hours and the filter pump around the clock. Large 450-900 litre tanks use roughly 960-1,850 kWh a year. Pick your tank size or enter your own equipment's wattage below.",
+  "presets": [
+    {
+      "label": "70 L tank",
+      "watts": 18.7,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-aquarium-cost",
+      "note": "Canstar Blue: 164 kWh a year for heater, filter pump and LED lights combined. 164 ÷ 8,760 h = an average of about 18.7 W over the day."
+    },
+    {
+      "label": "160 L tank",
+      "watts": 37.7,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-aquarium-cost",
+      "note": "Canstar Blue: 330 kWh a year. 330 ÷ 8,760 h = an average of about 37.7 W."
+    },
+    {
+      "label": "200 L tank",
+      "watts": 54.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-aquarium-cost",
+      "note": "Canstar Blue: 480 kWh a year. 480 ÷ 8,760 h = an average of about 54.8 W."
+    },
+    {
+      "label": "450 L tank",
+      "watts": 109.5,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-aquarium-cost",
+      "note": "Canstar Blue: 959 kWh a year. 959 ÷ 8,760 h = an average of about 109.5 W."
+    },
+    {
+      "label": "900 L tank",
+      "watts": 211,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-aquarium-cost",
+      "note": "Canstar Blue: 1,848 kWh a year. 1,848 ÷ 8,760 h = an average of about 211 W."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Where a fish tank's electricity goes",
+      "paragraphs": [
+        "Canstar Blue's estimates combine three pieces of equipment: a heater assumed to run 4 hours a day, LED lights on for 12 hours a day and a filter pump that runs non-stop, cycling the tank's volume about four times an hour. The presets above spread that yearly total over 24 hours, so the calculator shows the same annual figure at your own rate.",
+        "The heater is the part that changes most. In a warm room or in summer it may barely switch on; in a cold room in winter it can run far longer than 4 hours a day. A cold-water tank with no heater costs much less than a tropical one of the same size."
+      ],
+      "bullets": [
+        "Heater: thermostat-controlled, so its share depends on room temperature.",
+        "Filter pump: small, but runs every hour of the year.",
+        "Lights: LED units use far less than older fluorescent or halogen fittings."
+      ]
+    },
+    {
+      "heading": "Bigger tanks cost more per year, not per litre",
+      "paragraphs": [
+        "In Canstar Blue's figures, a 900-litre tank uses about 11 times the electricity of a 70-litre tank while holding nearly 13 times the water. If you want several fish, one well-equipped mid-size tank is usually cheaper to run than several small ones, each with its own heater, filter and lights."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Keep the tank away from windows, doors and air conditioner outlets so the heater works less.",
+    "Fit a lid or cover glass to cut heat loss and evaporation.",
+    "Put the lights on a timer rather than leaving them on all day.",
+    "Replace old fluorescent or halogen lighting with LED units made for aquariums."
+  ],
+  "related": [
+    {
+      "label": "Fridge running cost",
+      "href": "/running-costs/fridge"
+    },
+    {
+      "label": "Electric heater running cost",
+      "href": "/running-costs/electric-heater"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "canstar-blue-aquarium-cost",
+      "title": "Aquarium running costs by tank size",
+      "organisation": "Canstar Blue",
+      "url": "https://www.canstarblue.com.au/?p=77209",
+      "sourceType": "publisher",
+      "updatedAt": "2023-10-31",
+      "checkedAt": "2026-12-18",
+      "notes": "Annual kWh and cost by tank size (70 L 164 kWh, 160 L 330 kWh, 200 L 480 kWh, 450 L 959 kWh, 900 L 1,848 kWh) at an average 32.8c/kWh, assuming the heater runs 4 h/day, LED lights 12 h/day and the pump cycles the tank volume 4 times an hour (source line dated 31/10/2023). We convert kWh/year to an average draw (kWh ÷ 8,760 h)."
+    }
+  ],
+  "sourceIds": [
+    "canstar-blue-aquarium-cost"
+  ]
+}

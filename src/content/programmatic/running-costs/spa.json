@@ -1,0 +1,127 @@
+{
+  "family": "running-costs",
+  "slug": "spa",
+  "appliance": "Spa / hot tub",
+  "title": "How Much Does It Cost to Run a Spa or Hot Tub in Australia?",
+  "metaTitle": "Spa & Hot Tub Running Cost Calculator Australia",
+  "description": "Estimate what a spa or hot tub costs to run per day, month and year from its pump and heater wattage, the hours they run and your electricity rate.",
+  "primaryKeyword": "spa running cost Australia",
+  "aliases": [
+    "how much does it cost to run a spa",
+    "hot tub running cost australia",
+    "spa pool electricity cost per month",
+    "how much electricity does a spa use"
+  ],
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A spa's bill comes from two parts: the pump that filters and circulates the water and the heater that keeps it at 34-38°C. The SA Government puts a typical spa pump at about 900 W and a small electric spa heater at about 1 kW. Spa World, an Australian spa retailer, says running costs range from as little as 30-40 cents a day to $4-5 a day, depending on the spa, its insulation and cover, the season and how often it is used. Enter your own pump and heater wattage, hours and rate below.",
+  "presets": [
+    {
+      "label": "Spa pump (filtration)",
+      "watts": 900,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-pools-spas-2023",
+      "note": "SA Government: a typical spa pump is around 900 W. 4 hours of filtration a day is only an example: check your spa's filter cycle settings."
+    },
+    {
+      "label": "Small electric spa heater",
+      "watts": 1000,
+      "hoursPerDay": 3,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-pools-spas-2023",
+      "note": "SA Government: a small spa heater is typically 1 kW. Heaters cycle on and off; 3 hours a day is an example, and winter use is higher."
+    },
+    {
+      "label": "Pump and heater running together",
+      "watts": 1900,
+      "hoursPerDay": 2,
+      "daysPerWeek": 3.5,
+      "sourceId": "sa-gov-pools-spas-2023",
+      "note": "900 W pump plus 1 kW heater from the SA Government figures, for a 2-hour soak about 3-4 times a week (the usage Spa World assumes for its monthly estimates)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why winter can double the bill",
+      "paragraphs": [
+        "Most of a spa's electricity goes into keeping 1,000-2,000 litres of water at 34-38°C, the range the SA Government gives. The colder the air, the more heat the shell loses and the longer the heater runs.",
+        "Spa World's estimate for one of its premium spas used 3-4 times a week in a Melbourne-like climate is $30-50 a month in summer and $60-80 a month in winter, roughly double. It says better-insulated spas can cost 20-30% less than that and budget models 20-30% more."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Electric, gas or heat pump heating",
+      "paragraphs": [
+        "Gas spa heaters heat water fast but are expensive by the hour: the SA Government says a gas spa heater typically uses 100-425 megajoules per hour, a running cost of $4-17 an hour. That suits occasional use, not keeping water hot all week.",
+        "Electric resistance heaters are slower but cost cents an hour at the wattages above. If you keep the spa hot year-round, ask about a heat pump heater, which moves heat rather than making it and uses less electricity for the same warmth."
+      ],
+      "bullets": [
+        "Pump: runs every day for filtration, even when nobody uses the spa.",
+        "Heater: the biggest and most seasonal part of the cost.",
+        "Jets and blowers: add load only while you are in the spa."
+      ]
+    },
+    {
+      "heading": "What changes your spa's running cost",
+      "paragraphs": [
+        "Insulation and the cover matter most, because they decide how fast heat escapes. Spa World recommends full-foam insulation and a well-sealed cover, and says smart control systems can shave as much as 20% off heating costs."
+      ],
+      "bullets": [
+        "Water temperature: every degree you drop saves heating energy.",
+        "Cover fit: a cracked or waterlogged cover lets heat and water escape.",
+        "Tariff: on a time-of-use plan, set filtration and heating for off-peak or solar hours.",
+        "Location: an indoor or sheltered spa loses less heat than one exposed to wind."
+      ]
+    }
+  ],
+  "tips": [
+    "Keep the cover on whenever the spa is not in use.",
+    "Lower the set temperature, or use holiday mode, when you will not use the spa for a while.",
+    "Schedule filtration and heating for off-peak or daytime solar hours.",
+    "Replace a waterlogged or broken cover: it no longer insulates."
+  ],
+  "related": [
+    {
+      "label": "Pool running cost calculator",
+      "href": "/calculators/pool-running-cost"
+    },
+    {
+      "label": "Electric hot water system running cost",
+      "href": "/running-costs/electric-hot-water-system"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sa-gov-pools-spas-2023",
+      "title": "Swimming pools and spas",
+      "organisation": "Government of South Australia",
+      "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/swimming-pools-and-spas",
+      "sourceType": "government",
+      "updatedAt": "2023-11-23",
+      "checkedAt": "2026-12-18",
+      "notes": "Typical spa pump around 900 W (about $0.32/h) and small spa heater about 1 kW (about $0.35/h) on AGL and Origin standing offers; gas spa heaters 100-425 MJ/h ($4-17/h); spas hold 1,000-2,000 L heated to 34-38°C. We use the wattages only."
+    },
+    {
+      "id": "spaworld-spa-electricity-2026",
+      "title": "How much electricity does a spa pool use? (Spa pool running cost estimate)",
+      "organisation": "Spa World",
+      "url": "https://www.spaworld.com.au/blog/how-much-electricity-does-a-spa-pool-use-running-cost-estimate/",
+      "sourceType": "industry",
+      "publishedAt": "2020-12-06",
+      "updatedAt": "2026-09-25",
+      "checkedAt": "2026-12-18",
+      "notes": "Retailer estimate: 30-40c to $4-5 per day; a premium spa used 3-4 times a week costs $30-50/month in summer and $60-80/month in winter; better-insulated spas 20-30% less, budget spas 20-30% more; smart controls up to 20% less heating cost. No tariff stated, so used only for context."
+    }
+  ],
+  "sourceIds": [
+    "sa-gov-pools-spas-2023",
+    "spaworld-spa-electricity-2026"
+  ]
+}

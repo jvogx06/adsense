@@ -1,0 +1,99 @@
+{
+  "family": "running-costs",
+  "slug": "robot-vacuum",
+  "appliance": "Robot vacuum",
+  "title": "How Much Does It Cost to Run a Robot Vacuum in Australia?",
+  "metaTitle": "Robot Vacuum Running Cost Calculator Australia",
+  "description": "Work out what a robot vacuum costs to charge per clean, week and year from its battery size and your electricity rate. Most cost under $10 a year.",
+  "primaryKeyword": "robot vacuum running cost Australia",
+  "aliases": [
+    "how much electricity does a robot vacuum use",
+    "robot vacuum cost to charge",
+    "do robot vacuums use a lot of electricity",
+    "robot vacuum power consumption per year"
+  ],
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "Robot vacuums are cheap to run because each clean only refills a small battery. Canstar Blue found a full charge costs between 0.83c and 2.53c at 32.9c/kWh, depending on battery size, or about $3 to $9 a year with a full recharge every day. That is roughly 0.025-0.077 kWh per charge. Enter your vacuum's charge energy and how often it cleans below.",
+  "cyclePresets": [
+    {
+      "label": "Small battery (1,800 mAh, 14 V)",
+      "kWhPerCycle": 0.025,
+      "cyclesPerWeek": 7,
+      "sourceId": "canstar-blue-vacuum-cost",
+      "note": "Canstar Blue: 0.83c per full charge at 32.9c/kWh, so 0.83 ÷ 32.9 ≈ 0.025 kWh (the battery's 25 Wh). 7 charges a week is Canstar's assumption."
+    },
+    {
+      "label": "Large battery (5,200 mAh, 14.8 V)",
+      "kWhPerCycle": 0.077,
+      "cyclesPerWeek": 7,
+      "sourceId": "canstar-blue-vacuum-cost",
+      "note": "Canstar Blue: 2.53c per full charge at 32.9c/kWh, so 2.53 ÷ 32.9 ≈ 0.077 kWh (the battery's 77 Wh)."
+    },
+    {
+      "label": "Large battery, 3 cleans a week",
+      "kWhPerCycle": 0.077,
+      "cyclesPerWeek": 3,
+      "sourceId": "canstar-blue-vacuum-cost",
+      "note": "Same 0.077 kWh full charge from Canstar Blue, for a household that runs the vacuum every second day."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Work out your own robot vacuum's charge energy",
+      "paragraphs": [
+        "The battery label gives you everything you need. Multiply the capacity in amp-hours by the voltage to get watt-hours, then divide by 1,000 for kWh: a 5,200 mAh (5.2 Ah) battery at 14.8 V holds about 77 Wh, or 0.077 kWh. Canstar Blue's per-charge costs match this battery maths.",
+        "The real figure is a little higher because chargers lose some energy as heat, and a robot that sits on its dock all day also draws a small standby load. Neither changes the picture much: a robot vacuum's charging cost is still measured in dollars a year, not dollars a week."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Self-emptying and mopping docks add more",
+      "paragraphs": [
+        "Canstar Blue's figures cover charging the robot only. Docks that empty the dust bin, wash and dry mop pads or heat water use extra power each time they run, so check the dock's rated wattage and how long its cycle takes if you are comparing models on running cost."
+      ],
+      "bullets": [
+        "Charging: the main and smallest cost.",
+        "Auto-empty: a short burst of suction after each clean.",
+        "Mop washing and hot-air drying: can run for hours after each mop."
+      ]
+    }
+  ],
+  "tips": [
+    "Schedule cleans for daytime solar hours if you have panels.",
+    "Turn off hot-air mop drying if the room is warm and dry enough to air-dry pads.",
+    "Use no-go zones to skip rooms that do not need daily cleaning.",
+    "Keep brushes and filters clean so the robot finishes in fewer passes."
+  ],
+  "related": [
+    {
+      "label": "Laptop running cost",
+      "href": "/running-costs/laptop"
+    },
+    {
+      "label": "Washing machine running cost",
+      "href": "/running-costs/washing-machine"
+    },
+    {
+      "label": "Electricity usage calculator (several appliances)",
+      "href": "/calculators/electricity-usage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "canstar-blue-vacuum-cost",
+      "title": "Energy Costs of Vacuum Cleaners",
+      "organisation": "Canstar Blue",
+      "url": "https://www.canstarblue.com.au/?p=73927",
+      "sourceType": "publisher",
+      "updatedAt": "2023-10-18",
+      "checkedAt": "2026-12-18",
+      "notes": "Robot vacuums cost 0.83c to 2.53c per full charge (batteries from 1,800 mAh at 14.0 V to 5,200 mAh at 14.8 V), or $3.02 to $9.22 a year with a full charge seven times a week, at an average 32.9c/kWh (data dated 18/10/2023). We convert cents per charge to kWh by dividing by 32.9."
+    }
+  ],
+  "sourceIds": [
+    "canstar-blue-vacuum-cost"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "family": "running-costs",
+  "slug": "underfloor-heating",
+  "appliance": "Electric underfloor heating",
+  "title": "How Much Does Electric Underfloor Heating Cost to Run in Australia?",
+  "metaTitle": "Underfloor Heating Running Cost Calculator Australia",
+  "description": "Estimate what electric underfloor heating costs to run per hour, day and winter for a bathroom or living area, from its watts per m² and your electricity rate.",
+  "primaryKeyword": "underfloor heating running cost Australia",
+  "aliases": [
+    "electric underfloor heating running cost",
+    "how much does underfloor heating cost to run",
+    "heated bathroom floor running cost",
+    "in-slab heating running cost australia"
+  ],
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "Electric underfloor heating costs roughly 2 to 5 cents per square metre per hour to run, according to Australian installer Comfort Heat, which works out to about 65-90 cents a day for a 5 m² bathroom heated for 4 hours. Electric floor elements draw about 150 W per m² (Selectra), so the room's size drives the bill: a 20 m² living area is about 3 kW while the element is on. Enter your heated area's wattage, hours and rate below.",
+  "presets": [
+    {
+      "label": "Bathroom, 5 m²",
+      "watts": 750,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "selectra-underfloor-heating-2026",
+      "note": "5 m² × about 150 W/m² (Selectra). The thermostat cycles the element, so Comfort Heat estimates it is on about 65% of the time: treat the result as an upper estimate."
+    },
+    {
+      "label": "Kitchen or ensuite, 12 m²",
+      "watts": 1800,
+      "hoursPerDay": 5,
+      "daysPerWeek": 7,
+      "sourceId": "selectra-underfloor-heating-2026",
+      "note": "12 m² × about 150 W/m². 5 hours a day matches Comfort Heat's kitchen example ($1.30-2.00 a day once thermostat cycling is allowed for)."
+    },
+    {
+      "label": "Living area in-slab, 20 m²",
+      "watts": 3000,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "selectra-underfloor-heating-2026",
+      "note": "Selectra's worked example: 20 m² at about 0.15 kW/m², 8 hours a day over a 120-day winter (2,880 kWh)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why the thermostat matters more than the wattage",
+      "paragraphs": [
+        "The wattage of a heating mat or cable is what it draws while it is switched on, not all day. Once the floor reaches the set temperature, the thermostat switches the element on and off. Comfort Heat's running cost formula multiplies the full load by 0.65 to reflect that cycling, so a well-controlled system typically costs about two-thirds of the calculator's full-power result.",
+        "Insulation under the heating element also matters. Without it, heat leaks down into the slab or subfloor instead of up into the room, so the element has to run for longer."
+      ],
+      "bullets": [
+        "Timber, vinyl and carpet insulate the element more than tiles or stone, so they warm up more slowly.",
+        "In-slab systems store heat and are usually run on off-peak power; thin mats under tiles warm up fast and suit short bathroom sessions."
+      ]
+    },
+    {
+      "heading": "Underfloor heating or reverse-cycle air conditioning?",
+      "paragraphs": [
+        "Electric underfloor heating turns one unit of electricity into one unit of heat, like a plug-in heater. Selectra notes that a reverse-cycle split system remains the cheapest simple electric heating, and that people choose underfloor heating as much for comfort as for cost.",
+        "In Selectra's 20 m² example, a winter of electric in-slab heating uses about 2,880 kWh, about $1,382 at a 48c peak rate or $634 at a 22c off-peak rate, while heat-pump hydronic heating of the same floor uses about 823 kWh. For one cold bathroom, a small mat on a timer costs far less than heating a whole living area."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Put the system on a programmable thermostat and heat only the hours you use the room.",
+    "Run in-slab heating on an off-peak or controlled-load tariff if your retailer offers one.",
+    "Insulate under the element when installing, so heat goes up, not down.",
+    "For a whole living area, compare the running cost with a reverse-cycle split system first."
+  ],
+  "related": [
+    {
+      "label": "Electric heater running cost",
+      "href": "/running-costs/electric-heater"
+    },
+    {
+      "label": "Heated towel rail running cost",
+      "href": "/running-costs/heated-towel-rail"
+    },
+    {
+      "label": "Reverse-cycle air conditioner running cost",
+      "href": "/air-conditioning/reverse-cycle-running-cost"
+    }
+  ],
+  "sources": [
+    {
+      "id": "selectra-underfloor-heating-2026",
+      "title": "Underfloor Heating Costs in Australia: Electric vs Hydronic",
+      "organisation": "Selectra Australia",
+      "url": "https://selectra.com.au/energy/energy-efficiency/underfloor-heating",
+      "sourceType": "publisher",
+      "publishedAt": "2021-01-22",
+      "updatedAt": "2026-06-13",
+      "checkedAt": "2026-12-18",
+      "notes": "Electric floor element about 0.15 kW per m². Worked example: 20 m², 8 h/day, 120 winter days = 2,880 kWh, about $1,382 at 48c peak or $634 at 22c off-peak; heat-pump hydronic about 823 kWh. Says reverse-cycle split systems remain the cheapest simple electric heating."
+    },
+    {
+      "id": "comfort-heat-underfloor-cost-2026",
+      "title": "Underfloor Heating Cost Australia: The 2026 Guide",
+      "organisation": "Comfort Heat (published on ArchiPro)",
+      "url": "https://archipro.com.au/article/underfloor-heating-cost-australia-the-2026-guide-comfort-heat",
+      "sourceType": "industry",
+      "publishedAt": "2026-08-06",
+      "checkedAt": "2026-12-18",
+      "notes": "Installer guide: electric underfloor heating about 2-5c per m² per hour; cost per hour = load (kW) × tariff × 0.65 for thermostat cycling; 5 m² bathroom 4 h/day about 65-90c per day; 12 m² kitchen 5 h/day about $1.30-2.00 per day. No single tariff stated."
+    }
+  ],
+  "sourceIds": [
+    "selectra-underfloor-heating-2026",
+    "comfort-heat-underfloor-cost-2026"
+  ]
+}

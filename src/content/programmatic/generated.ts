@@ -116,6 +116,125 @@ export const programmaticPages: ProgrammaticPage[] = [
     "cyclePresets": []
   },
   {
+    "slug": "aquarium",
+    "title": "How Much Does It Cost to Run a Fish Tank in Australia?",
+    "metaTitle": "Aquarium & Fish Tank Running Cost Calculator Australia",
+    "description": "Estimate what a fish tank's heater, filter pump and lights cost to run per day and year by tank size, using published kWh figures and your electricity rate.",
+    "primaryKeyword": "aquarium running cost Australia",
+    "aliases": [
+      "how much does it cost to run a fish tank",
+      "fish tank electricity cost australia",
+      "aquarium heater running cost",
+      "aquarium power usage per year"
+    ],
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A tropical fish tank runs 24 hours a day, so small loads add up. Canstar Blue estimates a 70-litre aquarium uses about 164 kWh a year (about $54 at 32.8c/kWh) and a 200-litre tank about 480 kWh (about $157), with the heater running 4 hours a day, LED lights 12 hours and the filter pump around the clock. Large 450-900 litre tanks use roughly 960-1,850 kWh a year. Pick your tank size or enter your own equipment's wattage below.",
+    "sections": [
+      {
+        "heading": "Where a fish tank's electricity goes",
+        "paragraphs": [
+          "Canstar Blue's estimates combine three pieces of equipment: a heater assumed to run 4 hours a day, LED lights on for 12 hours a day and a filter pump that runs non-stop, cycling the tank's volume about four times an hour. The presets above spread that yearly total over 24 hours, so the calculator shows the same annual figure at your own rate.",
+          "The heater is the part that changes most. In a warm room or in summer it may barely switch on; in a cold room in winter it can run far longer than 4 hours a day. A cold-water tank with no heater costs much less than a tropical one of the same size."
+        ],
+        "bullets": [
+          "Heater: thermostat-controlled, so its share depends on room temperature.",
+          "Filter pump: small, but runs every hour of the year.",
+          "Lights: LED units use far less than older fluorescent or halogen fittings."
+        ]
+      },
+      {
+        "heading": "Bigger tanks cost more per year, not per litre",
+        "paragraphs": [
+          "In Canstar Blue's figures, a 900-litre tank uses about 11 times the electricity of a 70-litre tank while holding nearly 13 times the water. If you want several fish, one well-equipped mid-size tank is usually cheaper to run than several small ones, each with its own heater, filter and lights."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Keep the tank away from windows, doors and air conditioner outlets so the heater works less.",
+      "Fit a lid or cover glass to cut heat loss and evaporation.",
+      "Put the lights on a timer rather than leaving them on all day.",
+      "Replace old fluorescent or halogen lighting with LED units made for aquariums."
+    ],
+    "related": [
+      {
+        "label": "Fridge running cost",
+        "href": "/running-costs/fridge"
+      },
+      {
+        "label": "Electric heater running cost",
+        "href": "/running-costs/electric-heater"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "canstar-blue-aquarium-cost",
+        "title": "Aquarium running costs by tank size",
+        "organisation": "Canstar Blue",
+        "url": "https://www.canstarblue.com.au/?p=77209",
+        "sourceType": "publisher",
+        "updatedAt": "2023-10-31",
+        "checkedAt": "2026-12-18",
+        "notes": "Annual kWh and cost by tank size (70 L 164 kWh, 160 L 330 kWh, 200 L 480 kWh, 450 L 959 kWh, 900 L 1,848 kWh) at an average 32.8c/kWh, assuming the heater runs 4 h/day, LED lights 12 h/day and the pump cycles the tank volume 4 times an hour (source line dated 31/10/2023). We convert kWh/year to an average draw (kWh ÷ 8,760 h)."
+      }
+    ],
+    "sourceIds": [
+      "canstar-blue-aquarium-cost"
+    ],
+    "family": "running-costs",
+    "appliance": "Aquarium (heater, filter and lights)",
+    "presets": [
+      {
+        "label": "70 L tank",
+        "watts": 18.7,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-aquarium-cost",
+        "note": "Canstar Blue: 164 kWh a year for heater, filter pump and LED lights combined. 164 ÷ 8,760 h = an average of about 18.7 W over the day."
+      },
+      {
+        "label": "160 L tank",
+        "watts": 37.7,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-aquarium-cost",
+        "note": "Canstar Blue: 330 kWh a year. 330 ÷ 8,760 h = an average of about 37.7 W."
+      },
+      {
+        "label": "200 L tank",
+        "watts": 54.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-aquarium-cost",
+        "note": "Canstar Blue: 480 kWh a year. 480 ÷ 8,760 h = an average of about 54.8 W."
+      },
+      {
+        "label": "450 L tank",
+        "watts": 109.5,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-aquarium-cost",
+        "note": "Canstar Blue: 959 kWh a year. 959 ÷ 8,760 h = an average of about 109.5 W."
+      },
+      {
+        "label": "900 L tank",
+        "watts": 211,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-aquarium-cost",
+        "note": "Canstar Blue: 1,848 kWh a year. 1,848 ÷ 8,760 h = an average of about 211 W."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
     "slug": "clothes-dryer",
     "title": "How Much Does It Cost to Run a Clothes Dryer in Australia?",
     "metaTitle": "Clothes Dryer Running Cost Calculator Australia",
@@ -1995,6 +2114,234 @@ export const programmaticPages: ProgrammaticPage[] = [
     "cyclePresets": []
   },
   {
+    "slug": "robot-vacuum",
+    "title": "How Much Does It Cost to Run a Robot Vacuum in Australia?",
+    "metaTitle": "Robot Vacuum Running Cost Calculator Australia",
+    "description": "Work out what a robot vacuum costs to charge per clean, week and year from its battery size and your electricity rate. Most cost under $10 a year.",
+    "primaryKeyword": "robot vacuum running cost Australia",
+    "aliases": [
+      "how much electricity does a robot vacuum use",
+      "robot vacuum cost to charge",
+      "do robot vacuums use a lot of electricity",
+      "robot vacuum power consumption per year"
+    ],
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Robot vacuums are cheap to run because each clean only refills a small battery. Canstar Blue found a full charge costs between 0.83c and 2.53c at 32.9c/kWh, depending on battery size, or about $3 to $9 a year with a full recharge every day. That is roughly 0.025-0.077 kWh per charge. Enter your vacuum's charge energy and how often it cleans below.",
+    "sections": [
+      {
+        "heading": "Work out your own robot vacuum's charge energy",
+        "paragraphs": [
+          "The battery label gives you everything you need. Multiply the capacity in amp-hours by the voltage to get watt-hours, then divide by 1,000 for kWh: a 5,200 mAh (5.2 Ah) battery at 14.8 V holds about 77 Wh, or 0.077 kWh. Canstar Blue's per-charge costs match this battery maths.",
+          "The real figure is a little higher because chargers lose some energy as heat, and a robot that sits on its dock all day also draws a small standby load. Neither changes the picture much: a robot vacuum's charging cost is still measured in dollars a year, not dollars a week."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Self-emptying and mopping docks add more",
+        "paragraphs": [
+          "Canstar Blue's figures cover charging the robot only. Docks that empty the dust bin, wash and dry mop pads or heat water use extra power each time they run, so check the dock's rated wattage and how long its cycle takes if you are comparing models on running cost."
+        ],
+        "bullets": [
+          "Charging: the main and smallest cost.",
+          "Auto-empty: a short burst of suction after each clean.",
+          "Mop washing and hot-air drying: can run for hours after each mop."
+        ]
+      }
+    ],
+    "tips": [
+      "Schedule cleans for daytime solar hours if you have panels.",
+      "Turn off hot-air mop drying if the room is warm and dry enough to air-dry pads.",
+      "Use no-go zones to skip rooms that do not need daily cleaning.",
+      "Keep brushes and filters clean so the robot finishes in fewer passes."
+    ],
+    "related": [
+      {
+        "label": "Laptop running cost",
+        "href": "/running-costs/laptop"
+      },
+      {
+        "label": "Washing machine running cost",
+        "href": "/running-costs/washing-machine"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "canstar-blue-vacuum-cost",
+        "title": "Energy Costs of Vacuum Cleaners",
+        "organisation": "Canstar Blue",
+        "url": "https://www.canstarblue.com.au/?p=73927",
+        "sourceType": "publisher",
+        "updatedAt": "2023-10-18",
+        "checkedAt": "2026-12-18",
+        "notes": "Robot vacuums cost 0.83c to 2.53c per full charge (batteries from 1,800 mAh at 14.0 V to 5,200 mAh at 14.8 V), or $3.02 to $9.22 a year with a full charge seven times a week, at an average 32.9c/kWh (data dated 18/10/2023). We convert cents per charge to kWh by dividing by 32.9."
+      }
+    ],
+    "sourceIds": [
+      "canstar-blue-vacuum-cost"
+    ],
+    "family": "running-costs",
+    "appliance": "Robot vacuum",
+    "presets": [],
+    "cyclePresets": [
+      {
+        "label": "Small battery (1,800 mAh, 14 V)",
+        "kWhPerCycle": 0.025,
+        "cyclesPerWeek": 7,
+        "sourceId": "canstar-blue-vacuum-cost",
+        "note": "Canstar Blue: 0.83c per full charge at 32.9c/kWh, so 0.83 ÷ 32.9 ≈ 0.025 kWh (the battery's 25 Wh). 7 charges a week is Canstar's assumption."
+      },
+      {
+        "label": "Large battery (5,200 mAh, 14.8 V)",
+        "kWhPerCycle": 0.077,
+        "cyclesPerWeek": 7,
+        "sourceId": "canstar-blue-vacuum-cost",
+        "note": "Canstar Blue: 2.53c per full charge at 32.9c/kWh, so 2.53 ÷ 32.9 ≈ 0.077 kWh (the battery's 77 Wh)."
+      },
+      {
+        "label": "Large battery, 3 cleans a week",
+        "kWhPerCycle": 0.077,
+        "cyclesPerWeek": 3,
+        "sourceId": "canstar-blue-vacuum-cost",
+        "note": "Same 0.077 kWh full charge from Canstar Blue, for a household that runs the vacuum every second day."
+      }
+    ]
+  },
+  {
+    "slug": "spa",
+    "title": "How Much Does It Cost to Run a Spa or Hot Tub in Australia?",
+    "metaTitle": "Spa & Hot Tub Running Cost Calculator Australia",
+    "description": "Estimate what a spa or hot tub costs to run per day, month and year from its pump and heater wattage, the hours they run and your electricity rate.",
+    "primaryKeyword": "spa running cost Australia",
+    "aliases": [
+      "how much does it cost to run a spa",
+      "hot tub running cost australia",
+      "spa pool electricity cost per month",
+      "how much electricity does a spa use"
+    ],
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A spa's bill comes from two parts: the pump that filters and circulates the water and the heater that keeps it at 34-38°C. The SA Government puts a typical spa pump at about 900 W and a small electric spa heater at about 1 kW. Spa World, an Australian spa retailer, says running costs range from as little as 30-40 cents a day to $4-5 a day, depending on the spa, its insulation and cover, the season and how often it is used. Enter your own pump and heater wattage, hours and rate below.",
+    "sections": [
+      {
+        "heading": "Why winter can double the bill",
+        "paragraphs": [
+          "Most of a spa's electricity goes into keeping 1,000-2,000 litres of water at 34-38°C, the range the SA Government gives. The colder the air, the more heat the shell loses and the longer the heater runs.",
+          "Spa World's estimate for one of its premium spas used 3-4 times a week in a Melbourne-like climate is $30-50 a month in summer and $60-80 a month in winter, roughly double. It says better-insulated spas can cost 20-30% less than that and budget models 20-30% more."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Electric, gas or heat pump heating",
+        "paragraphs": [
+          "Gas spa heaters heat water fast but are expensive by the hour: the SA Government says a gas spa heater typically uses 100-425 megajoules per hour, a running cost of $4-17 an hour. That suits occasional use, not keeping water hot all week.",
+          "Electric resistance heaters are slower but cost cents an hour at the wattages above. If you keep the spa hot year-round, ask about a heat pump heater, which moves heat rather than making it and uses less electricity for the same warmth."
+        ],
+        "bullets": [
+          "Pump: runs every day for filtration, even when nobody uses the spa.",
+          "Heater: the biggest and most seasonal part of the cost.",
+          "Jets and blowers: add load only while you are in the spa."
+        ]
+      },
+      {
+        "heading": "What changes your spa's running cost",
+        "paragraphs": [
+          "Insulation and the cover matter most, because they decide how fast heat escapes. Spa World recommends full-foam insulation and a well-sealed cover, and says smart control systems can shave as much as 20% off heating costs."
+        ],
+        "bullets": [
+          "Water temperature: every degree you drop saves heating energy.",
+          "Cover fit: a cracked or waterlogged cover lets heat and water escape.",
+          "Tariff: on a time-of-use plan, set filtration and heating for off-peak or solar hours.",
+          "Location: an indoor or sheltered spa loses less heat than one exposed to wind."
+        ]
+      }
+    ],
+    "tips": [
+      "Keep the cover on whenever the spa is not in use.",
+      "Lower the set temperature, or use holiday mode, when you will not use the spa for a while.",
+      "Schedule filtration and heating for off-peak or daytime solar hours.",
+      "Replace a waterlogged or broken cover: it no longer insulates."
+    ],
+    "related": [
+      {
+        "label": "Pool running cost calculator",
+        "href": "/calculators/pool-running-cost"
+      },
+      {
+        "label": "Electric hot water system running cost",
+        "href": "/running-costs/electric-hot-water-system"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "sa-gov-pools-spas-2023",
+        "title": "Swimming pools and spas",
+        "organisation": "Government of South Australia",
+        "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/swimming-pools-and-spas",
+        "sourceType": "government",
+        "updatedAt": "2023-11-23",
+        "checkedAt": "2026-12-18",
+        "notes": "Typical spa pump around 900 W (about $0.32/h) and small spa heater about 1 kW (about $0.35/h) on AGL and Origin standing offers; gas spa heaters 100-425 MJ/h ($4-17/h); spas hold 1,000-2,000 L heated to 34-38°C. We use the wattages only."
+      },
+      {
+        "id": "spaworld-spa-electricity-2026",
+        "title": "How much electricity does a spa pool use? (Spa pool running cost estimate)",
+        "organisation": "Spa World",
+        "url": "https://www.spaworld.com.au/blog/how-much-electricity-does-a-spa-pool-use-running-cost-estimate/",
+        "sourceType": "industry",
+        "publishedAt": "2020-12-06",
+        "updatedAt": "2026-09-25",
+        "checkedAt": "2026-12-18",
+        "notes": "Retailer estimate: 30-40c to $4-5 per day; a premium spa used 3-4 times a week costs $30-50/month in summer and $60-80/month in winter; better-insulated spas 20-30% less, budget spas 20-30% more; smart controls up to 20% less heating cost. No tariff stated, so used only for context."
+      }
+    ],
+    "sourceIds": [
+      "sa-gov-pools-spas-2023",
+      "spaworld-spa-electricity-2026"
+    ],
+    "family": "running-costs",
+    "appliance": "Spa / hot tub",
+    "presets": [
+      {
+        "label": "Spa pump (filtration)",
+        "watts": 900,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-pools-spas-2023",
+        "note": "SA Government: a typical spa pump is around 900 W. 4 hours of filtration a day is only an example: check your spa's filter cycle settings."
+      },
+      {
+        "label": "Small electric spa heater",
+        "watts": 1000,
+        "hoursPerDay": 3,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-pools-spas-2023",
+        "note": "SA Government: a small spa heater is typically 1 kW. Heaters cycle on and off; 3 hours a day is an example, and winter use is higher."
+      },
+      {
+        "label": "Pump and heater running together",
+        "watts": 1900,
+        "hoursPerDay": 2,
+        "daysPerWeek": 3.5,
+        "sourceId": "sa-gov-pools-spas-2023",
+        "note": "900 W pump plus 1 kW heater from the SA Government figures, for a 2-hour soak about 3-4 times a week (the usage Spa World assumes for its monthly estimates)."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
     "slug": "toaster",
     "title": "How Much Does It Cost to Run a Toaster in Australia?",
     "metaTitle": "Toaster Running Cost Calculator Australia",
@@ -2193,6 +2540,121 @@ export const programmaticPages: ProgrammaticPage[] = [
     "cyclePresets": []
   },
   {
+    "slug": "underfloor-heating",
+    "title": "How Much Does Electric Underfloor Heating Cost to Run in Australia?",
+    "metaTitle": "Underfloor Heating Running Cost Calculator Australia",
+    "description": "Estimate what electric underfloor heating costs to run per hour, day and winter for a bathroom or living area, from its watts per m² and your electricity rate.",
+    "primaryKeyword": "underfloor heating running cost Australia",
+    "aliases": [
+      "electric underfloor heating running cost",
+      "how much does underfloor heating cost to run",
+      "heated bathroom floor running cost",
+      "in-slab heating running cost australia"
+    ],
+    "publishedAt": "2026-12-18",
+    "updatedAt": "2026-12-18",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Electric underfloor heating costs roughly 2 to 5 cents per square metre per hour to run, according to Australian installer Comfort Heat, which works out to about 65-90 cents a day for a 5 m² bathroom heated for 4 hours. Electric floor elements draw about 150 W per m² (Selectra), so the room's size drives the bill: a 20 m² living area is about 3 kW while the element is on. Enter your heated area's wattage, hours and rate below.",
+    "sections": [
+      {
+        "heading": "Why the thermostat matters more than the wattage",
+        "paragraphs": [
+          "The wattage of a heating mat or cable is what it draws while it is switched on, not all day. Once the floor reaches the set temperature, the thermostat switches the element on and off. Comfort Heat's running cost formula multiplies the full load by 0.65 to reflect that cycling, so a well-controlled system typically costs about two-thirds of the calculator's full-power result.",
+          "Insulation under the heating element also matters. Without it, heat leaks down into the slab or subfloor instead of up into the room, so the element has to run for longer."
+        ],
+        "bullets": [
+          "Timber, vinyl and carpet insulate the element more than tiles or stone, so they warm up more slowly.",
+          "In-slab systems store heat and are usually run on off-peak power; thin mats under tiles warm up fast and suit short bathroom sessions."
+        ]
+      },
+      {
+        "heading": "Underfloor heating or reverse-cycle air conditioning?",
+        "paragraphs": [
+          "Electric underfloor heating turns one unit of electricity into one unit of heat, like a plug-in heater. Selectra notes that a reverse-cycle split system remains the cheapest simple electric heating, and that people choose underfloor heating as much for comfort as for cost.",
+          "In Selectra's 20 m² example, a winter of electric in-slab heating uses about 2,880 kWh, about $1,382 at a 48c peak rate or $634 at a 22c off-peak rate, while heat-pump hydronic heating of the same floor uses about 823 kWh. For one cold bathroom, a small mat on a timer costs far less than heating a whole living area."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Put the system on a programmable thermostat and heat only the hours you use the room.",
+      "Run in-slab heating on an off-peak or controlled-load tariff if your retailer offers one.",
+      "Insulate under the element when installing, so heat goes up, not down.",
+      "For a whole living area, compare the running cost with a reverse-cycle split system first."
+    ],
+    "related": [
+      {
+        "label": "Electric heater running cost",
+        "href": "/running-costs/electric-heater"
+      },
+      {
+        "label": "Heated towel rail running cost",
+        "href": "/running-costs/heated-towel-rail"
+      },
+      {
+        "label": "Reverse-cycle air conditioner running cost",
+        "href": "/air-conditioning/reverse-cycle-running-cost"
+      }
+    ],
+    "sources": [
+      {
+        "id": "selectra-underfloor-heating-2026",
+        "title": "Underfloor Heating Costs in Australia: Electric vs Hydronic",
+        "organisation": "Selectra Australia",
+        "url": "https://selectra.com.au/energy/energy-efficiency/underfloor-heating",
+        "sourceType": "publisher",
+        "publishedAt": "2021-01-22",
+        "updatedAt": "2026-06-13",
+        "checkedAt": "2026-12-18",
+        "notes": "Electric floor element about 0.15 kW per m². Worked example: 20 m², 8 h/day, 120 winter days = 2,880 kWh, about $1,382 at 48c peak or $634 at 22c off-peak; heat-pump hydronic about 823 kWh. Says reverse-cycle split systems remain the cheapest simple electric heating."
+      },
+      {
+        "id": "comfort-heat-underfloor-cost-2026",
+        "title": "Underfloor Heating Cost Australia: The 2026 Guide",
+        "organisation": "Comfort Heat (published on ArchiPro)",
+        "url": "https://archipro.com.au/article/underfloor-heating-cost-australia-the-2026-guide-comfort-heat",
+        "sourceType": "industry",
+        "publishedAt": "2026-08-06",
+        "checkedAt": "2026-12-18",
+        "notes": "Installer guide: electric underfloor heating about 2-5c per m² per hour; cost per hour = load (kW) × tariff × 0.65 for thermostat cycling; 5 m² bathroom 4 h/day about 65-90c per day; 12 m² kitchen 5 h/day about $1.30-2.00 per day. No single tariff stated."
+      }
+    ],
+    "sourceIds": [
+      "selectra-underfloor-heating-2026",
+      "comfort-heat-underfloor-cost-2026"
+    ],
+    "family": "running-costs",
+    "appliance": "Electric underfloor heating",
+    "presets": [
+      {
+        "label": "Bathroom, 5 m²",
+        "watts": 750,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "selectra-underfloor-heating-2026",
+        "note": "5 m² × about 150 W/m² (Selectra). The thermostat cycles the element, so Comfort Heat estimates it is on about 65% of the time: treat the result as an upper estimate."
+      },
+      {
+        "label": "Kitchen or ensuite, 12 m²",
+        "watts": 1800,
+        "hoursPerDay": 5,
+        "daysPerWeek": 7,
+        "sourceId": "selectra-underfloor-heating-2026",
+        "note": "12 m² × about 150 W/m². 5 hours a day matches Comfort Heat's kitchen example ($1.30-2.00 a day once thermostat cycling is allowed for)."
+      },
+      {
+        "label": "Living area in-slab, 20 m²",
+        "watts": 3000,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "selectra-underfloor-heating-2026",
+        "note": "Selectra's worked example: 20 m² at about 0.15 kW/m², 8 hours a day over a 120-day winter (2,880 kWh)."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
     "slug": "washing-machine",
     "title": "How Much Does It Cost to Run a Washing Machine in Australia?",
     "metaTitle": "Washing Machine Running Cost Calculator Australia",
@@ -2324,6 +2786,7 @@ export const programmaticPages: ProgrammaticPage[] = [
 
 export const programmaticHrefs: string[] = [
   "/running-costs/air-fryer",
+  "/running-costs/aquarium",
   "/running-costs/clothes-dryer",
   "/running-costs/desktop-computer",
   "/running-costs/dishwasher",
@@ -2341,7 +2804,10 @@ export const programmaticHrefs: string[] = [
   "/running-costs/laptop",
   "/running-costs/microwave",
   "/running-costs/oven",
+  "/running-costs/robot-vacuum",
+  "/running-costs/spa",
   "/running-costs/toaster",
   "/running-costs/tv",
+  "/running-costs/underfloor-heating",
   "/running-costs/washing-machine",
 ];

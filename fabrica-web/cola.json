@@ -367,9 +367,10 @@
       "pagina": "src/content/programmatic/running-costs/spa.json",
       "hub": "/running-costs",
       "prioridad": 7,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/spa",
+      "fecha": "2026-12-18"
     },
     {
       "slug": "rc-dehumidifier",
@@ -560,9 +561,10 @@
       "pagina": "src/content/programmatic/running-costs/aquarium.json",
       "hub": "/running-costs",
       "prioridad": 5,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/aquarium",
+      "fecha": "2026-12-18"
     },
     {
       "slug": "rc-bar-fridge",
@@ -583,9 +585,10 @@
       "pagina": "src/content/programmatic/running-costs/underfloor-heating.json",
       "hub": "/running-costs",
       "prioridad": 6,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/underfloor-heating",
+      "fecha": "2026-12-18"
     },
     {
       "slug": "rc-wine-fridge",
@@ -596,7 +599,8 @@
       "prioridad": 5,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "18/12: CHOICE «how we test wine fridges» no da kWh ni coste en abierto; probar registro E3 (energyrating) o Canstar Blue ?p=1051662."
     },
     {
       "slug": "rc-robot-vacuum",
@@ -605,9 +609,10 @@
       "pagina": "src/content/programmatic/running-costs/robot-vacuum.json",
       "hub": "/running-costs",
       "prioridad": 4,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": "https://www.homecostaustralia.com/running-costs/robot-vacuum",
+      "fecha": "2026-12-18"
     },
     {
       "slug": "rc-ducted-air-conditioner",

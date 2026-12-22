@@ -1,0 +1,105 @@
+{
+  "family": "running-costs",
+  "slug": "portable-air-conditioner",
+  "appliance": "Portable air conditioner",
+  "title": "How Much Does It Cost to Run a Portable Air Conditioner in Australia?",
+  "metaTitle": "Portable Air Conditioner Running Cost Calculator Australia",
+  "description": "Estimate what a portable air conditioner costs per hour, per day and per summer by cooling capacity, using CHOICE's tested running costs and your rate.",
+  "primaryKeyword": "portable air conditioner running cost Australia",
+  "aliases": [
+    "how much does it cost to run a portable air conditioner",
+    "portable aircon cost per hour australia",
+    "portable air conditioner electricity usage",
+    "is a portable air conditioner expensive to run"
+  ],
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A portable air conditioner costs noticeably more to run than a fan or evaporative cooler. CHOICE's tested running costs, at 40c/kWh and 4 hours a day over a 90-day summer, average about $132 for 1.2-3 kW models, $192 for 3-4 kW models and $242 for 4-5 kW models. That works out to roughly 37 to 67 cents for each hour of cooling. Pick your unit's cooling capacity below, or enter its input power and your own rate.",
+  "presets": [
+    {
+      "label": "1.2-3 kW cooling capacity",
+      "watts": 917,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "choice-portable-air-conditioners-2025",
+      "note": "CHOICE: average $132 a summer (range $66-161) at 40c/kWh, 4 h/day for 90 days. $132 ÷ 0.40 = 330 kWh ÷ 360 h = about 917 W average draw."
+    },
+    {
+      "label": "3-4 kW cooling capacity",
+      "watts": 1333,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "choice-portable-air-conditioners-2025",
+      "note": "CHOICE: average $192 a summer (range $173-230) at 40c/kWh, 4 h/day for 90 days. $192 ÷ 0.40 = 480 kWh ÷ 360 h = about 1,333 W average draw."
+    },
+    {
+      "label": "4-5 kW cooling capacity",
+      "watts": 1681,
+      "hoursPerDay": 4,
+      "daysPerWeek": 7,
+      "sourceId": "choice-portable-air-conditioners-2025",
+      "note": "CHOICE: average $242 a summer (range $210-317) at 40c/kWh, 4 h/day for 90 days. $242 ÷ 0.40 = 605 kWh ÷ 360 h = about 1,681 W average draw."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cooling capacity is not the same as power use",
+      "paragraphs": [
+        "A portable air conditioner is sold by its cooling capacity in kilowatts, which is how much heat it removes from the room, not how much electricity it draws. The presets above turn CHOICE's seasonal running costs into an average power draw so the calculator can scale them to your hours and tariff. If your unit's label or manual lists its rated input power, enter that instead for a closer estimate.",
+        "CHOICE's ranges show how much models of the same size differ: in the 4-5 kW group the cheapest tested unit cost $210 a summer and the dearest $317. Comparing the energy label and input power before you buy matters as much as the capacity."
+      ],
+      "bullets": [
+        "Bigger is not cheaper: each step up in capacity raised CHOICE's average summer cost.",
+        "An oversized unit cycles on and off; an undersized one runs flat out and never quite cools the room.",
+        "The exhaust hose carries heat outside, so a poorly sealed window kit lets hot air back in."
+      ]
+    },
+    {
+      "heading": "Portable unit, split system or evaporative cooler?",
+      "paragraphs": [
+        "Portable units suit renters and rooms where a fixed system cannot be installed, but they usually cost more per hour of cooling than a wall-mounted split system of similar size, because the compressor and the hot exhaust sit inside the room. If you can install a split system, compare it with our reverse cycle running cost calculator.",
+        "In dry inland climates, an evaporative cooler draws far less power, as little as about 65 W for a portable unit in Canstar Blue's figures, but it cools less well in humid weather. See our evaporative cooler page to compare the same hours."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Keep the exhaust hose short and straight, and seal the window kit around it.",
+    "Close doors and blinds in the room you are cooling.",
+    "Set the thermostat a degree or two warmer and use a fan alongside it.",
+    "Clean the air filters regularly so the unit does not work harder than it needs to."
+  ],
+  "related": [
+    {
+      "label": "Evaporative cooler running cost",
+      "href": "/running-costs/evaporative-cooler"
+    },
+    {
+      "label": "Air conditioner running cost calculator",
+      "href": "/calculators/air-conditioner-running-cost"
+    },
+    {
+      "label": "Fan running cost",
+      "href": "/running-costs/fan"
+    }
+  ],
+  "sources": [
+    {
+      "id": "choice-portable-air-conditioners-2025",
+      "title": "How to buy the best portable air conditioner",
+      "organisation": "CHOICE",
+      "url": "https://www.choice.com.au/home-and-living/cooling/portable-air-conditioners/buying-guides/portable-air-conditioners",
+      "sourceType": "publisher",
+      "publishedAt": "2025-12-11",
+      "updatedAt": "2025-12-11",
+      "checkedAt": "2026-12-22",
+      "notes": "Running costs per summer by cooling capacity: 1.2-3 kW average $132 (range $66-161), 3-4 kW average $192 ($173-230), 4-5 kW average $242 ($210-317), based on four hours of use per day over 90 days of summer at 40c/kWh. We convert to average draw: $ ÷ 0.40 ÷ 360 h."
+    }
+  ],
+  "sourceIds": [
+    "choice-portable-air-conditioners-2025",
+    "canstar-blue-evaporative-cooler-cost"
+  ]
+}

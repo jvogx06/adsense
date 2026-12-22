@@ -995,6 +995,118 @@ export const programmaticPages: ProgrammaticPage[] = [
     "cyclePresets": []
   },
   {
+    "slug": "evaporative-cooler",
+    "title": "How Much Does It Cost to Run an Evaporative Cooler in Australia?",
+    "metaTitle": "Evaporative Cooler Running Cost Calculator Australia",
+    "description": "Estimate what a portable or ducted evaporative cooler costs per hour and per summer, using published average wattages by system size and your own rate.",
+    "primaryKeyword": "evaporative cooler running cost Australia",
+    "aliases": [
+      "how much does it cost to run an evaporative cooler",
+      "ducted evaporative cooling running cost per hour",
+      "portable evaporative cooler electricity use",
+      "evaporative air conditioner cost to run"
+    ],
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Evaporative coolers use little electricity because they only run a fan and a small water pump. Canstar Blue puts a typical 10-litre portable cooler at about 65 W, or roughly 2.1 cents an hour at 32.8c/kWh, and ducted evaporative systems at about 413 W to 1,064 W depending on size, or about $0.14 to $0.35 an hour. Over a 90-day summer at 8 hours a day, that is about $15 for a portable unit and roughly $97 to $251 for a ducted system. Pick your system below or enter your own wattage and rate.",
+    "sections": [
+      {
+        "heading": "Why evaporative cooling uses so little power",
+        "paragraphs": [
+          "An evaporative cooler pulls outside air through wet pads and blows it into the home. The electricity goes into the fan and a small pump that keeps the pads soaked; there is no compressor, which is the part that uses most of the power in a refrigerated air conditioner. That is why a whole-of-home ducted evaporative system in Canstar Blue's figures draws about 0.4-1.1 kW, and a portable unit draws about as much as a pedestal fan.",
+          "The trade-off is that the cooling effect depends on the weather. Evaporation works best in hot, dry air, so these systems suit inland and southern areas with low humidity far better than humid coastal and tropical climates, where they cool less and can make rooms feel clammy."
+        ],
+        "bullets": [
+          "Fan speed sets most of the running cost: a lower speed uses less power.",
+          "Coolers need fresh air flowing through the home, so leave some windows or doors open.",
+          "They also use water for the pads, which is not included in the electricity estimate."
+        ]
+      },
+      {
+        "heading": "Portable cooler or ducted system: what the size changes",
+        "paragraphs": [
+          "A portable 10-litre cooler cools the area right in front of it, so think of it as a fan with a cooling boost rather than a room cooler. Ducted systems are sized by cooling capacity: in Canstar Blue's data, moving from a 5-10 kW system to a 15-20 kW system raises the hourly cost about two and a half times, from about 14 cents to about 35 cents an hour.",
+          "If you are comparing against a refrigerated unit, run the same hours through our portable air conditioner and split system calculators. Refrigerated systems cool and dry the air in any weather but draw more power for each hour of use."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Run the pads wet for a few minutes before turning the fan up, so the first air in is already cooled.",
+      "Open windows on the side of the home away from the wind to let warm air escape.",
+      "Clean or replace the pads as the manufacturer recommends; clogged pads cut airflow and cooling.",
+      "Use the fan-only setting on mild days."
+    ],
+    "related": [
+      {
+        "label": "Portable air conditioner running cost",
+        "href": "/running-costs/portable-air-conditioner"
+      },
+      {
+        "label": "Reverse cycle air conditioner running cost",
+        "href": "/air-conditioning/reverse-cycle-running-cost"
+      },
+      {
+        "label": "Fan running cost",
+        "href": "/running-costs/fan"
+      }
+    ],
+    "sources": [
+      {
+        "id": "canstar-blue-evaporative-cooler-cost",
+        "title": "Evaporative cooler running costs (portable and ducted)",
+        "organisation": "Canstar Blue",
+        "url": "https://canstarblue.com.au/?p=878832",
+        "sourceType": "publisher",
+        "updatedAt": "2023-11-01",
+        "checkedAt": "2026-12-22",
+        "notes": "Portable 10 L coolers: average 65 W across five models, 2.13c an hour, $15.35 over a 90-day summer. Ducted: 413 W (5-10 kW), 734 W (10-15 kW), 1,064 W (15-20 kW), $0.14-$0.35 an hour, $97.20-$251.10 a summer at 8 h/day for 90 days. All at an average usage rate of 32.8c/kWh (single-rate, non-solar plans). Data line dated 1/11/2023."
+      }
+    ],
+    "sourceIds": [
+      "canstar-blue-evaporative-cooler-cost"
+    ],
+    "family": "running-costs",
+    "appliance": "Evaporative cooler",
+    "presets": [
+      {
+        "label": "Portable cooler (10 L)",
+        "watts": 65,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-evaporative-cooler-cost",
+        "note": "Canstar Blue: average 65 W across five 10 L portable coolers, 2.13c an hour at 32.8c/kWh. 8 h/day matches Canstar's summer estimate ($15.35 over 90 days)."
+      },
+      {
+        "label": "Ducted, 5-10 kW capacity",
+        "watts": 413,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-evaporative-cooler-cost",
+        "note": "Canstar Blue: 413 W for a 5-10 kW ducted evaporative system (about $0.14 an hour at 32.8c/kWh), summer estimate at 8 h/day for 90 days."
+      },
+      {
+        "label": "Ducted, 10-15 kW capacity",
+        "watts": 734,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-evaporative-cooler-cost",
+        "note": "Canstar Blue: 734 W for a 10-15 kW ducted evaporative system, summer estimate at 8 h/day for 90 days."
+      },
+      {
+        "label": "Ducted, 15-20 kW capacity",
+        "watts": 1064,
+        "hoursPerDay": 8,
+        "daysPerWeek": 7,
+        "sourceId": "canstar-blue-evaporative-cooler-cost",
+        "note": "Canstar Blue: 1,064 W for a 15-20 kW ducted evaporative system (about $0.35 an hour at 32.8c/kWh), summer estimate at 8 h/day for 90 days."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
     "slug": "fan",
     "title": "How Much Does It Cost to Run a Fan in Australia?",
     "metaTitle": "Fan Running Cost Calculator Australia (Ceiling & Pedestal)",
@@ -1925,6 +2037,136 @@ export const programmaticPages: ProgrammaticPage[] = [
     "cyclePresets": []
   },
   {
+    "slug": "lighting",
+    "title": "How Much Does It Cost to Run Lights in Australia? LED vs Halogen",
+    "metaTitle": "Light Globe Running Cost Calculator: LED vs Halogen (AU)",
+    "description": "Compare what LED, CFL, incandescent globes and halogen downlights cost to run per night and per year, using SA Government wattages and your own rate.",
+    "primaryKeyword": "light globe running cost Australia",
+    "aliases": [
+      "led vs halogen downlights running cost",
+      "how much does it cost to run a light bulb",
+      "cost to leave a light on all night australia",
+      "halogen downlight electricity use"
+    ],
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Lighting is around 10% of the average Australian household's electricity budget, according to the federal energy.gov.au guide, and the type of globe makes the biggest difference. The SA Government lists an LED globe giving the light of a 60 W incandescent at 8-12 W, a compact fluorescent at 11-14 W, and a halogen downlight at 35-50 W plus about 10 W for its transformer. A room with ten halogen downlights can draw 450-600 W, about as much as a small heater. Pick a globe below and set your hours and rate.",
+    "sections": [
+      {
+        "heading": "Watts for the same amount of light",
+        "paragraphs": [
+          "Globes are easiest to compare by the light they give rather than by their wattage. The SA Government's equivalence table shows how many watts each technology needs to match a traditional incandescent globe:"
+        ],
+        "bullets": [
+          "Like a 40 W incandescent: CFL 7-9 W, LED 5-8 W.",
+          "Like a 60 W incandescent: CFL 11-14 W, LED 8-12 W.",
+          "Like a 75 W incandescent: CFL 14-17 W, LED 11-17 W.",
+          "Like a 100 W incandescent: CFL 19-23 W, LED 15-23 W."
+        ]
+      },
+      {
+        "heading": "Why halogen downlights cost more than they look",
+        "paragraphs": [
+          "Halogen downlights are often sold as low-voltage, but that does not mean low energy: each one uses 35-50 W, and the transformer behind it adds about 10 W more, according to the SA Government. A kitchen or living area with ten of them therefore draws 450-600 W whenever the lights are on.",
+          "The federal energy.gov.au guide says LEDs use about 75% less energy than halogen globes and last 5 to 10 times longer (the SA Government puts the saving at about 85%), and that the up-front cost of LEDs generally pays back in less than a year. Swapping a downlight usually means replacing the fitting or transformer too, so check that the new LED is compatible, and use a licensed electrician for any hard-wired work."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Replace the globes you use most first: living areas, kitchen and outdoor lights left on for hours.",
+      "Check the lumens on the pack to match brightness, not the watts.",
+      "Use timers or motion sensors for outdoor and security lights.",
+      "Switch off lights in empty rooms; LEDs are not harmed by switching on and off."
+    ],
+    "related": [
+      {
+        "label": "TV running cost",
+        "href": "/running-costs/tv"
+      },
+      {
+        "label": "Electric heater running cost",
+        "href": "/running-costs/electric-heater"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [
+      {
+        "id": "sa-gov-lighting-2024",
+        "title": "Lighting",
+        "organisation": "Government of South Australia",
+        "url": "https://www.sa.gov.au/topics/energy-and-environment/using-saving-energy/lighting",
+        "sourceType": "government",
+        "updatedAt": "2024-04-03",
+        "checkedAt": "2026-12-22",
+        "notes": "Equivalent-light table (25/40/60/75/100 W incandescent vs CFL and LED watt ranges), halogen downlight 35-50 W plus about 10 W transformer, ten halogen downlights about 450-600 W; LEDs use about 85% less energy than halogen. Page last updated 3 April 2024."
+      },
+      {
+        "id": "energy-gov-au-lighting",
+        "title": "Lighting",
+        "organisation": "Australian Government (energy.gov.au)",
+        "url": "https://www.energy.gov.au/households/lighting",
+        "sourceType": "government",
+        "checkedAt": "2026-12-22",
+        "notes": "Lighting is around 10% of the average household electricity budget; LEDs use about 75% less energy than halogen globes and last 5 to 10 times longer; LED up-front cost generally has a payback time of less than 1 year. No page date shown."
+      }
+    ],
+    "sourceIds": [
+      "sa-gov-lighting-2024",
+      "energy-gov-au-lighting"
+    ],
+    "family": "running-costs",
+    "appliance": "Light globes and downlights",
+    "presets": [
+      {
+        "label": "LED globe (60 W equivalent)",
+        "watts": 12,
+        "hoursPerDay": 5,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-lighting-2024",
+        "note": "SA Government: an LED giving the light of a 60 W incandescent uses 8-12 W; top of the range shown. 5 h/day is an example only."
+      },
+      {
+        "label": "Compact fluorescent (60 W equivalent)",
+        "watts": 14,
+        "hoursPerDay": 5,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-lighting-2024",
+        "note": "SA Government: a CFL giving the light of a 60 W incandescent uses 11-14 W; top of the range shown. 5 h/day is an example only."
+      },
+      {
+        "label": "Incandescent globe, 60 W",
+        "watts": 60,
+        "hoursPerDay": 5,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-lighting-2024",
+        "note": "Rated 60 W, the reference globe in the SA Government's equivalent-light table. 5 h/day is an example only."
+      },
+      {
+        "label": "Halogen downlight with transformer",
+        "watts": 45,
+        "hoursPerDay": 5,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-lighting-2024",
+        "note": "SA Government: a halogen downlight uses 35-50 W and its transformer about 10 W, so 45-60 W in total; low end shown. 5 h/day is an example only."
+      },
+      {
+        "label": "10 halogen downlights (one room)",
+        "watts": 450,
+        "hoursPerDay": 5,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-lighting-2024",
+        "note": "SA Government: ten halogen downlights use about 450-600 W while switched on; low end shown. 5 h/day is an example only."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
     "slug": "microwave",
     "title": "How Much Does It Cost to Run a Microwave in Australia?",
     "metaTitle": "Microwave Running Cost Calculator Australia",
@@ -2017,16 +2259,17 @@ export const programmaticPages: ProgrammaticPage[] = [
   {
     "slug": "oven",
     "title": "How Much Does It Cost to Run an Electric Oven in Australia?",
-    "metaTitle": "Electric Oven Running Cost Calculator Australia",
-    "description": "Work out what your electric oven costs per hour, per meal and per year from its rated power (1800-3800 W) and a tested real-world meal.",
+    "metaTitle": "Oven Electricity Use Per Hour & Running Cost (Australia)",
+    "description": "How much electricity does an electric oven use per hour? See kWh and cost per hour, per meal and per year from rated power (1800-3800 W) and a tested meal.",
     "primaryKeyword": "oven running cost Australia",
     "aliases": [
       "how much electricity does an oven use",
       "electric oven cost per hour",
-      "cost to run oven for an hour"
+      "cost to run oven for an hour",
+      "how much electricity does an oven use per hour australia"
     ],
     "publishedAt": "2026-12-12",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-22",
     "status": "published-index",
     "noindexReason": null,
     "answer": "An electric oven's running cost is its power in kilowatts × the hours it is on × your electricity rate. The South Australian Government lists electric ovens at 1800 to 3800 watts, but that is the most the oven can draw: once it reaches temperature the element cycles on and off. In a CHOICE test, an electric oven used about 0.97 kWh to cook sausages and roast vegetables in 36 minutes at 170°C.",
@@ -2109,6 +2352,112 @@ export const programmaticPages: ProgrammaticPage[] = [
         "daysPerWeek": 7,
         "sourceId": "choice-air-fryer-vs-oven-2023",
         "note": "Derived from CHOICE's test: 31c at 32c/kWh ≈ 0.97 kWh over 36 minutes at 170°C, shown as about 1617 W over 0.6 h."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
+    "slug": "portable-air-conditioner",
+    "title": "How Much Does It Cost to Run a Portable Air Conditioner in Australia?",
+    "metaTitle": "Portable Air Conditioner Running Cost Calculator Australia",
+    "description": "Estimate what a portable air conditioner costs per hour, per day and per summer by cooling capacity, using CHOICE's tested running costs and your rate.",
+    "primaryKeyword": "portable air conditioner running cost Australia",
+    "aliases": [
+      "how much does it cost to run a portable air conditioner",
+      "portable aircon cost per hour australia",
+      "portable air conditioner electricity usage",
+      "is a portable air conditioner expensive to run"
+    ],
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A portable air conditioner costs noticeably more to run than a fan or evaporative cooler. CHOICE's tested running costs, at 40c/kWh and 4 hours a day over a 90-day summer, average about $132 for 1.2-3 kW models, $192 for 3-4 kW models and $242 for 4-5 kW models. That works out to roughly 37 to 67 cents for each hour of cooling. Pick your unit's cooling capacity below, or enter its input power and your own rate.",
+    "sections": [
+      {
+        "heading": "Cooling capacity is not the same as power use",
+        "paragraphs": [
+          "A portable air conditioner is sold by its cooling capacity in kilowatts, which is how much heat it removes from the room, not how much electricity it draws. The presets above turn CHOICE's seasonal running costs into an average power draw so the calculator can scale them to your hours and tariff. If your unit's label or manual lists its rated input power, enter that instead for a closer estimate.",
+          "CHOICE's ranges show how much models of the same size differ: in the 4-5 kW group the cheapest tested unit cost $210 a summer and the dearest $317. Comparing the energy label and input power before you buy matters as much as the capacity."
+        ],
+        "bullets": [
+          "Bigger is not cheaper: each step up in capacity raised CHOICE's average summer cost.",
+          "An oversized unit cycles on and off; an undersized one runs flat out and never quite cools the room.",
+          "The exhaust hose carries heat outside, so a poorly sealed window kit lets hot air back in."
+        ]
+      },
+      {
+        "heading": "Portable unit, split system or evaporative cooler?",
+        "paragraphs": [
+          "Portable units suit renters and rooms where a fixed system cannot be installed, but they usually cost more per hour of cooling than a wall-mounted split system of similar size, because the compressor and the hot exhaust sit inside the room. If you can install a split system, compare it with our reverse cycle running cost calculator.",
+          "In dry inland climates, an evaporative cooler draws far less power, as little as about 65 W for a portable unit in Canstar Blue's figures, but it cools less well in humid weather. See our evaporative cooler page to compare the same hours."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Keep the exhaust hose short and straight, and seal the window kit around it.",
+      "Close doors and blinds in the room you are cooling.",
+      "Set the thermostat a degree or two warmer and use a fan alongside it.",
+      "Clean the air filters regularly so the unit does not work harder than it needs to."
+    ],
+    "related": [
+      {
+        "label": "Evaporative cooler running cost",
+        "href": "/running-costs/evaporative-cooler"
+      },
+      {
+        "label": "Air conditioner running cost calculator",
+        "href": "/calculators/air-conditioner-running-cost"
+      },
+      {
+        "label": "Fan running cost",
+        "href": "/running-costs/fan"
+      }
+    ],
+    "sources": [
+      {
+        "id": "choice-portable-air-conditioners-2025",
+        "title": "How to buy the best portable air conditioner",
+        "organisation": "CHOICE",
+        "url": "https://www.choice.com.au/home-and-living/cooling/portable-air-conditioners/buying-guides/portable-air-conditioners",
+        "sourceType": "publisher",
+        "publishedAt": "2025-12-11",
+        "updatedAt": "2025-12-11",
+        "checkedAt": "2026-12-22",
+        "notes": "Running costs per summer by cooling capacity: 1.2-3 kW average $132 (range $66-161), 3-4 kW average $192 ($173-230), 4-5 kW average $242 ($210-317), based on four hours of use per day over 90 days of summer at 40c/kWh. We convert to average draw: $ ÷ 0.40 ÷ 360 h."
+      }
+    ],
+    "sourceIds": [
+      "choice-portable-air-conditioners-2025",
+      "canstar-blue-evaporative-cooler-cost"
+    ],
+    "family": "running-costs",
+    "appliance": "Portable air conditioner",
+    "presets": [
+      {
+        "label": "1.2-3 kW cooling capacity",
+        "watts": 917,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "choice-portable-air-conditioners-2025",
+        "note": "CHOICE: average $132 a summer (range $66-161) at 40c/kWh, 4 h/day for 90 days. $132 ÷ 0.40 = 330 kWh ÷ 360 h = about 917 W average draw."
+      },
+      {
+        "label": "3-4 kW cooling capacity",
+        "watts": 1333,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "choice-portable-air-conditioners-2025",
+        "note": "CHOICE: average $192 a summer (range $173-230) at 40c/kWh, 4 h/day for 90 days. $192 ÷ 0.40 = 480 kWh ÷ 360 h = about 1,333 W average draw."
+      },
+      {
+        "label": "4-5 kW cooling capacity",
+        "watts": 1681,
+        "hoursPerDay": 4,
+        "daysPerWeek": 7,
+        "sourceId": "choice-portable-air-conditioners-2025",
+        "note": "CHOICE: average $242 a summer (range $210-317) at 40c/kWh, 4 h/day for 90 days. $242 ÷ 0.40 = 605 kWh ÷ 360 h = about 1,681 W average draw."
       }
     ],
     "cyclePresets": []
@@ -2794,6 +3143,7 @@ export const programmaticHrefs: string[] = [
   "/running-costs/electric-cooktop",
   "/running-costs/electric-heater",
   "/running-costs/electric-hot-water-system",
+  "/running-costs/evaporative-cooler",
   "/running-costs/fan",
   "/running-costs/freezer",
   "/running-costs/fridge",
@@ -2802,8 +3152,10 @@ export const programmaticHrefs: string[] = [
   "/running-costs/heated-towel-rail",
   "/running-costs/kettle",
   "/running-costs/laptop",
+  "/running-costs/lighting",
   "/running-costs/microwave",
   "/running-costs/oven",
+  "/running-costs/portable-air-conditioner",
   "/running-costs/robot-vacuum",
   "/running-costs/spa",
   "/running-costs/toaster",

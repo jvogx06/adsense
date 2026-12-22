@@ -1,0 +1,111 @@
+{
+  "family": "running-costs",
+  "slug": "evaporative-cooler",
+  "appliance": "Evaporative cooler",
+  "title": "How Much Does It Cost to Run an Evaporative Cooler in Australia?",
+  "metaTitle": "Evaporative Cooler Running Cost Calculator Australia",
+  "description": "Estimate what a portable or ducted evaporative cooler costs per hour and per summer, using published average wattages by system size and your own rate.",
+  "primaryKeyword": "evaporative cooler running cost Australia",
+  "aliases": [
+    "how much does it cost to run an evaporative cooler",
+    "ducted evaporative cooling running cost per hour",
+    "portable evaporative cooler electricity use",
+    "evaporative air conditioner cost to run"
+  ],
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "Evaporative coolers use little electricity because they only run a fan and a small water pump. Canstar Blue puts a typical 10-litre portable cooler at about 65 W, or roughly 2.1 cents an hour at 32.8c/kWh, and ducted evaporative systems at about 413 W to 1,064 W depending on size, or about $0.14 to $0.35 an hour. Over a 90-day summer at 8 hours a day, that is about $15 for a portable unit and roughly $97 to $251 for a ducted system. Pick your system below or enter your own wattage and rate.",
+  "presets": [
+    {
+      "label": "Portable cooler (10 L)",
+      "watts": 65,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-evaporative-cooler-cost",
+      "note": "Canstar Blue: average 65 W across five 10 L portable coolers, 2.13c an hour at 32.8c/kWh. 8 h/day matches Canstar's summer estimate ($15.35 over 90 days)."
+    },
+    {
+      "label": "Ducted, 5-10 kW capacity",
+      "watts": 413,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-evaporative-cooler-cost",
+      "note": "Canstar Blue: 413 W for a 5-10 kW ducted evaporative system (about $0.14 an hour at 32.8c/kWh), summer estimate at 8 h/day for 90 days."
+    },
+    {
+      "label": "Ducted, 10-15 kW capacity",
+      "watts": 734,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-evaporative-cooler-cost",
+      "note": "Canstar Blue: 734 W for a 10-15 kW ducted evaporative system, summer estimate at 8 h/day for 90 days."
+    },
+    {
+      "label": "Ducted, 15-20 kW capacity",
+      "watts": 1064,
+      "hoursPerDay": 8,
+      "daysPerWeek": 7,
+      "sourceId": "canstar-blue-evaporative-cooler-cost",
+      "note": "Canstar Blue: 1,064 W for a 15-20 kW ducted evaporative system (about $0.35 an hour at 32.8c/kWh), summer estimate at 8 h/day for 90 days."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why evaporative cooling uses so little power",
+      "paragraphs": [
+        "An evaporative cooler pulls outside air through wet pads and blows it into the home. The electricity goes into the fan and a small pump that keeps the pads soaked; there is no compressor, which is the part that uses most of the power in a refrigerated air conditioner. That is why a whole-of-home ducted evaporative system in Canstar Blue's figures draws about 0.4-1.1 kW, and a portable unit draws about as much as a pedestal fan.",
+        "The trade-off is that the cooling effect depends on the weather. Evaporation works best in hot, dry air, so these systems suit inland and southern areas with low humidity far better than humid coastal and tropical climates, where they cool less and can make rooms feel clammy."
+      ],
+      "bullets": [
+        "Fan speed sets most of the running cost: a lower speed uses less power.",
+        "Coolers need fresh air flowing through the home, so leave some windows or doors open.",
+        "They also use water for the pads, which is not included in the electricity estimate."
+      ]
+    },
+    {
+      "heading": "Portable cooler or ducted system: what the size changes",
+      "paragraphs": [
+        "A portable 10-litre cooler cools the area right in front of it, so think of it as a fan with a cooling boost rather than a room cooler. Ducted systems are sized by cooling capacity: in Canstar Blue's data, moving from a 5-10 kW system to a 15-20 kW system raises the hourly cost about two and a half times, from about 14 cents to about 35 cents an hour.",
+        "If you are comparing against a refrigerated unit, run the same hours through our portable air conditioner and split system calculators. Refrigerated systems cool and dry the air in any weather but draw more power for each hour of use."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Run the pads wet for a few minutes before turning the fan up, so the first air in is already cooled.",
+    "Open windows on the side of the home away from the wind to let warm air escape.",
+    "Clean or replace the pads as the manufacturer recommends; clogged pads cut airflow and cooling.",
+    "Use the fan-only setting on mild days."
+  ],
+  "related": [
+    {
+      "label": "Portable air conditioner running cost",
+      "href": "/running-costs/portable-air-conditioner"
+    },
+    {
+      "label": "Reverse cycle air conditioner running cost",
+      "href": "/air-conditioning/reverse-cycle-running-cost"
+    },
+    {
+      "label": "Fan running cost",
+      "href": "/running-costs/fan"
+    }
+  ],
+  "sources": [
+    {
+      "id": "canstar-blue-evaporative-cooler-cost",
+      "title": "Evaporative cooler running costs (portable and ducted)",
+      "organisation": "Canstar Blue",
+      "url": "https://canstarblue.com.au/?p=878832",
+      "sourceType": "publisher",
+      "updatedAt": "2023-11-01",
+      "checkedAt": "2026-12-22",
+      "notes": "Portable 10 L coolers: average 65 W across five models, 2.13c an hour, $15.35 over a 90-day summer. Ducted: 413 W (5-10 kW), 734 W (10-15 kW), 1,064 W (15-20 kW), $0.14-$0.35 an hour, $97.20-$251.10 a summer at 8 h/day for 90 days. All at an average usage rate of 32.8c/kWh (single-rate, non-solar plans). Data line dated 1/11/2023."
+    }
+  ],
+  "sourceIds": [
+    "canstar-blue-evaporative-cooler-cost"
+  ]
+}

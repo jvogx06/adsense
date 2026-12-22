@@ -403,10 +403,11 @@
       "pagina": "src/content/programmatic/running-costs/evaporative-cooler.json",
       "hub": "/running-costs",
       "prioridad": 7,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null,
-      "nota": "12/12: SA Gov (cooling) da solo $/hora sin tarifa declarada y CHOICE solo «menos de 1 kW» / 3-7c/h sin fecha: hace falta una fuente con vatios o kWh medidos."
+      "url": "https://www.homecostaustralia.com/running-costs/evaporative-cooler",
+      "nota": "22/12: Canstar Blue ?p=878832 (portátil 65 W, conductos 413/734/1064 W a 32,8c).",
+      "fecha": "2026-12-22"
     },
     {
       "slug": "rc-portable-air-conditioner",
@@ -415,10 +416,11 @@
       "pagina": "src/content/programmatic/running-costs/portable-air-conditioner.json",
       "hub": "/running-costs",
       "prioridad": 7,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null,
-      "nota": "12/12: SA Gov (cooling) da solo $/hora sin tarifa declarada y CHOICE solo «menos de 1 kW» / 3-7c/h sin fecha: hace falta una fuente con vatios o kWh medidos."
+      "url": "https://www.homecostaustralia.com/running-costs/portable-air-conditioner",
+      "nota": "22/12: CHOICE buying guide (coste por verano según capacidad, 40c/kWh, 4 h × 90 días).",
+      "fecha": "2026-12-22"
     },
     {
       "slug": "rc-heated-towel-rail",
@@ -540,7 +542,7 @@
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
       "url": null,
-      "nota": "16/12: Ergon «Appliance Running Costs» da solo c/hora sin tarifa ni fecha (no sirve para vatios). Buscar ficha de fabricante o guía oficial con vatios."
+      "nota": "16/12: Ergon «Appliance Running Costs» da solo c/hora sin tarifa ni fecha (no sirve para vatios). Buscar ficha de fabricante o guía oficial con vatios. 22/12: Canstar Blue no tiene artículo de coste de cafetera (solo reseñas)."
     },
     {
       "slug": "rc-hair-dryer",
@@ -623,7 +625,8 @@
       "prioridad": 7,
       "estado": "pendiente",
       "origen": "semilla 11/12/2026",
-      "url": null
+      "url": null,
+      "nota": "22/12: CHOICE (guía de conductos) y Canstar Blue (ducted-air-conditioning-cost) solo dan coste anual por zona climática sin kW ni tarifa; comparethemarket da 12,5 kW sin horas claras. Sin fuente con vatios: aplazado."
     },
     {
       "slug": "rc-split-system",
@@ -748,6 +751,38 @@
       "prioridad": 5,
       "estado": "pendiente",
       "origen": "Search Console 17/12/2026 (2 impr. en la portada)"
+    },
+    {
+      "slug": "rc-lighting",
+      "tema": "How much does it cost to run lights (LED vs halogen downlights) in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/lighting.json",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "publicado",
+      "origen": "fábrica 22/12/2026",
+      "fecha": "2026-12-22",
+      "url": "https://www.homecostaustralia.com/running-costs/lighting"
+    },
+    {
+      "slug": "mejora-oven-per-hour",
+      "tema": "Mejora de título/descripción de /running-costs/oven para «how much electricity does an oven use per hour» (pos. 9,5-11 en Search Console)",
+      "tipo": "mejora",
+      "hub": "/running-costs",
+      "prioridad": 6,
+      "estado": "publicado",
+      "origen": "Search Console 22/12/2026",
+      "fecha": "2026-12-22",
+      "url": "https://www.homecostaustralia.com/running-costs/oven"
+    },
+    {
+      "slug": "datos-caducados-2026-12",
+      "tema": "data:audit: 6 fuentes de baterías/CER/OAIC revisadas el 20/09/2026 superan los 90 días (dcceew-battery-program, cer-record-growth-2026, cer-q2-2026, rec-registry-stc-calculator, energy-gov-au-batteries, oaic-app-guidelines): revisar y actualizar checkedAt",
+      "tipo": "mejora",
+      "hub": "/solar-batteries",
+      "prioridad": 9,
+      "estado": "pendiente",
+      "origen": "fábrica 22/12/2026"
     }
   ],
   "lote_por_ejecucion": 5

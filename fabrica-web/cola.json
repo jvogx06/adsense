@@ -27,9 +27,10 @@
       "tema": "Hot water system replacement cost (gas, electric, heat pump, solar)",
       "tipo": "guia",
       "hub": "/renovations",
-      "prioridad": 9,
+      "prioridad": 10,
       "estado": "pendiente",
-      "origen": "semilla 11/12/2026"
+      "origen": "semilla 11/12/2026",
+      "nota": "23/12: Search Console 28 días: «heat pump cost australia» 14 impr. (+ «heat pump hot water cost» 5) aterrizan en /running-costs/electric-hot-water-system en pos. ~96: hay demanda de coste de compra/instalación de bomba de calor."
     },
     {
       "slug": "heat-pump-hot-water-running-cost",
@@ -306,10 +307,11 @@
       "pagina": "src/content/programmatic/running-costs/induction-cooktop.json",
       "hub": "/running-costs",
       "prioridad": 4,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "url": null,
-      "nota": "15/12: publicada /running-costs/electric-cooktop (SA Gov 1200-2400 W por fuego, sin distinguir inducción). Página propia de inducción solo con fuente que dé vatios de inducción."
+      "url": "https://www.homecostaustralia.com/running-costs/electric-cooktop",
+      "nota": "15/12: publicada /running-costs/electric-cooktop (SA Gov 1200-2400 W por fuego, sin distinguir inducción). Página propia de inducción solo con fuente que dé vatios de inducción. 23/12: fusionada en /running-costs/electric-cooktop con CHOICE (inducción $32-56/año, vitrocerámica $33-53, similares): una página aparte sería casi duplicada.",
+      "fecha": "2026-12-23"
     },
     {
       "slug": "rc-air-fryer",
@@ -783,6 +785,30 @@
       "prioridad": 9,
       "estado": "pendiente",
       "origen": "fábrica 22/12/2026"
+    },
+    {
+      "slug": "rc-slow-cooker",
+      "tema": "How much does it cost to run a Slow cooker in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/slow-cooker.json",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "publicado",
+      "origen": "fábrica 23/12/2026",
+      "fecha": "2026-12-23",
+      "url": "https://www.homecostaustralia.com/running-costs/slow-cooker"
+    },
+    {
+      "slug": "rc-standby-power",
+      "tema": "How much does standby power cost in Australia",
+      "tipo": "running-costs",
+      "pagina": "src/content/programmatic/running-costs/standby-power.json",
+      "hub": "/running-costs",
+      "prioridad": 5,
+      "estado": "publicado",
+      "origen": "fábrica 23/12/2026",
+      "fecha": "2026-12-23",
+      "url": "https://www.homecostaustralia.com/running-costs/standby-power"
     }
   ],
   "lote_por_ejecucion": 5

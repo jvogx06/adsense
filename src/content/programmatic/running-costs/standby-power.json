@@ -1,0 +1,114 @@
+{
+  "family": "running-costs",
+  "slug": "standby-power",
+  "appliance": "Standby power",
+  "title": "How Much Does Standby Power Cost in Australia?",
+  "metaTitle": "Standby Power Cost Calculator Australia",
+  "description": "Work out what appliances left on standby cost you each year, from the SA Government's measured standby watts for consoles, set-top boxes, TVs and more.",
+  "primaryKeyword": "standby power cost Australia",
+  "aliases": [
+    "how much does standby power cost",
+    "cost of leaving appliances on standby",
+    "standby power usage australia",
+    "does turning off at the wall save money"
+  ],
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "Standby power is the electricity appliances use when they look switched off but are still plugged in and powered at the wall. The South Australian Government estimates an average household's standby use at 81.8 watts, which it puts at about $251 a year. Single devices range from a few watts, like a TV at 3.5 W, to 44.9 W for a game console in active standby. Because standby runs 24 hours a day, small numbers add up: pick a device below or enter your own.",
+  "presets": [
+    {
+      "label": "Average household total (81.8 W)",
+      "watts": 81.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "SA Government estimate of an average household's total standby power, which it costs at about $251.13 a year."
+    },
+    {
+      "label": "Game console, active standby (44.9 W)",
+      "watts": 44.9,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "SA Government standby table: game console 44.9 W in active standby (5.4 W in passive standby)."
+    },
+    {
+      "label": "Pay TV set-top box (15.8 W)",
+      "watts": 15.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "SA Government standby table: pay TV set-top box 15.8 W in passive standby."
+    },
+    {
+      "label": "Printer, active standby (8.8 W)",
+      "watts": 8.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "SA Government standby table: printer 8.8 W in active standby."
+    },
+    {
+      "label": "Blu-ray or DVD player, active (8.7 W)",
+      "watts": 8.7,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "SA Government standby table: Blu-ray or DVD player 8.7 W in active standby (1.5 W in passive standby)."
+    },
+    {
+      "label": "Front-loader washer, active (5.8 W)",
+      "watts": 5.8,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "SA Government standby table: front-loading clothes washer 5.8 W in active standby."
+    },
+    {
+      "label": "Television, passive standby (3.5 W)",
+      "watts": 3.5,
+      "hoursPerDay": 24,
+      "daysPerWeek": 7,
+      "sourceId": "sa-gov-other-appliances-2023",
+      "note": "SA Government standby table: television 3.5 W in passive standby."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Passive and active standby",
+      "paragraphs": [
+        "The SA Government's table splits standby into two kinds. Passive standby is a device waiting for a remote or a timer with almost everything switched off. Active standby is a device that keeps working in the background, for example a game console downloading updates or staying ready for instant start, so it draws much more: 44.9 W for a console compared with 5.4 W in passive standby.",
+        "Because standby runs around the clock, every watt costs about 8.76 kWh a year. Multiply that by your electricity rate to see what one watt is worth on your bill, then by the device's standby watts."
+      ],
+      "bullets": [
+        "Game console: 5.4 W passive, 44.9 W active.",
+        "Blu-ray or DVD player: 1.5 W passive, 8.7 W active.",
+        "Clock radio: 2.1 W active.",
+        "The SA table's listed devices add up to 26.2 W passive and 70.3 W active."
+      ]
+    },
+    {
+      "heading": "Which devices are worth switching off at the wall",
+      "paragraphs": [
+        "Start with the devices at the top of the list: consoles set to an always-on or instant-start mode, pay TV boxes and older entertainment gear. Changing a console to its energy-saving standby mode in the settings often cuts most of its standby draw without unplugging anything.",
+        "Leave alone anything that must stay on, such as the fridge, a medical device, a security system or the modem if other devices rely on it. A power board with a switch, or a timer on the entertainment unit, makes switching several devices off at once easy."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Use the energy-saving standby mode on game consoles instead of instant-on.",
+    "Put the TV, set-top box and speakers on one switched power board.",
+    "Unplug chargers and spare appliances that sit unused for days.",
+    "When buying, compare standby power on the product's specifications as well as its energy label."
+  ],
+  "related": [
+    { "label": "Game console running cost", "href": "/running-costs/game-console" },
+    { "label": "TV running cost", "href": "/running-costs/tv" },
+    { "label": "Electricity usage calculator (several appliances)", "href": "/calculators/electricity-usage" }
+  ],
+  "sources": [],
+  "sourceIds": ["sa-gov-other-appliances-2023"]
+}

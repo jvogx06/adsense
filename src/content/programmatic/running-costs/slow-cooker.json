@@ -1,0 +1,85 @@
+{
+  "family": "running-costs",
+  "slug": "slow-cooker",
+  "appliance": "Slow cooker",
+  "title": "How Much Does It Cost to Run a Slow Cooker in Australia?",
+  "metaTitle": "Slow Cooker Running Cost Calculator Australia",
+  "description": "Estimate what a slow cooker costs per meal and per year on low or high, using CHOICE's tested yearly running costs and your own electricity rate.",
+  "primaryKeyword": "slow cooker running cost Australia",
+  "aliases": [
+    "how much does it cost to run a slow cooker",
+    "slow cooker electricity usage",
+    "is a slow cooker cheaper than an oven",
+    "slow cooker cost per hour australia"
+  ],
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "status": "published-index",
+  "noindexReason": null,
+  "answer": "A slow cooker draws little power per hour but runs for a long time. CHOICE's tests put the slow cookers it measured at $32 to $98 a year on the low setting, and $23 to $84 on high, for eight hours a day, three days a week at 30c/kWh. That is roughly 3 to 8 cents for each hour of cooking on low at that rate. CHOICE also notes that slow cooker running costs are on par with, or slightly more than, using an oven. Enter your own model and rate below.",
+  "presets": [
+    {
+      "label": "Efficient model on low (about 85 W)",
+      "watts": 85,
+      "hoursPerDay": 8,
+      "daysPerWeek": 3,
+      "sourceId": "choice-cooking-appliances-cheapest-2022",
+      "note": "CHOICE: from $32 a year on low, 8 h a day, 3 days a week at 30c/kWh. $32 ÷ 0.30 = 107 kWh ÷ 1,248 h = about 85 W average draw."
+    },
+    {
+      "label": "Thirstier model on low (about 262 W)",
+      "watts": 262,
+      "hoursPerDay": 8,
+      "daysPerWeek": 3,
+      "sourceId": "choice-cooking-appliances-cheapest-2022",
+      "note": "CHOICE: up to $98 a year on low, same use and rate. $98 ÷ 0.30 = 327 kWh ÷ 1,248 h = about 262 W average draw."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why a low-wattage cooker is not automatically cheap",
+      "paragraphs": [
+        "The cost of a slow cooker is its average power draw multiplied by a long cooking time. An eight-hour cook at a modest average draw still adds up, which is why CHOICE found that slow cooker running costs are on par with, or slightly more than, using an oven for its test meals.",
+        "The spread between models is large: the dearest slow cooker CHOICE measured on low cost about three times as much to run as the cheapest. The presets above turn those yearly figures into an average draw so you can scale them to your own cooking hours and tariff."
+      ],
+      "bullets": [
+        "Low setting: CHOICE measured $32 to $98 a year for 8 h a day, 3 days a week at 30c/kWh.",
+        "High setting: CHOICE measured $23 to $84 a year on the same basis.",
+        "A model's rated wattage on the base is its maximum, not its average draw once it is up to temperature."
+      ]
+    },
+    {
+      "heading": "Where a slow cooker still saves money",
+      "paragraphs": [
+        "CHOICE points out that a slow cooker earns its keep in other ways: it is well suited to batch cooking and to cheaper cuts of meat, which can lower the grocery bill even when the energy cost is similar to the oven. Cooking a double batch and freezing half also spreads one cooking session over more meals.",
+        "If you are comparing appliances for a single small meal, a microwave or an air fryer usually runs for far less time. Compare the hours you would actually use on our oven, air fryer and microwave pages."
+      ],
+      "bullets": []
+    }
+  ],
+  "tips": [
+    "Keep the lid on: lifting it lets heat escape and lengthens the cook.",
+    "Fill the cooker to the level the manual recommends instead of running it half empty.",
+    "Cook larger batches and freeze portions to get more meals from each session.",
+    "Check the rate on your bill: an off-peak or solar-hours rate changes the result."
+  ],
+  "related": [
+    { "label": "Oven running cost", "href": "/running-costs/oven" },
+    { "label": "Air fryer running cost", "href": "/running-costs/air-fryer" },
+    { "label": "Electric cooktop running cost", "href": "/running-costs/electric-cooktop" }
+  ],
+  "sources": [
+    {
+      "id": "choice-cooking-appliances-cheapest-2022",
+      "title": "Which cooking appliances are the cheapest to use?",
+      "organisation": "CHOICE",
+      "url": "https://www.choice.com.au/money/budget/cost-of-living/articles/which-cooking-appliances-are-the-cheapest-to-use",
+      "sourceType": "publisher",
+      "publishedAt": "2022-07-26",
+      "updatedAt": "2022-07-27",
+      "checkedAt": "2026-12-23",
+      "notes": "Yearly running costs of tested models at 30c/kWh: slow cookers $32-98 (low) and $23-84 (high), 8 h a day, 3 days a week; induction cooktops $32-56 and ceramic $33-53, 30 minutes, 3 times a week. Slow cooker costs 'on par with, or slightly more than, using an oven'. We convert to average draw: $ ÷ 0.30 ÷ hours a year."
+    }
+  ],
+  "sourceIds": ["choice-cooking-appliances-cheapest-2022"]
+}

@@ -1,21 +1,24 @@
 {
   "family": "running-costs",
   "publishedAt": "2026-12-15",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-23",
   "status": "published-index",
   "noindexReason": null,
   "slug": "electric-cooktop",
   "appliance": "Electric cooktop",
   "title": "How Much Does It Cost to Run an Electric Cooktop in Australia?",
   "metaTitle": "Electric Cooktop Running Cost Calculator Australia",
-  "description": "Estimate what cooking on an electric cooktop costs per meal and year from the element wattage (1200-2400 W per element is typical) and your rate.",
+  "description": "Estimate what an induction or ceramic electric cooktop costs per meal and year, from element wattage, CHOICE's tested yearly costs and your rate.",
   "primaryKeyword": "electric cooktop running cost Australia",
   "aliases": [
     "how much electricity does a stove top use",
     "cost to run an electric stove",
-    "cooktop element cost per hour"
+    "cooktop element cost per hour",
+    "induction cooktop running cost",
+    "induction vs ceramic cooktop running cost",
+    "ceramic cooktop running cost"
   ],
-  "answer": "An electric cooktop's cost depends on how many elements you use, how high you set them and for how long. The South Australian Government lists electric cooktops at 1200 to 2400 watts per element. Multiply each element's kilowatts by the time it is on and your electricity rate, or enter your own figures below.",
+  "answer": "An electric cooktop's cost depends on how many elements you use, how high you set them and for how long. The South Australian Government lists electric cooktops at 1200 to 2400 watts per element. In CHOICE's tests, induction cooktops cost $32 to $56 a year and ceramic cooktops $33 to $53, for 30 minutes of cooking three times a week at 30c/kWh, so the two types came out similar. Enter your own figures below.",
   "presets": [
     {
       "label": "Small element (1200 W)",
@@ -32,6 +35,22 @@
       "daysPerWeek": 7,
       "sourceId": "sa-gov-kitchen-energy-2024",
       "note": "Upper end of the SA Government's 1200-2400 W per-element range. Some induction zones have a boost setting above this: check your cooktop's manual."
+    },
+    {
+      "label": "Induction, CHOICE tested (about 1,370-2,390 W)",
+      "watts": 1880,
+      "hoursPerDay": 0.5,
+      "daysPerWeek": 3,
+      "sourceId": "choice-cooking-appliances-cheapest-2022",
+      "note": "CHOICE: induction $32-56 a year, 30 min 3 times a week (78 h) at 30c/kWh. $ ÷ 0.30 ÷ 78 h = about 1,370-2,390 W; the preset uses the midpoint, 1,880 W."
+    },
+    {
+      "label": "Ceramic, CHOICE tested (about 1,410-2,270 W)",
+      "watts": 1840,
+      "hoursPerDay": 0.5,
+      "daysPerWeek": 3,
+      "sourceId": "choice-cooking-appliances-cheapest-2022",
+      "note": "CHOICE: ceramic $33-53 a year on the same basis. $ ÷ 0.30 ÷ 78 h = about 1,410-2,270 W; the preset uses the midpoint, 1,840 W."
     }
   ],
   "sections": [
@@ -45,6 +64,18 @@
         "Element wattage: in the manual or on the rating label under the cooktop.",
         "Time: count minutes on the element, not total cooking time.",
         "Several elements: add each one's cost."
+      ]
+    },
+    {
+      "heading": "Induction or ceramic: which is cheaper to run?",
+      "paragraphs": [
+        "Induction heats the pan directly through a magnetic field, so CHOICE describes it as one of the most efficient ways to cook: only the zones in contact with the pan heat up. Even so, when CHOICE calculated yearly running costs for the cooktops it tested, ceramic models came out similar to induction: $33 to $53 a year for ceramic against $32 to $56 for induction, for 30 minutes of cooking three times a week at 30c/kWh.",
+        "In other words, the gap between two models of the same type can be bigger than the gap between the types. Induction's practical advantages are speed, precise control and a cooler surface; it also needs pans that a magnet sticks to. The induction and ceramic presets above turn CHOICE's yearly figures into an average draw for the whole cooktop, so you can scale them to your own cooking time."
+      ],
+      "bullets": [
+        "Induction: $32 to $56 a year in CHOICE's tests.",
+        "Ceramic: $33 to $53 a year on the same basis.",
+        "Both figures use 30c/kWh; enter the rate on your bill for your own result."
       ]
     },
     {
@@ -80,10 +111,15 @@
     {
       "label": "Microwave running cost",
       "href": "/running-costs/microwave"
+    },
+    {
+      "label": "Slow cooker running cost",
+      "href": "/running-costs/slow-cooker"
     }
   ],
   "sources": [],
   "sourceIds": [
-    "sa-gov-kitchen-energy-2024"
+    "sa-gov-kitchen-energy-2024",
+    "choice-cooking-appliances-cheapest-2022"
   ]
 }

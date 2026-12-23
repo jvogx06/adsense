@@ -677,18 +677,21 @@ export const programmaticPages: ProgrammaticPage[] = [
     "slug": "electric-cooktop",
     "title": "How Much Does It Cost to Run an Electric Cooktop in Australia?",
     "metaTitle": "Electric Cooktop Running Cost Calculator Australia",
-    "description": "Estimate what cooking on an electric cooktop costs per meal and year from the element wattage (1200-2400 W per element is typical) and your rate.",
+    "description": "Estimate what an induction or ceramic electric cooktop costs per meal and year, from element wattage, CHOICE's tested yearly costs and your rate.",
     "primaryKeyword": "electric cooktop running cost Australia",
     "aliases": [
       "how much electricity does a stove top use",
       "cost to run an electric stove",
-      "cooktop element cost per hour"
+      "cooktop element cost per hour",
+      "induction cooktop running cost",
+      "induction vs ceramic cooktop running cost",
+      "ceramic cooktop running cost"
     ],
     "publishedAt": "2026-12-15",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-23",
     "status": "published-index",
     "noindexReason": null,
-    "answer": "An electric cooktop's cost depends on how many elements you use, how high you set them and for how long. The South Australian Government lists electric cooktops at 1200 to 2400 watts per element. Multiply each element's kilowatts by the time it is on and your electricity rate, or enter your own figures below.",
+    "answer": "An electric cooktop's cost depends on how many elements you use, how high you set them and for how long. The South Australian Government lists electric cooktops at 1200 to 2400 watts per element. In CHOICE's tests, induction cooktops cost $32 to $56 a year and ceramic cooktops $33 to $53, for 30 minutes of cooking three times a week at 30c/kWh, so the two types came out similar. Enter your own figures below.",
     "sections": [
       {
         "heading": "Per element, not per cooktop",
@@ -700,6 +703,18 @@ export const programmaticPages: ProgrammaticPage[] = [
           "Element wattage: in the manual or on the rating label under the cooktop.",
           "Time: count minutes on the element, not total cooking time.",
           "Several elements: add each one's cost."
+        ]
+      },
+      {
+        "heading": "Induction or ceramic: which is cheaper to run?",
+        "paragraphs": [
+          "Induction heats the pan directly through a magnetic field, so CHOICE describes it as one of the most efficient ways to cook: only the zones in contact with the pan heat up. Even so, when CHOICE calculated yearly running costs for the cooktops it tested, ceramic models came out similar to induction: $33 to $53 a year for ceramic against $32 to $56 for induction, for 30 minutes of cooking three times a week at 30c/kWh.",
+          "In other words, the gap between two models of the same type can be bigger than the gap between the types. Induction's practical advantages are speed, precise control and a cooler surface; it also needs pans that a magnet sticks to. The induction and ceramic presets above turn CHOICE's yearly figures into an average draw for the whole cooktop, so you can scale them to your own cooking time."
+        ],
+        "bullets": [
+          "Induction: $32 to $56 a year in CHOICE's tests.",
+          "Ceramic: $33 to $53 a year on the same basis.",
+          "Both figures use 30c/kWh; enter the rate on your bill for your own result."
         ]
       },
       {
@@ -735,11 +750,16 @@ export const programmaticPages: ProgrammaticPage[] = [
       {
         "label": "Microwave running cost",
         "href": "/running-costs/microwave"
+      },
+      {
+        "label": "Slow cooker running cost",
+        "href": "/running-costs/slow-cooker"
       }
     ],
     "sources": [],
     "sourceIds": [
-      "sa-gov-kitchen-energy-2024"
+      "sa-gov-kitchen-energy-2024",
+      "choice-cooking-appliances-cheapest-2022"
     ],
     "family": "running-costs",
     "appliance": "Electric cooktop",
@@ -759,6 +779,22 @@ export const programmaticPages: ProgrammaticPage[] = [
         "daysPerWeek": 7,
         "sourceId": "sa-gov-kitchen-energy-2024",
         "note": "Upper end of the SA Government's 1200-2400 W per-element range. Some induction zones have a boost setting above this: check your cooktop's manual."
+      },
+      {
+        "label": "Induction, CHOICE tested (about 1,370-2,390 W)",
+        "watts": 1880,
+        "hoursPerDay": 0.5,
+        "daysPerWeek": 3,
+        "sourceId": "choice-cooking-appliances-cheapest-2022",
+        "note": "CHOICE: induction $32-56 a year, 30 min 3 times a week (78 h) at 30c/kWh. $ ÷ 0.30 ÷ 78 h = about 1,370-2,390 W; the preset uses the midpoint, 1,880 W."
+      },
+      {
+        "label": "Ceramic, CHOICE tested (about 1,410-2,270 W)",
+        "watts": 1840,
+        "hoursPerDay": 0.5,
+        "daysPerWeek": 3,
+        "sourceId": "choice-cooking-appliances-cheapest-2022",
+        "note": "CHOICE: ceramic $33-53 a year on the same basis. $ ÷ 0.30 ÷ 78 h = about 1,410-2,270 W; the preset uses the midpoint, 1,840 W."
       }
     ],
     "cyclePresets": []
@@ -2563,6 +2599,103 @@ export const programmaticPages: ProgrammaticPage[] = [
     ]
   },
   {
+    "slug": "slow-cooker",
+    "title": "How Much Does It Cost to Run a Slow Cooker in Australia?",
+    "metaTitle": "Slow Cooker Running Cost Calculator Australia",
+    "description": "Estimate what a slow cooker costs per meal and per year on low or high, using CHOICE's tested yearly running costs and your own electricity rate.",
+    "primaryKeyword": "slow cooker running cost Australia",
+    "aliases": [
+      "how much does it cost to run a slow cooker",
+      "slow cooker electricity usage",
+      "is a slow cooker cheaper than an oven",
+      "slow cooker cost per hour australia"
+    ],
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "A slow cooker draws little power per hour but runs for a long time. CHOICE's tests put the slow cookers it measured at $32 to $98 a year on the low setting, and $23 to $84 on high, for eight hours a day, three days a week at 30c/kWh. That is roughly 3 to 8 cents for each hour of cooking on low at that rate. CHOICE also notes that slow cooker running costs are on par with, or slightly more than, using an oven. Enter your own model and rate below.",
+    "sections": [
+      {
+        "heading": "Why a low-wattage cooker is not automatically cheap",
+        "paragraphs": [
+          "The cost of a slow cooker is its average power draw multiplied by a long cooking time. An eight-hour cook at a modest average draw still adds up, which is why CHOICE found that slow cooker running costs are on par with, or slightly more than, using an oven for its test meals.",
+          "The spread between models is large: the dearest slow cooker CHOICE measured on low cost about three times as much to run as the cheapest. The presets above turn those yearly figures into an average draw so you can scale them to your own cooking hours and tariff."
+        ],
+        "bullets": [
+          "Low setting: CHOICE measured $32 to $98 a year for 8 h a day, 3 days a week at 30c/kWh.",
+          "High setting: CHOICE measured $23 to $84 a year on the same basis.",
+          "A model's rated wattage on the base is its maximum, not its average draw once it is up to temperature."
+        ]
+      },
+      {
+        "heading": "Where a slow cooker still saves money",
+        "paragraphs": [
+          "CHOICE points out that a slow cooker earns its keep in other ways: it is well suited to batch cooking and to cheaper cuts of meat, which can lower the grocery bill even when the energy cost is similar to the oven. Cooking a double batch and freezing half also spreads one cooking session over more meals.",
+          "If you are comparing appliances for a single small meal, a microwave or an air fryer usually runs for far less time. Compare the hours you would actually use on our oven, air fryer and microwave pages."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Keep the lid on: lifting it lets heat escape and lengthens the cook.",
+      "Fill the cooker to the level the manual recommends instead of running it half empty.",
+      "Cook larger batches and freeze portions to get more meals from each session.",
+      "Check the rate on your bill: an off-peak or solar-hours rate changes the result."
+    ],
+    "related": [
+      {
+        "label": "Oven running cost",
+        "href": "/running-costs/oven"
+      },
+      {
+        "label": "Air fryer running cost",
+        "href": "/running-costs/air-fryer"
+      },
+      {
+        "label": "Electric cooktop running cost",
+        "href": "/running-costs/electric-cooktop"
+      }
+    ],
+    "sources": [
+      {
+        "id": "choice-cooking-appliances-cheapest-2022",
+        "title": "Which cooking appliances are the cheapest to use?",
+        "organisation": "CHOICE",
+        "url": "https://www.choice.com.au/money/budget/cost-of-living/articles/which-cooking-appliances-are-the-cheapest-to-use",
+        "sourceType": "publisher",
+        "publishedAt": "2022-07-26",
+        "updatedAt": "2022-07-27",
+        "checkedAt": "2026-12-23",
+        "notes": "Yearly running costs of tested models at 30c/kWh: slow cookers $32-98 (low) and $23-84 (high), 8 h a day, 3 days a week; induction cooktops $32-56 and ceramic $33-53, 30 minutes, 3 times a week. Slow cooker costs 'on par with, or slightly more than, using an oven'. We convert to average draw: $ ÷ 0.30 ÷ hours a year."
+      }
+    ],
+    "sourceIds": [
+      "choice-cooking-appliances-cheapest-2022"
+    ],
+    "family": "running-costs",
+    "appliance": "Slow cooker",
+    "presets": [
+      {
+        "label": "Efficient model on low (about 85 W)",
+        "watts": 85,
+        "hoursPerDay": 8,
+        "daysPerWeek": 3,
+        "sourceId": "choice-cooking-appliances-cheapest-2022",
+        "note": "CHOICE: from $32 a year on low, 8 h a day, 3 days a week at 30c/kWh. $32 ÷ 0.30 = 107 kWh ÷ 1,248 h = about 85 W average draw."
+      },
+      {
+        "label": "Thirstier model on low (about 262 W)",
+        "watts": 262,
+        "hoursPerDay": 8,
+        "daysPerWeek": 3,
+        "sourceId": "choice-cooking-appliances-cheapest-2022",
+        "note": "CHOICE: up to $98 a year on low, same use and rate. $98 ÷ 0.30 = 327 kWh ÷ 1,248 h = about 262 W average draw."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
     "slug": "spa",
     "title": "How Much Does It Cost to Run a Spa or Hot Tub in Australia?",
     "metaTitle": "Spa & Hot Tub Running Cost Calculator Australia",
@@ -2686,6 +2819,132 @@ export const programmaticPages: ProgrammaticPage[] = [
         "daysPerWeek": 3.5,
         "sourceId": "sa-gov-pools-spas-2023",
         "note": "900 W pump plus 1 kW heater from the SA Government figures, for a 2-hour soak about 3-4 times a week (the usage Spa World assumes for its monthly estimates)."
+      }
+    ],
+    "cyclePresets": []
+  },
+  {
+    "slug": "standby-power",
+    "title": "How Much Does Standby Power Cost in Australia?",
+    "metaTitle": "Standby Power Cost Calculator Australia",
+    "description": "Work out what appliances left on standby cost you each year, from the SA Government's measured standby watts for consoles, set-top boxes, TVs and more.",
+    "primaryKeyword": "standby power cost Australia",
+    "aliases": [
+      "how much does standby power cost",
+      "cost of leaving appliances on standby",
+      "standby power usage australia",
+      "does turning off at the wall save money"
+    ],
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "status": "published-index",
+    "noindexReason": null,
+    "answer": "Standby power is the electricity appliances use when they look switched off but are still plugged in and powered at the wall. The South Australian Government estimates an average household's standby use at 81.8 watts, which it puts at about $251 a year. Single devices range from a few watts, like a TV at 3.5 W, to 44.9 W for a game console in active standby. Because standby runs 24 hours a day, small numbers add up: pick a device below or enter your own.",
+    "sections": [
+      {
+        "heading": "Passive and active standby",
+        "paragraphs": [
+          "The SA Government's table splits standby into two kinds. Passive standby is a device waiting for a remote or a timer with almost everything switched off. Active standby is a device that keeps working in the background, for example a game console downloading updates or staying ready for instant start, so it draws much more: 44.9 W for a console compared with 5.4 W in passive standby.",
+          "Because standby runs around the clock, every watt costs about 8.76 kWh a year. Multiply that by your electricity rate to see what one watt is worth on your bill, then by the device's standby watts."
+        ],
+        "bullets": [
+          "Game console: 5.4 W passive, 44.9 W active.",
+          "Blu-ray or DVD player: 1.5 W passive, 8.7 W active.",
+          "Clock radio: 2.1 W active.",
+          "The SA table's listed devices add up to 26.2 W passive and 70.3 W active."
+        ]
+      },
+      {
+        "heading": "Which devices are worth switching off at the wall",
+        "paragraphs": [
+          "Start with the devices at the top of the list: consoles set to an always-on or instant-start mode, pay TV boxes and older entertainment gear. Changing a console to its energy-saving standby mode in the settings often cuts most of its standby draw without unplugging anything.",
+          "Leave alone anything that must stay on, such as the fridge, a medical device, a security system or the modem if other devices rely on it. A power board with a switch, or a timer on the entertainment unit, makes switching several devices off at once easy."
+        ],
+        "bullets": []
+      }
+    ],
+    "tips": [
+      "Use the energy-saving standby mode on game consoles instead of instant-on.",
+      "Put the TV, set-top box and speakers on one switched power board.",
+      "Unplug chargers and spare appliances that sit unused for days.",
+      "When buying, compare standby power on the product's specifications as well as its energy label."
+    ],
+    "related": [
+      {
+        "label": "Game console running cost",
+        "href": "/running-costs/game-console"
+      },
+      {
+        "label": "TV running cost",
+        "href": "/running-costs/tv"
+      },
+      {
+        "label": "Electricity usage calculator (several appliances)",
+        "href": "/calculators/electricity-usage"
+      }
+    ],
+    "sources": [],
+    "sourceIds": [
+      "sa-gov-other-appliances-2023"
+    ],
+    "family": "running-costs",
+    "appliance": "Standby power",
+    "presets": [
+      {
+        "label": "Average household total (81.8 W)",
+        "watts": 81.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "SA Government estimate of an average household's total standby power, which it costs at about $251.13 a year."
+      },
+      {
+        "label": "Game console, active standby (44.9 W)",
+        "watts": 44.9,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "SA Government standby table: game console 44.9 W in active standby (5.4 W in passive standby)."
+      },
+      {
+        "label": "Pay TV set-top box (15.8 W)",
+        "watts": 15.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "SA Government standby table: pay TV set-top box 15.8 W in passive standby."
+      },
+      {
+        "label": "Printer, active standby (8.8 W)",
+        "watts": 8.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "SA Government standby table: printer 8.8 W in active standby."
+      },
+      {
+        "label": "Blu-ray or DVD player, active (8.7 W)",
+        "watts": 8.7,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "SA Government standby table: Blu-ray or DVD player 8.7 W in active standby (1.5 W in passive standby)."
+      },
+      {
+        "label": "Front-loader washer, active (5.8 W)",
+        "watts": 5.8,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "SA Government standby table: front-loading clothes washer 5.8 W in active standby."
+      },
+      {
+        "label": "Television, passive standby (3.5 W)",
+        "watts": 3.5,
+        "hoursPerDay": 24,
+        "daysPerWeek": 7,
+        "sourceId": "sa-gov-other-appliances-2023",
+        "note": "SA Government standby table: television 3.5 W in passive standby."
       }
     ],
     "cyclePresets": []
@@ -3157,7 +3416,9 @@ export const programmaticHrefs: string[] = [
   "/running-costs/oven",
   "/running-costs/portable-air-conditioner",
   "/running-costs/robot-vacuum",
+  "/running-costs/slow-cooker",
   "/running-costs/spa",
+  "/running-costs/standby-power",
   "/running-costs/toaster",
   "/running-costs/tv",
   "/running-costs/underfloor-heating",

@@ -30,6 +30,8 @@ export default function Page() {
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <LinkCard href="/renovations/bathroom-renovation-cost" title="Bathroom renovation cost" description="Sourced tiers and a budget worksheet." />
         <LinkCard href="/renovations/kitchen-renovation-cost" title="Kitchen renovation cost" description="A sourced ballpark and what changes it." />
+        <LinkCard href="/renovations/hot-water-system-replacement-cost" title="Hot water system replacement cost" description="Unit and installation prices by system, plus rebates." />
+        <LinkCard href="/renovations/ceiling-insulation-cost" title="Ceiling insulation cost" description="Per-m² prices by type, R-values and discounts." />
         <LinkCard href="/renovations/roof-restoration-cost" title="Roof restoration cost" description="Per-m² ranges and an area worksheet." />
         <LinkCard href="/renovations/roof-replacement-cost" title="Roof replacement cost" description="Material table and area estimator." />
         <LinkCard href="/renovations/whole-home-renovation-cost" title="Whole-home renovation cost" description="Planning context and a budget tool." />

@@ -965,6 +965,10 @@ export const programmaticPages: ProgrammaticPage[] = [
     ],
     "related": [
       {
+        "label": "Hot water system replacement cost",
+        "href": "/renovations/hot-water-system-replacement-cost"
+      },
+      {
         "label": "Solar system size calculator",
         "href": "/calculators/solar-system-size"
       },

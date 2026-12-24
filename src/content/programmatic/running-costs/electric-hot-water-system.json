@@ -83,6 +83,7 @@
     "Compare upfront price and any state rebate along with running cost before replacing a working system."
   ],
   "related": [
+    { "label": "Hot water system replacement cost", "href": "/renovations/hot-water-system-replacement-cost" },
     { "label": "Solar system size calculator", "href": "/calculators/solar-system-size" },
     { "label": "Electricity usage calculator (several appliances)", "href": "/calculators/electricity-usage" },
     { "label": "All appliance running costs", "href": "/running-costs" }

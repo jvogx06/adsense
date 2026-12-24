@@ -28,9 +28,11 @@
       "tipo": "guia",
       "hub": "/renovations",
       "prioridad": 10,
-      "estado": "pendiente",
+      "estado": "publicado",
       "origen": "semilla 11/12/2026",
-      "nota": "23/12: Search Console 28 días: «heat pump cost australia» 14 impr. (+ «heat pump hot water cost» 5) aterrizan en /running-costs/electric-hot-water-system en pos. ~96: hay demanda de coste de compra/instalación de bomba de calor."
+      "nota": "23/12: Search Console 28 días: «heat pump cost australia» 14 impr. (+ «heat pump hot water cost» 5) aterrizan en /running-costs/electric-hot-water-system en pos. ~96: hay demanda de coste de compra/instalación de bomba de calor.",
+      "fecha": "2026-12-24",
+      "url": "https://www.homecostaustralia.com/renovations/hot-water-system-replacement-cost"
     },
     {
       "slug": "heat-pump-hot-water-running-cost",
@@ -47,8 +49,10 @@
       "tipo": "guia",
       "hub": "/renovations",
       "prioridad": 8,
-      "estado": "pendiente",
-      "origen": "semilla 11/12/2026"
+      "estado": "publicado",
+      "origen": "semilla 11/12/2026",
+      "fecha": "2026-12-24",
+      "url": "https://www.homecostaustralia.com/renovations/ceiling-insulation-cost"
     },
     {
       "slug": "double-glazing-cost",
@@ -809,6 +813,16 @@
       "origen": "fábrica 23/12/2026",
       "fecha": "2026-12-23",
       "url": "https://www.homecostaustralia.com/running-costs/standby-power"
+    },
+    {
+      "slug": "heat-pump-hot-water-system-cost",
+      "tema": "Heat pump hot water system cost (compra, instalación, STC y ayudas por estado): página propia si «heat pump cost australia» sigue creciendo",
+      "tipo": "guia",
+      "hub": "/renovations",
+      "prioridad": 7,
+      "estado": "pendiente",
+      "origen": "Search Console 24/12/2026 («heat pump cost australia» 18 impr., «heat pump hot water cost» 8)",
+      "nota": "24/12: primero ver si /renovations/hot-water-system-replacement-cost capta estas búsquedas; no duplicar."
     }
   ],
   "lote_por_ejecucion": 5

@@ -191,6 +191,8 @@ const SLUG_ICON: Record<string, CategoryIconName> = {
   "/renovations": "renovation",
   "/renovations/bathroom-renovation-cost": "bathroom",
   "/renovations/kitchen-renovation-cost": "kitchen",
+  "/renovations/hot-water-system-replacement-cost": "hot-water",
+  "/renovations/ceiling-insulation-cost": "roofing",
   "/renovations/roof-replacement-cost": "roofing",
   "/renovations/roof-restoration-cost": "roofing",
   "/renovations/whole-home-renovation-cost": "renovation",

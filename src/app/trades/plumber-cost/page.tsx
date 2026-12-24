@@ -26,6 +26,7 @@ export default function Page() {
       }
       related={[
         { label: "Electrician cost", href: "/trades/electrician-cost" },
+        { label: "Hot water system replacement cost", href: "/renovations/hot-water-system-replacement-cost" },
         { label: "Electric hot water running cost", href: "/running-costs/electric-hot-water-system" },
         { label: "Bathroom renovation cost", href: "/renovations/bathroom-renovation-cost" },
         { label: "Tradie costs hub", href: "/trades" },
